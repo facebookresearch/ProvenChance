@@ -1,0 +1,48 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+name = "provenchance"
+version = "0.4.0-rc.2"
+defaultTargets = ["ProvenChance", "provenchance", "Stochastic", "StochasticTests", "stochastic_tests", "stochastic_export"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "floatlib"
+git = "https://github.com/lean-dojo/FloatLib.git"
+rev = "7835e85cafd3cc9af7ebfe194fa36c51f5e7a97c"
+
+[[require]]
+name = "PolyFun"
+git = "https://github.com/Verified-zkEVM/PolyFun.git"
+rev = "763245b3e84f3d96ba7e21da209ed96aea555b2d"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "ProvenChance"
+
+[[lean_lib]]
+name = "Stochastic"
+
+[[lean_lib]]
+name = "StochasticTests"
+
+[[lean_lib]]
+name = "StochasticTools"
+
+[[lean_exe]]
+name = "provenchance"
+root = "Main"
+
+[[lean_exe]]
+name = "stochastic_tests"
+root = "RuntimeTests"
+
+[[lean_exe]]
+name = "stochastic_export"
+root = "StochasticTools.Export"

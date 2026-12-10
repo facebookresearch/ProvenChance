@@ -1,0 +1,691 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:provenchance:even-output:v1",
+  "title": "ProvenChance higher-order native anytime output",
+  "description": "A complete finite key drives one Float path. An even-moment bound covers all positive prefixes and the selected stopping time, under the declared joint key law. Numerical preflight bounds every path before sampling.",
+  "type": "object",
+  "$defs": {
+    "rational": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "uint64": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "maxLength": 20
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "version": {
+      "const": "0.4.0-rc.2"
+    },
+    "algorithm": {
+      "const": "native_anytime_even_v1"
+    },
+    "generator": {
+      "const": "gf32_polynomial_complete_word_key"
+    },
+    "seed_words": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 16,
+      "items": {
+        "$ref": "#/$defs/uint64"
+      }
+    },
+    "seed_source": {
+      "enum": [
+        "explicit_word_vector",
+        "system_entropy"
+      ]
+    },
+    "reference_seed_law": {
+      "const": "uniform_joint_uint64_vector"
+    },
+    "ensemble_bound_proved": {
+      "const": true
+    },
+    "physical_source_law_proved": {
+      "const": false
+    },
+    "seed_rejection_probability_exact": {
+      "const": "0"
+    },
+    "word_count": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 16
+    },
+    "key_bits": {
+      "type": "integer",
+      "minimum": 128,
+      "maximum": 1024
+    },
+    "polynomial_degree": {
+      "enum": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ]
+    },
+    "independence_order": {
+      "enum": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32
+      ]
+    },
+    "maximal_moment": {
+      "enum": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32
+      ]
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "horizon": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "stop_rule": {
+      "enum": [
+        "precision",
+        "sign",
+        "horizon"
+      ]
+    },
+    "precision_target_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "requested_error_level_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "epochs": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "epoch_budget_denominator": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]*$"
+    },
+    "statistical_coefficient_exact": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]*$"
+    },
+    "successful_error_probability_bound_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "known_represented_range_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "input_conversion_allowance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "residue_bias_allowance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "outcome": {
+      "enum": [
+        "stopped",
+        "horizon"
+      ]
+    },
+    "samples_used": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "estimate_bits": {
+      "$ref": "#/$defs/uint64"
+    },
+    "estimate_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "statistical_radius_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "numerical_allowance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "radius_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "interval_lower_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "interval_upper_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "bound_applies_to_this_run": {
+      "const": false,
+      "description": "The probability theorem concerns the joint uniform seed ensemble; this individual deterministic output is not certified."
+    },
+    "vacuous_interval": {
+      "type": "boolean",
+      "description": "True when the reported total radius is at least the known absolute represented range."
+    }
+  },
+  "required": [
+    "schema_version",
+    "version",
+    "algorithm",
+    "generator",
+    "seed_words",
+    "seed_source",
+    "reference_seed_law",
+    "ensemble_bound_proved",
+    "physical_source_law_proved",
+    "seed_rejection_probability_exact",
+    "word_count",
+    "key_bits",
+    "polynomial_degree",
+    "independence_order",
+    "maximal_moment",
+    "rows",
+    "horizon",
+    "stop_rule",
+    "precision_target_exact",
+    "requested_error_level_exact",
+    "epochs",
+    "epoch_budget_denominator",
+    "statistical_coefficient_exact",
+    "successful_error_probability_bound_exact",
+    "known_represented_range_exact",
+    "input_conversion_allowance_exact",
+    "residue_bias_allowance_exact",
+    "outcome",
+    "samples_used",
+    "estimate_bits",
+    "estimate_exact",
+    "statistical_radius_exact",
+    "numerical_allowance_exact",
+    "radius_exact",
+    "interval_lower_exact",
+    "interval_upper_exact",
+    "bound_applies_to_this_run",
+    "vacuous_interval"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 4
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 4
+          },
+          "polynomial_degree": {
+            "const": 3
+          },
+          "word_count": {
+            "const": 2
+          },
+          "key_bits": {
+            "const": 128
+          },
+          "seed_words": {
+            "minItems": 2,
+            "maxItems": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 6
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 6
+          },
+          "polynomial_degree": {
+            "const": 5
+          },
+          "word_count": {
+            "const": 3
+          },
+          "key_bits": {
+            "const": 192
+          },
+          "seed_words": {
+            "minItems": 3,
+            "maxItems": 3
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 8
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 8
+          },
+          "polynomial_degree": {
+            "const": 7
+          },
+          "word_count": {
+            "const": 4
+          },
+          "key_bits": {
+            "const": 256
+          },
+          "seed_words": {
+            "minItems": 4,
+            "maxItems": 4
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 10
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 10
+          },
+          "polynomial_degree": {
+            "const": 9
+          },
+          "word_count": {
+            "const": 5
+          },
+          "key_bits": {
+            "const": 320
+          },
+          "seed_words": {
+            "minItems": 5,
+            "maxItems": 5
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 12
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 12
+          },
+          "polynomial_degree": {
+            "const": 11
+          },
+          "word_count": {
+            "const": 6
+          },
+          "key_bits": {
+            "const": 384
+          },
+          "seed_words": {
+            "minItems": 6,
+            "maxItems": 6
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 14
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 14
+          },
+          "polynomial_degree": {
+            "const": 13
+          },
+          "word_count": {
+            "const": 7
+          },
+          "key_bits": {
+            "const": 448
+          },
+          "seed_words": {
+            "minItems": 7,
+            "maxItems": 7
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 16
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 16
+          },
+          "polynomial_degree": {
+            "const": 15
+          },
+          "word_count": {
+            "const": 8
+          },
+          "key_bits": {
+            "const": 512
+          },
+          "seed_words": {
+            "minItems": 8,
+            "maxItems": 8
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 18
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 18
+          },
+          "polynomial_degree": {
+            "const": 17
+          },
+          "word_count": {
+            "const": 9
+          },
+          "key_bits": {
+            "const": 576
+          },
+          "seed_words": {
+            "minItems": 9,
+            "maxItems": 9
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 20
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 20
+          },
+          "polynomial_degree": {
+            "const": 19
+          },
+          "word_count": {
+            "const": 10
+          },
+          "key_bits": {
+            "const": 640
+          },
+          "seed_words": {
+            "minItems": 10,
+            "maxItems": 10
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 22
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 22
+          },
+          "polynomial_degree": {
+            "const": 21
+          },
+          "word_count": {
+            "const": 11
+          },
+          "key_bits": {
+            "const": 704
+          },
+          "seed_words": {
+            "minItems": 11,
+            "maxItems": 11
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 24
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 24
+          },
+          "polynomial_degree": {
+            "const": 23
+          },
+          "word_count": {
+            "const": 12
+          },
+          "key_bits": {
+            "const": 768
+          },
+          "seed_words": {
+            "minItems": 12,
+            "maxItems": 12
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 26
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 26
+          },
+          "polynomial_degree": {
+            "const": 25
+          },
+          "word_count": {
+            "const": 13
+          },
+          "key_bits": {
+            "const": 832
+          },
+          "seed_words": {
+            "minItems": 13,
+            "maxItems": 13
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 28
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 28
+          },
+          "polynomial_degree": {
+            "const": 27
+          },
+          "word_count": {
+            "const": 14
+          },
+          "key_bits": {
+            "const": 896
+          },
+          "seed_words": {
+            "minItems": 14,
+            "maxItems": 14
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 30
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 30
+          },
+          "polynomial_degree": {
+            "const": 29
+          },
+          "word_count": {
+            "const": 15
+          },
+          "key_bits": {
+            "const": 960
+          },
+          "seed_words": {
+            "minItems": 15,
+            "maxItems": 15
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 32
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "independence_order": {
+            "const": 32
+          },
+          "polynomial_degree": {
+            "const": 31
+          },
+          "word_count": {
+            "const": 16
+          },
+          "key_bits": {
+            "const": 1024
+          },
+          "seed_words": {
+            "minItems": 16,
+            "maxItems": 16
+          }
+        }
+      }
+    }
+  ]
+}

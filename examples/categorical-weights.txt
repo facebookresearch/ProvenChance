@@ -1,0 +1,4 @@
+# (c) Meta Platforms, Inc. and affiliates.
+0.1
+0.2
+0.7

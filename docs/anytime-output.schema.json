@@ -1,0 +1,349 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:provenchance:anytime-output:v1",
+  "title": "ProvenChance single-stream native anytime output",
+  "type": "object",
+  "description": "One bound covers all positive prefixes, including the count selected by the executed stopping rule. The uniform whole-word law is stated explicitly. Rejected sources produce no estimate.",
+  "$defs": {
+    "rational": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "uint64": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "maxLength": 20,
+      "description": "Lossless UInt64 decimal text; the semantic maximum is 18446744073709551615."
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "version": {
+      "const": "0.4.0-rc.2"
+    },
+    "algorithm": {
+      "enum": [
+        "native_anytime_v1",
+        "native_anytime_fourth_v1"
+      ]
+    },
+    "seed_words": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "items": {
+        "$ref": "#/$defs/uint64"
+      }
+    },
+    "seed_source": {
+      "enum": [
+        "explicit_word_vector",
+        "system_entropy"
+      ]
+    },
+    "reference_seed_law": {
+      "const": "uniform_joint_uint64_vector"
+    },
+    "ensemble_bound_proved": {
+      "const": true
+    },
+    "physical_source_law_proved": {
+      "const": false
+    },
+    "seed_rejection_probability_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "precision_target_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "requested_error_level_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "successful_error_probability_bound_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "known_represented_range_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "input_conversion_allowance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "residue_bias_allowance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "estimate_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "statistical_radius_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "numerical_allowance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "radius_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "interval_lower_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "interval_upper_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "independence_order": {
+      "enum": [
+        2,
+        4
+      ]
+    },
+    "maximal_moment": {
+      "enum": [
+        2,
+        4
+      ]
+    },
+    "horizon": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "stop_rule": {
+      "enum": [
+        "precision",
+        "sign",
+        "horizon"
+      ]
+    },
+    "epochs": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "epoch_budget_denominator": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]*$"
+    },
+    "outcome": {
+      "enum": [
+        "stopped",
+        "horizon",
+        "seed_rejected"
+      ]
+    },
+    "samples_used": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "estimate_bits": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "maxLength": 20,
+      "description": "Lossless UInt64 decimal text; the semantic maximum is 18446744073709551615."
+    },
+    "bound_applies_to_this_run": {
+      "const": false,
+      "description": "The probability theorem concerns the joint uniform seed ensemble; this individual deterministic output is not certified."
+    },
+    "vacuous_interval": {
+      "type": "boolean",
+      "description": "True when the reported total radius is at least the known absolute represented range."
+    }
+  },
+  "required": [
+    "schema_version",
+    "version",
+    "algorithm",
+    "seed_words",
+    "seed_source",
+    "reference_seed_law",
+    "ensemble_bound_proved",
+    "physical_source_law_proved",
+    "seed_rejection_probability_exact",
+    "precision_target_exact",
+    "requested_error_level_exact",
+    "successful_error_probability_bound_exact",
+    "known_represented_range_exact",
+    "input_conversion_allowance_exact",
+    "residue_bias_allowance_exact",
+    "rows",
+    "independence_order",
+    "maximal_moment",
+    "horizon",
+    "stop_rule",
+    "epochs",
+    "epoch_budget_denominator",
+    "outcome",
+    "bound_applies_to_this_run"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "maximal_moment": {
+            "const": 4
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "algorithm": {
+            "const": "native_anytime_fourth_v1"
+          },
+          "independence_order": {
+            "const": 4
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "algorithm": {
+            "const": "native_anytime_v1"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "outcome": {
+            "const": "seed_rejected"
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "samples_used"
+              ]
+            },
+            {
+              "required": [
+                "estimate_bits"
+              ]
+            },
+            {
+              "required": [
+                "estimate_exact"
+              ]
+            },
+            {
+              "required": [
+                "statistical_radius_exact"
+              ]
+            },
+            {
+              "required": [
+                "numerical_allowance_exact"
+              ]
+            },
+            {
+              "required": [
+                "radius_exact"
+              ]
+            },
+            {
+              "required": [
+                "interval_lower_exact"
+              ]
+            },
+            {
+              "required": [
+                "interval_upper_exact"
+              ]
+            }
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "samples_used",
+          "estimate_bits",
+          "estimate_exact",
+          "statistical_radius_exact",
+          "numerical_allowance_exact",
+          "radius_exact",
+          "interval_lower_exact",
+          "interval_upper_exact"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "independence_order": {
+            "const": 2
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "seed_words": {
+            "minItems": 1,
+            "maxItems": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "seed_words": {
+            "minItems": 2,
+            "maxItems": 2
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "stop_rule": {
+            "const": "horizon"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "outcome": {
+            "enum": [
+              "horizon",
+              "seed_rejected"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "outcome": {
+            "enum": [
+              "stopped",
+              "horizon"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "vacuous_interval"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "vacuous_interval"
+          ]
+        }
+      }
+    }
+  ]
+}

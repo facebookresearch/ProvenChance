@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProvenChance fixed-vector stochastic-rounding report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "version",
+    "algorithm",
+    "target_format",
+    "rows",
+    "maximal_moment",
+    "independence_order",
+    "key_bits",
+    "seed_words",
+    "seed_source",
+    "reference_seed_law",
+    "ensemble_bound_proved",
+    "physical_source_law_proved",
+    "seed_rejection_probability_exact",
+    "rounding_failure_probability_exact",
+    "rounding_implementation",
+    "error_observation",
+    "generator_coefficients",
+    "sample_words",
+    "input_exact",
+    "weights_exact",
+    "output_bits",
+    "output_exact",
+    "magnitude_lower_bits",
+    "magnitude_upper_bits",
+    "endpoint_gaps_exact",
+    "ideal_magnitude_upper_probabilities_exact",
+    "executed_magnitude_upper_probabilities_exact",
+    "coordinate_drift_exact",
+    "weighted_error_exact",
+    "weighted_error_mean_exact",
+    "finite_word_drift_allowance_exact",
+    "squared_gap_energy_exact",
+    "centered_even_moment_upper_bound_exact",
+    "requested_threshold_exact",
+    "error_threshold_exact",
+    "error_probability_upper_bound_exact",
+    "threshold_exceeded"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "version": {
+      "const": "0.4.0-rc.2"
+    },
+    "algorithm": {
+      "const": "native_fixed_vector_binary64_sr_v1"
+    },
+    "target_format": {
+      "const": "binary64"
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384
+    },
+    "maximal_moment": {
+      "enum": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32
+      ]
+    },
+    "independence_order": {
+      "enum": [
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32
+      ]
+    },
+    "key_bits": {
+      "enum": [
+        128,
+        192,
+        256,
+        320,
+        384,
+        448,
+        512,
+        576,
+        640,
+        704,
+        768,
+        832,
+        896,
+        960,
+        1024
+      ]
+    },
+    "seed_words": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20
+      },
+      "maxItems": 16,
+      "minItems": 2
+    },
+    "seed_source": {
+      "enum": [
+        "explicit_word_vector",
+        "system_entropy"
+      ]
+    },
+    "reference_seed_law": {
+      "const": "uniform_joint_uint64_vector"
+    },
+    "ensemble_bound_proved": {
+      "const": true
+    },
+    "physical_source_law_proved": {
+      "const": false
+    },
+    "seed_rejection_probability_exact": {
+      "const": "0"
+    },
+    "rounding_failure_probability_exact": {
+      "const": "0"
+    },
+    "rounding_implementation": {
+      "const": "FloatLib_endpoints_add_and_truncate_word_threshold"
+    },
+    "error_observation": {
+      "const": "exact_linear_form_of_stored_native_float_vector"
+    },
+    "generator_coefficients": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20
+      },
+      "maxItems": 32,
+      "minItems": 4
+    },
+    "sample_words": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20
+      },
+      "maxItems": 16384
+    },
+    "input_exact": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      },
+      "maxItems": 16384
+    },
+    "weights_exact": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      },
+      "maxItems": 16384
+    },
+    "output_bits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20
+      },
+      "maxItems": 16384
+    },
+    "output_exact": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      },
+      "maxItems": 16384
+    },
+    "magnitude_lower_bits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20
+      },
+      "maxItems": 16384
+    },
+    "magnitude_upper_bits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20
+      },
+      "maxItems": 16384
+    },
+    "endpoint_gaps_exact": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      },
+      "maxItems": 16384
+    },
+    "ideal_magnitude_upper_probabilities_exact": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      },
+      "maxItems": 16384
+    },
+    "executed_magnitude_upper_probabilities_exact": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      },
+      "maxItems": 16384
+    },
+    "coordinate_drift_exact": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+      },
+      "maxItems": 16384
+    },
+    "weighted_error_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "weighted_error_mean_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "finite_word_drift_allowance_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "squared_gap_energy_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "centered_even_moment_upper_bound_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "requested_threshold_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "error_threshold_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "error_probability_upper_bound_exact": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+    },
+    "threshold_exceeded": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:provenchance:sketch-f2-output:v1",
+  "title": "ProvenChance executed AMS frequency sketch",
+  "description": "Exact integer accumulators and rational confidence endpoints. The ensemble bound is derived for the whole joint UInt64 reference source; the physical source law is not asserted. The implementation does not compute the true frequency moment.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "version": {
+      "const": "0.4.0-rc.2"
+    },
+    "algorithm": {
+      "const": "ams_frequency_v1"
+    },
+    "observations": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2048
+    },
+    "key_bits": {
+      "const": 32
+    },
+    "field_modulus": {
+      "const": "x^32+x^22+x^2+x+1"
+    },
+    "generator_degree": {
+      "const": 3
+    },
+    "seed_words_per_row": {
+      "const": 2
+    },
+    "accumulators": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2048,
+      "items": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)$"
+      }
+    },
+    "estimate_exact": {
+      "type": "string",
+      "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "relative_error_exact": {
+      "type": "string",
+      "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "interval_lower_exact": {
+      "type": "string",
+      "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "interval_upper_exact": {
+      "type": "string",
+      "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "noncoverage_probability_bound_exact": {
+      "type": "string",
+      "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "arithmetic": {
+      "const": "unbounded_integer_sums_and_exact_rational_mean"
+    },
+    "seed_words": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4096,
+      "items": {
+        "type": "string",
+        "pattern": "^(0|[1-9][0-9]*)$",
+        "maxLength": 20
+      }
+    },
+    "seed_source": {
+      "enum": [
+        "system_entropy",
+        "explicit_word_vector"
+      ]
+    },
+    "reference_seed_law": {
+      "const": "uniform_joint_uint64_vector"
+    },
+    "seed_rejection_probability_exact": {
+      "const": "0"
+    },
+    "ensemble_bound_proved": {
+      "const": true
+    },
+    "physical_source_law_proved": {
+      "const": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "version",
+    "algorithm",
+    "observations",
+    "rows",
+    "key_bits",
+    "field_modulus",
+    "generator_degree",
+    "seed_words_per_row",
+    "accumulators",
+    "estimate_exact",
+    "relative_error_exact",
+    "interval_lower_exact",
+    "interval_upper_exact",
+    "noncoverage_probability_bound_exact",
+    "arithmetic",
+    "seed_words",
+    "seed_source",
+    "reference_seed_law",
+    "seed_rejection_probability_exact",
+    "ensemble_bound_proved",
+    "physical_source_law_proved"
+  ]
+}

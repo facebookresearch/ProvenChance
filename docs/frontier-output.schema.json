@@ -1,0 +1,425 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:provenchance:native-output:v1",
+  "title": "ProvenChance native application output",
+  "type": "object",
+  "description": "Bounds concern the whole stated reference seed law. Seed rejection and no sign conclusion are explicit outcomes. Physical source uniformity is not proved.",
+  "$defs": {
+    "rational": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "uint64": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "maxLength": 20,
+      "description": "Lossless UInt64 decimal text; the semantic maximum is 18446744073709551615."
+    },
+    "common": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "version": {
+          "const": "0.4.0-rc.2"
+        },
+        "algorithm": {
+          "type": "string"
+        },
+        "seed_words": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 255,
+          "items": {
+            "$ref": "#/$defs/uint64"
+          }
+        },
+        "seed_source": {
+          "enum": [
+            "explicit_word_vector",
+            "system_entropy"
+          ]
+        },
+        "reference_seed_law": {
+          "const": "uniform_joint_uint64_vector"
+        },
+        "ensemble_bound_proved": {
+          "const": true
+        },
+        "physical_source_law_proved": {
+          "const": false
+        },
+        "seed_rejection_probability_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "bound_applies_to_this_run": {
+          "const": false,
+          "description": "The probability theorem concerns the joint uniform seed ensemble; this individual deterministic output is not certified."
+        }
+      },
+      "required": [
+        "schema_version",
+        "version",
+        "algorithm",
+        "seed_words",
+        "seed_source",
+        "reference_seed_law",
+        "ensemble_bound_proved",
+        "physical_source_law_proved",
+        "seed_rejection_probability_exact",
+        "bound_applies_to_this_run"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "#/$defs/common"
+    }
+  ],
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "algorithm": {
+          "const": "native_median_v1"
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "samples_per_block": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "blocks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 255
+        },
+        "known_represented_range_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "input_conversion_allowance_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "numerical_allowance_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "residue_bias_allowance_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "deviation_threshold_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "successful_error_probability_bound_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "outcome": {
+          "enum": [
+            "estimate",
+            "seed_rejected"
+          ]
+        },
+        "estimate_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "estimator_target": {
+          "const": "population_mean"
+        },
+        "vacuous_interval": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "rows",
+        "samples_per_block",
+        "blocks",
+        "known_represented_range_exact",
+        "input_conversion_allowance_exact",
+        "numerical_allowance_exact",
+        "residue_bias_allowance_exact",
+        "deviation_threshold_exact",
+        "successful_error_probability_bound_exact",
+        "outcome",
+        "estimator_target",
+        "vacuous_interval"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "estimate"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "estimate_exact"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "estimate_exact"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "algorithm": {
+          "const": "freivalds_mod_prime_v1"
+        },
+        "dimension": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 128
+        },
+        "modulus": {
+          "const": 4294967291
+        },
+        "matrix_vector_products": {
+          "const": 3
+        },
+        "false_accept_probability_bound_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "outcome": {
+          "enum": [
+            "accept_mod_prime",
+            "reject_mod_prime",
+            "seed_rejected"
+          ]
+        }
+      },
+      "required": [
+        "dimension",
+        "modulus",
+        "matrix_vector_products",
+        "false_accept_probability_bound_exact",
+        "outcome"
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "algorithm": {
+          "const": "native_median_sign_grid_v1"
+        },
+        "rows": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100000
+        },
+        "blocks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 255
+        },
+        "known_represented_range_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "input_conversion_allowance_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "residue_bias_allowance_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "simultaneous_error_probability_bound_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "declared_checkpoints": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000000
+          },
+          "description": "Strictly increasing, predeclared counts; the total block work is at most 1000000."
+        },
+        "visited_checkpoints": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "type": "object",
+            "properties": {
+              "samples_per_block": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 1000000
+              },
+              "numerical_allowance_exact": {
+                "$ref": "#/$defs/rational"
+              },
+              "deviation_threshold_exact": {
+                "$ref": "#/$defs/rational"
+              },
+              "estimate_exact": {
+                "$ref": "#/$defs/rational"
+              },
+              "outcome": {
+                "enum": [
+                  "estimate",
+                  "seed_rejected"
+                ]
+              },
+              "vacuous_interval": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "samples_per_block",
+              "numerical_allowance_exact",
+              "deviation_threshold_exact",
+              "outcome",
+              "vacuous_interval"
+            ],
+            "additionalProperties": false,
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "outcome": {
+                      "const": "estimate"
+                    }
+                  }
+                },
+                "then": {
+                  "required": [
+                    "estimate_exact"
+                  ]
+                },
+                "else": {
+                  "not": {
+                    "required": [
+                      "estimate_exact"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "outcome": {
+          "enum": [
+            "sign_conclusion",
+            "no_sign_conclusion",
+            "seed_rejected"
+          ]
+        },
+        "selected_samples_per_block": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "sign": {
+          "enum": [
+            "positive",
+            "negative"
+          ]
+        },
+        "estimate_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "deviation_threshold_exact": {
+          "$ref": "#/$defs/rational"
+        },
+        "estimator_target": {
+          "const": "population_mean"
+        },
+        "vacuous_interval": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "rows",
+        "blocks",
+        "known_represented_range_exact",
+        "input_conversion_allowance_exact",
+        "residue_bias_allowance_exact",
+        "simultaneous_error_probability_bound_exact",
+        "declared_checkpoints",
+        "visited_checkpoints",
+        "outcome",
+        "estimator_target"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "sign_conclusion"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "selected_samples_per_block",
+              "sign",
+              "estimate_exact",
+              "deviation_threshold_exact"
+            ]
+          },
+          "else": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "selected_samples_per_block"
+                  ]
+                },
+                {
+                  "required": [
+                    "sign"
+                  ]
+                },
+                {
+                  "required": [
+                    "estimate_exact"
+                  ]
+                },
+                {
+                  "required": [
+                    "deviation_threshold_exact"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "sign_conclusion"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "vacuous_interval"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "vacuous_interval"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "unevaluatedProperties": false
+}

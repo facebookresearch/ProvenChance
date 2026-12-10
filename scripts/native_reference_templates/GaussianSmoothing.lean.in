@@ -1,0 +1,122 @@
+-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+module
+public import Stochastic.Statistics.GaussianSmoothing.Certificate
+@[expose] public section
+namespace GaussianSmoothingNativeReference
+open Stochastic Stochastic.GaussianSmoothing
+
+def ensure (condition : Bool) (message : String) : IO Unit := do
+  unless condition do throw (IO.userError message)
+
+structure VectorCase where
+  dimensions : Nat
+  centers : _root_.Vector Float dimensions
+  scale : Float
+  words : _root_.Vector UInt64 (dimensions*4)
+  bits : _root_.Vector UInt64 dimensions
+  partialBits : _root_.Vector (Option UInt64) dimensions
+  label : Nat
+
+structure ConfidenceCase where
+  dimensions : Nat
+  centers : _root_.Vector Float dimensions
+  scale : Float
+  trials : Nat
+  words : _root_.Vector UInt64 ((trials*dimensions)*4)
+  failures : Nat
+  level : ℚ
+  epsilon : ℚ
+  threshold : ℚ
+  fuel : Nat
+  lower : ℚ
+  upper : ℚ
+  radius : ℚ
+  gate : Bool
+  accepted : Bool
+
+def classify {n : Nat} (values : Fin n → Float) : Fin 2 :=
+  if h : 0<n then if values ⟨0,h⟩>0 then 1 else 0 else 1
+
+def checkVector (index : Nat) (c : VectorCase) : IO Unit := do
+  let center : Fin c.dimensions → Float := fun i => c.centers[i.val]
+  let source : EntropyVector.Words (c.dimensions*4) := fun i => c.words[i.val]
+  let some plan := prepare c.dimensions center c.scale
+    | throw (IO.userError "Valid Gaussian reference profile was rejected")
+  let parameters := parameters plan.center plan.sigma
+  let actual := GaussianVector.runWords c.dimensions parameters source
+  for i in List.finRange c.dimensions do
+    ensure ((actual i).toBits == c.bits[i.val]) s!"Gaussian vector bits changed at {index}/{i.val}"
+    ensure (!(actual i).isNaN) "Gaussian sampler returned NaN"
+    let partialResult := LocationScaleQuantile.nativeOutput .gaussian (parameters i)
+      (SeededTrials.blockEquiv c.dimensions 4 source i)
+    ensure (partialResult.map Float.toBits == c.partialBits[i.val]) "Gaussian partial/completion reference changed"
+  ensure ((classify actual).val==c.label) "Gaussian Float classifier changed"
+  let calls ← IO.mkRef (0 : Nat)
+  let replay ← fromStoredSource c.dimensions center c.scale (fun requested => do
+    ensure (requested.toNat==32) "Gaussian coordinate requested the wrong byte count"
+    let position ← calls.get
+    if h : position<c.dimensions then
+      calls.modify (·+1)
+      return EntropyVector.encode (SeededTrials.blockEquiv c.dimensions 4 source ⟨position,h⟩)
+    else throw (IO.userError "Gaussian coordinate repeated a read"))
+  ensure ((← calls.get)==c.dimensions) "Gaussian source omitted a coordinate read"
+  for i in List.finRange c.dimensions do
+    ensure ((replay i).toBits==c.bits[i.val]) "Gaussian byte-reader output differs"
+  IO.println s!"gaussian-vector-case {index} {c.dimensions}"
+
+def checkConfidence (index : Nat) (c : ConfidenceCase) : IO Unit := do
+  let center : Fin c.dimensions → Float := fun i => c.centers[i.val]
+  let some plan := prepare c.dimensions center c.scale
+    | throw (IO.userError "Valid confidence profile was rejected")
+  let source : EntropyVector.Words ((c.trials*c.dimensions)*4) := fun i => c.words[i.val]
+  let expected : Report := ⟨c.trials,c.failures,c.lower,c.upper,c.radius,c.accepted⟩
+  let actual := reportWords c.trials plan.center plan.sigma classify 1 c.level c.epsilon c.threshold c.fuel source
+  ensure (actual==expected) s!"Gaussian confidence endpoint/count changed at {index}"
+  ensure (radiusGate c.dimensions c.epsilon c.threshold==c.gate) "Gaussian CDF radius gate changed"
+  let calls ← IO.mkRef (0 : Nat)
+  let replay ← reportFromStoredSource c.trials center c.scale classify 1 c.level c.epsilon c.threshold c.fuel (fun requested => do
+    ensure (requested.toNat==32) "Confidence coordinate requested the wrong byte count"
+    let position ← calls.get
+    if h : position<c.trials*c.dimensions then
+      calls.modify (·+1)
+      return EntropyVector.encode (SeededTrials.blockEquiv (c.trials*c.dimensions) 4 source ⟨position,h⟩)
+    else throw (IO.userError "Confidence sampler repeated a read"))
+  ensure ((← calls.get)==c.trials*c.dimensions) "Confidence sampler omitted a coordinate read"
+  ensure (replay==expected) "Gaussian byte-reader confidence report changed"
+  IO.println s!"gaussian-confidence-case {index} {c.trials} {c.dimensions}"
+
+def checkFailure (index : Nat) (center scale : Float) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromStoredSource 1 (fun _ => center) scale (fun _ => do
+      calls.modify (·+1)
+      return ByteArray.mk (Array.replicate 32 0))
+    pure false
+  catch reason => pure (reason.toString=="Gaussian smoothing requires finite centers and a finite positive scale")
+  ensure (rejected && (← calls.get)==0) "Invalid stored Gaussian profile reached entropy"
+  IO.println s!"gaussian-profile-failure {index}"
+
+def checkReader (index size : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromStoredSource 1 (fun _ => 0) 1 (fun requested => do
+      ensure (requested.toNat==32) "Malformed Gaussian reader was requested the wrong size"
+      calls.modify (·+1)
+      if size==0 then throw (IO.userError "gaussian smoothing injected reader failure")
+      else return ByteArray.mk (Array.replicate size 0))
+    pure false
+  catch reason => pure (reason.toString==(if size==0 then "gaussian smoothing injected reader failure"
+    else "seed entropy source must return exactly 32 bytes"))
+  ensure (rejected && (← calls.get)==1) "Gaussian malformed reader failure was swallowed or repeated"
+  IO.println s!"gaussian-reader-failure {index}"
+
+def checkResource (index n trials : Nat) (level epsilon threshold : ℚ) (fuel : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← reportFromStoredSource trials (n := n) (fun _ => 0) 1 classify 1 level epsilon threshold fuel (fun _ => do
+      calls.modify (·+1)
+      return ByteArray.mk (Array.replicate 32 0))
+    pure false
+  catch reason => pure (reason.toString=="Invalid Gaussian confidence or resource profile")
+  ensure (rejected && (← calls.get)==0) "Invalid Gaussian confidence profile reached entropy"
+  IO.println s!"gaussian-resource-failure {index}"

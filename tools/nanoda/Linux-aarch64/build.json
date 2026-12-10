@@ -1,0 +1,16 @@
+{
+  "bytes": 1397448,
+  "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+  "cargo_lock_sha256": "b5e760944612c80f23247460dbbdfc76974274644e15aed2689652877f4ee8f2",
+  "command": [
+    "cargo",
+    "build",
+    "--release",
+    "--locked"
+  ],
+  "rustc": "rustc 1.95.0 (59807616e 2026-04-14)",
+  "sha256": "f94a8b1d40a50f8b9ce8c6141260bb5548561de72c677b8a56aa305b6bf77dcf",
+  "source_archive_sha256": "beaea6ee34af53036ac46e87fd8cb1d8040cce8520ff1a958a85e5b09d94391b",
+  "source_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "target": "aarch64-unknown-linux-gnu"
+}

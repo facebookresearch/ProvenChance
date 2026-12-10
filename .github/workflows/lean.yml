@@ -1,0 +1,97 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+name: ProvenChance verification
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  development:
+    if: github.event_name == 'pull_request'
+    runs-on: macos-15
+    timeout-minutes: 90
+    env:
+      LEAN_NUM_THREADS: "4"
+      MATHLIB_CACHE_GET_URL: ""
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Require the packaged macOS checker architecture
+        run: test "$(uname -m)" = arm64
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+      - run: python3 scripts/cache.py
+      - run: python3 scripts/check.py --quick
+  macos:
+    if: github.event_name != 'pull_request'
+    runs-on: macos-15
+    timeout-minutes: 180
+    env:
+      LEAN_NUM_THREADS: "4"
+      # Use the pinned mathlib cache client's default endpoint.
+      MATHLIB_CACHE_GET_URL: ""
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Require the packaged macOS checker architecture
+        run: test "$(uname -m)" = arm64
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+      - run: python3 scripts/cache.py
+      - name: Build, audit, test execution, and independently certify all logical declarations
+        run: python3 scripts/check.py
+      - name: Benchmark the checked macOS executables
+        run: python3 scripts/bench.py
+      - name: Preserve complete source, module, export and native execution evidence
+        run: python3 scripts/collect_evidence.py
+      - name: Generate pinned portable API documentation
+        run: python3 scripts/docs.py
+      - name: Preserve validation and independent certification records
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: verification-macos-15
+          path: |
+            docs/CERTIFICATION.json
+            docs/VALIDATION.json
+            docs/EXECUTION_WITNESSES.json
+            docs/BENCHMARKS.json
+            .lake/verification-evidence/BUNDLE.json
+            .lake/verification-evidence/*.tar.gz
+      - name: Preserve generated API documentation
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: provenchance-api
+          path: docs/api
+  ubuntu-docker:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Build clean Ubuntu and run the complete offline gate in Docker
+        run: python3 scripts/docker.py --platform linux/amd64 --cpus 2 --memory 6g
+      - name: Preserve Ubuntu container evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: verification-ubuntu-24.04-docker
+          path: |
+            docs/CONTAINER_VALIDATION.json
+            docs/platforms/ubuntu-24.04-amd64/*.json
+            docs/platforms/ubuntu-24.04-amd64/*.tar.gz
+            .lake/docker-amd64.log
+            .lake/docker-failures/

@@ -1,0 +1,20 @@
+# (c) Meta Platforms, Inc. and affiliates.
+.lake
+.scratch
+.git
+dist
+__pycache__
+**/__pycache__
+*.olean
+*.ilean
+*.o
+*.so
+*.dylib
+*.a
+.DS_Store
+docs/CERTIFICATION.json
+docs/VALIDATION.json
+docs/EXECUTION_WITNESSES.json
+docs/BENCHMARKS.json
+docs/CONTAINER_VALIDATION.json
+docs/platforms

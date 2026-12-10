@@ -1,0 +1,118 @@
+-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+module
+public import Stochastic.Sampling.Gumbel.Source
+@[expose] public section
+namespace GumbelNativeReference
+open Stochastic Stochastic.GumbelMidpoint
+
+def ensure (condition : Bool) (message : String) : IO Unit := do
+  unless condition do throw (IO.userError message)
+
+structure GumbelCase where
+  n : Nat
+  logits : _root_.Vector Float (n+1)
+  temperature : Float
+  scaled : _root_.Vector UInt64 (n+1)
+  words : _root_.Vector UInt64 (n+1)
+  points : _root_.Vector UInt64 (n+1)
+  firstLogs : _root_.Vector UInt64 (n+1)
+  clocks : _root_.Vector UInt64 (n+1)
+  secondLogs : _root_.Vector UInt64 (n+1)
+  noises : _root_.Vector UInt64 (n+1)
+  scores : _root_.Vector UInt64 (n+1)
+  label : Nat
+  budget : ℚ
+
+def checkCase (index : Nat) (c : GumbelCase) : IO Unit := do
+  let logits : Fin (c.n+1) → Float := fun i => c.logits[i.val]
+  let .ok profile := prepare logits c.temperature
+    | throw (IO.userError "Valid Gumbel profile was rejected")
+  let words : EntropyVector.Words (c.n+1) := fun i => c.words[i.val]
+  ensure (errorBudget profile.scaled==c.budget) "Gumbel computed rational budget changed"
+  for i in List.finRange (c.n+1) do
+    let code := scalarCode (words i)
+    let midpoint := point code
+    let first := CorrectLogFloat.log midpoint
+    let time := clock code
+    let second := CorrectLogFloat.log time
+    let perturbation := noise code
+    let actual := score (profile.scaled i) code
+    ensure ((profile.scaled i).toBits==c.scaled[i.val]) "Gumbel stored temperature division differs"
+    ensure (midpoint.toBits==c.points[i.val] && first.toBits==c.firstLogs[i.val]) "Gumbel midpoint or first log differs"
+    ensure (time.toBits==c.clocks[i.val] && second.toBits==c.secondLogs[i.val]) "Gumbel clock or second log differs"
+    ensure (perturbation.toBits==c.noises[i.val] && actual.toBits==c.scores[i.val]) "Gumbel noise or rounded score differs"
+  ensure ((execute profile.scaled words).val==c.label) "Gumbel array argmax differs"
+  let calls ← IO.mkRef (0 : Nat)
+  let replay ← fromStoredSource logits c.temperature (fun requested => do
+    ensure (requested.toNat==(c.n+1)*8) "Gumbel entropy byte budget differs"
+    calls.modify (·+1)
+    return EntropyVector.encode words)
+  ensure ((← calls.get)==1 && replay.val==c.label) "Gumbel complete-byte replay or read count differs"
+  IO.println s!"gumbel-case {index} {c.n+1} {c.label}"
+
+def checkReader (index size : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromStoredSource (n := 1) (fun _ => 0) 1 (fun requested => do
+      ensure (requested.toNat==16) "Gumbel rejected reader requested wrong length"
+      calls.modify (·+1)
+      if size==0 then throw (IO.userError "gumbel injected source failure")
+      else return ByteArray.mk (Array.replicate size 0))
+    pure false
+  catch reason => pure (reason.toString==(if size==0 then "gumbel injected source failure"
+    else "seed entropy source must return exactly 16 bytes"))
+  ensure (rejected && (← calls.get)==1) "Gumbel source failure was swallowed or repeated"
+  IO.println s!"gumbel-reader-failure {index}"
+
+def checkProfile (index : Nat) (logit temperature : Float) (expected : String) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromStoredSource (n := 0) (fun _ => logit) temperature (fun _ => do
+      calls.modify (·+1)
+      return ByteArray.mk (Array.replicate 8 0))
+    pure false
+  catch reason => pure (reason.toString==expected)
+  ensure (rejected && (← calls.get)==0) "Invalid Gumbel profile reached entropy"
+  IO.println s!"gumbel-profile-failure {index}"
+
+def checkResource (entries : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromStoredSource (n := entries-1) (fun _ => 0) 1 (fun requested => do
+      calls.modify (·+1)
+      ensure (requested.toNat==1200000) "Maximum Gumbel request wrapped or changed"
+      throw (IO.userError "maximum gumbel request reached reader"))
+    pure false
+  catch reason => pure (reason.toString==(if entries>150000 then "Gumbel vocabulary exceeds 150000 entries"
+    else "maximum gumbel request reached reader"))
+  ensure (rejected && (← calls.get)==(if entries>150000 then 0 else 1)) "Gumbel vocabulary boundary validation differs"
+  ensure (0<entries) "Gumbel resource test requires nonempty vector"
+  IO.println s!"gumbel-resource {entries}"
+
+def checkLargeArgmax : IO Unit := do
+  let scores := Array.ofFn (fun i : Fin 150000 => if i.val==149999 then (1 : ℚ) else 0)
+  let winner := OrderedArgmax.chooseIterative (fun i : Fin 150000 => scores[i.val]'
+    (by simp only [scores,Array.size_ofFn]; exact i.isLt))
+  ensure (winner.val==149999) "Large Gumbel argmax failed"
+  let tie := OrderedArgmax.chooseIterative (n := 149999) (fun _ => (0 : ℚ))
+  ensure (tie.val==0) "Large Gumbel tie policy failed"
+  IO.println "gumbel-large-argmax 150000"
+
+
+def checkArrayEntry : IO Unit := do
+  let emptyCalls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromArraySource #[] 1 (fun _ => do
+      emptyCalls.modify (·+1)
+      return ByteArray.mk #[])
+    pure false
+  catch reason => pure (reason.toString=="Gumbel vocabulary must be nonempty")
+  ensure (rejected && (← emptyCalls.get)==0) "Empty Gumbel array reached entropy"
+  IO.println "gumbel-array-entry empty"
+  let calls ← IO.mkRef (0 : Nat)
+  let label ← fromArraySource #[0] 1 (fun requested => do
+    ensure (requested.toNat==8) "Single-entry array requested wrong entropy size"
+    calls.modify (·+1)
+    return ByteArray.mk (Array.replicate 8 0))
+  ensure (label==0 && (← calls.get)==1) "Single-entry Gumbel array failed"
+  IO.println "gumbel-array-entry single"

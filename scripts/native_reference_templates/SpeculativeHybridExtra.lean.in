@@ -1,0 +1,57 @@
+-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+
+def runFallback (fixture : Fixture) : IO Unit := do
+  if count : 0<fixture.qbits.size then
+    if same : fixture.pbits.size=fixture.qbits.size then
+      let draft : Vector Float (fixture.qbits.size-1+1) :=
+        ⟨fixture.qbits.map Float.ofBits,by simp only [Array.size_map];omega⟩
+      let target : Vector Float (fixture.qbits.size-1+1) :=
+        ⟨fixture.pbits.map Float.ofBits,by simp only [Array.size_map];omega⟩
+      let hybrid ← match prepareHybrid target draft fixture.fuel with
+        | none => throw (IO.userError "Admitted DDG fallback profile rejected")
+        | some hybrid => pure hybrid
+      unless hybrid.gumbel.isNone && hybrid.error==fixture.errorBudget do
+        throw (IO.userError s!"Fallback mode or derived error differs: {fixture.name}")
+      unless fixture.words.size==2*hybrid.plan.toPlan.words do
+        throw (IO.userError "DDG fallback entropy length differs")
+      let bytes := EntropyVector.encode (fun i : Fin fixture.words.size => fixture.words[i.val])
+      let words ← match EntropyVector.decode (2*hybrid.plan.toPlan.words) bytes with
+        | .error reason => throw (IO.userError reason)
+        | .ok words => pure words
+      let actual := hybrid.plan.toPlan.runDualWords words
+      checkResult fixture actual
+      let calls ← IO.mkRef (0 : Nat)
+      let replay ← hybridFromStoredSource target draft fixture.fuel (fun requested => do
+        calls.modify (·+1)
+        unless requested.toNat==fixture.words.size*8 do throw (IO.userError "Fallback byte request differs")
+        return bytes)
+      unless replay==actual && (← calls.get)==1 do
+        throw (IO.userError s!"Fallback complete IO replay differs: {fixture.name}")
+      IO.println s!"hybrid-speculative-fallback {fixture.name}"
+    else throw (IO.userError "Fallback target/draft shape differs")
+  else throw (IO.userError "Fallback profile is empty")
+
+def hybridFailures : IO Unit := do
+  for mode in [:3] do
+    let calls ← IO.mkRef (0 : Nat)
+    let mut failed := false
+    try
+      let _ ← hybridFromStoredSource (#v[1,3] : Vector Float 2) (#v[0,1] : Vector Float 2) 8
+        (fun requested => do
+          calls.modify (·+1)
+          unless requested.toNat==16 do throw (IO.userError "Fallback malformed request differs")
+          if mode==2 then throw (IO.userError "Injected fallback source error")
+          return ByteArray.mk (Array.replicate (if mode==0 then 15 else 17) (0 : UInt8)))
+    catch _ => failed := true
+    unless failed && (← calls.get)==1 do throw (IO.userError "Fallback reader failure hidden")
+    IO.println s!"hybrid-speculative-reader-failure {mode}"
+  for bits in [UInt64.ofNat 0,UInt64.ofNat 9218868437227405312,
+      UInt64.ofNat 9221120237041090560,UInt64.ofNat 13830554455654793216] do
+    let calls ← IO.mkRef (0 : Nat)
+    let mut failed := false
+    try
+      let _ ← hybridFromStoredSource (#v[1] : Vector Float 1) (#v[Float.ofBits bits] : Vector Float 1) 8
+        (fun _ => do calls.modify (·+1);throw (IO.userError "Invalid fallback draft read entropy"))
+    catch _ => failed := true
+    unless failed && (← calls.get)==0 do throw (IO.userError "Invalid fallback weights reached entropy")
+    IO.println s!"hybrid-speculative-profile-failure {bits}"

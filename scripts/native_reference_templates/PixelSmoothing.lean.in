@@ -1,0 +1,95 @@
+-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+module
+public import Stochastic.Statistics.Pixel.Smoothing
+@[expose] public section
+namespace PixelNativeReference
+open Stochastic Stochastic.PixelSmoothing Stochastic.GaussianSmoothing
+
+def ensure (condition : Bool) (message : String) : IO Unit := do
+  unless condition do throw (IO.userError message)
+
+structure PixelCase where
+  dimensions : Nat
+  pixels : _root_.Vector UInt8 dimensions
+  scale : Float
+  trials : Nat
+  words : _root_.Vector UInt64 ((dimensions+trials*dimensions)*4)
+  label : Fin 2
+  failures : Nat
+  level : ℚ
+  epsilon : ℚ
+  threshold : ℚ
+  fuel : Nat
+  lower : ℚ
+  upper : ℚ
+  radius : ℚ
+  accepted : Bool
+
+def model {n : Nat} (pixels : Fin n → UInt8) : Fin 2 :=
+  if decide ((List.finRange n).foldl (fun sum i => sum+(pixels i).toNat) 0≥128*n) then 1 else 0
+
+def checkCase (index : Nat) (c : PixelCase) : IO Unit := do
+  let pixels : Fin c.dimensions → UInt8 := fun i => c.pixels[i.val]
+  let some scale := PositiveParameter.fromFloat c.scale
+    | throw (IO.userError "Valid pixel scale was rejected")
+  let source : EntropyVector.Words ((c.dimensions+c.trials*c.dimensions)*4) := fun i => c.words[i.val]
+  let expected : ChosenReport 2 := ⟨c.label,c.trials,c.failures,c.lower,c.upper,c.radius,c.accepted⟩
+  let actual := runWords c.trials pixels scale model c.level c.epsilon c.threshold c.fuel source
+  ensure (actual==expected) s!"Pixel Gaussian pilot/count/endpoint/radius differs at {index}"
+  let calls ← IO.mkRef (0 : Nat)
+  let replay ← fromPixelsSource c.trials pixels c.scale model c.level c.epsilon c.threshold c.fuel (fun requested => do
+    ensure (requested.toNat==32) "Pixel Gaussian requested wrong coordinate size"
+    let position ← calls.get
+    if h : position<c.dimensions+c.trials*c.dimensions then
+      calls.modify (·+1)
+      return EntropyVector.encode (SeededTrials.blockEquiv (c.dimensions+c.trials*c.dimensions) 4 source ⟨position,h⟩)
+    else throw (IO.userError "Pixel Gaussian repeated an entropy read"))
+  ensure ((← calls.get)==c.dimensions+c.trials*c.dimensions && replay==expected && replay.certificate==expected.certificate)
+    "Pixel Gaussian complete read/report/optional certificate differs"
+  IO.println s!"pixel-case {index} {c.label.val} {c.accepted}"
+
+def checkQuantization (bits : UInt64) (expected : UInt8) : IO Unit := do
+  ensure (roundByte (Float.ofBits bits)==expected) "Pixel Float quantization differs"
+  IO.println "pixel-quantization"
+
+def checkAllPixels : IO Unit := do
+  for i in List.finRange 256 do
+    let pixel := UInt8.ofFin i
+    ensure (quantize (pixel.toNat : ℚ)==pixel) "Exact eight-bit pixel identity failed"
+  IO.println "pixel-all-identities 256"
+
+def checkProfile (index : Nat) (scale : Float) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromPixelsSource 1 (n := 1) (fun _ => 128) scale model (1/20) (1/4) (1/2) 12 (fun _ => do
+      calls.modify (·+1)
+      return ByteArray.mk (Array.replicate 32 0))
+    pure false
+  catch reason => pure (reason.toString=="Pixel smoothing requires a finite positive scale")
+  ensure (rejected && (← calls.get)==0) "Invalid pixel scale reached entropy"
+  IO.println s!"pixel-profile-failure {index}"
+
+def checkReader (index size : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromPixelsSource 1 (n := 1) (fun _ => 128) 1 model (1/20) (1/4) (1/2) 12 (fun requested => do
+      ensure (requested.toNat==32) "Pixel malformed reader requested wrong size"
+      calls.modify (·+1)
+      if size==0 then throw (IO.userError "pixel injected source failure")
+      else return ByteArray.mk (Array.replicate size 0))
+    pure false
+  catch reason => pure (reason.toString==(if size==0 then "pixel injected source failure"
+    else "seed entropy source must return exactly 32 bytes"))
+  ensure (rejected && (← calls.get)==1) "Pixel source failure was swallowed or repeated"
+  IO.println s!"pixel-reader-failure {index}"
+
+def checkResource (index n trials : Nat) (level epsilon threshold : ℚ) (fuel : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← fromPixelsSource trials (n := n) (fun _ => 128) 1 model level epsilon threshold fuel (fun _ => do
+      calls.modify (·+1)
+      return ByteArray.mk (Array.replicate 32 0))
+    pure false
+  catch reason => pure (reason.toString=="Invalid pixel smoothing confidence or resource profile")
+  ensure (rejected && (← calls.get)==0) "Invalid pixel confidence/resource profile reached entropy"
+  IO.println s!"pixel-resource-failure {index}"

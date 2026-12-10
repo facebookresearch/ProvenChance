@@ -1,0 +1,683 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProvenChance CLI output",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "program_version",
+    "observations",
+    "samples",
+    "samples_used",
+    "status",
+    "seed",
+    "seed_source",
+    "backend",
+    "algorithm",
+    "rng_protocol",
+    "probability_model",
+    "probability_assumption",
+    "probability_bound_basis",
+    "probability_bound_target",
+    "ensemble_bound_proved",
+    "seed_fallback",
+    "numerical_fallback",
+    "sampling_fallback",
+    "result_encoding",
+    "population_mean_exact",
+    "population_variance_exact",
+    "reference_estimate_exact",
+    "returned_value_exact",
+    "arithmetic_error_exact",
+    "deterministic_deviation_exact"
+  ],
+  "$defs": {
+    "rational": {
+      "type": "string",
+      "pattern": "^-?[0-9]+(/[1-9][0-9]*)?$"
+    },
+    "positiveRational": {
+      "type": "string",
+      "pattern": "^[1-9][0-9]*(/[1-9][0-9]*)?$"
+    },
+    "uint64": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "maxLength": 20,
+      "description": "Unsigned 64-bit decimal text; consumers must additionally check the semantic maximum 18446744073709551615."
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 3
+    },
+    "program_version": {
+      "const": "0.4.0-rc.2"
+    },
+    "observations": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100000
+    },
+    "samples": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000000
+    },
+    "samples_used": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000,
+      "description": "Retained estimator updates; fallback discards any partial sampled computation and reports zero."
+    },
+    "status": {
+      "enum": [
+        "fixed",
+        "stopped",
+        "timeout",
+        "seed_fallback",
+        "sampling_fallback"
+      ]
+    },
+    "seed": {
+      "$ref": "#/$defs/uint64"
+    },
+    "seed_source": {
+      "enum": [
+        "explicit_fixed_seed",
+        "system_entropy"
+      ]
+    },
+    "backend": {
+      "enum": [
+        "rational",
+        "float",
+        "certified"
+      ]
+    },
+    "algorithm": {
+      "enum": [
+        "mean",
+        "sgd"
+      ]
+    },
+    "rng_protocol": {
+      "enum": [
+        "finite_seed_v1",
+        "splitmix64_rejection_v1"
+      ]
+    },
+    "probability_model": {
+      "enum": [
+        "uniform_uint64_seed",
+        "arbitrary_seed_law"
+      ]
+    },
+    "probability_assumption": {
+      "type": "string"
+    },
+    "probability_bound_basis": {
+      "enum": [
+        "pairwise_independence_with_residue_bias",
+        "unit_bound"
+      ]
+    },
+    "probability_bound_target": {
+      "enum": [
+        "returned_value",
+        "reference_timeout"
+      ]
+    },
+    "ensemble_bound_proved": {
+      "type": "boolean"
+    },
+    "seed_fallback": {
+      "type": "boolean"
+    },
+    "numerical_fallback": {
+      "type": "boolean"
+    },
+    "sampling_fallback": {
+      "type": "boolean"
+    },
+    "result_encoding": {
+      "enum": [
+        "rational",
+        "float64"
+      ]
+    },
+    "sample_mean": {
+      "type": "string"
+    },
+    "sgd_estimate": {
+      "type": "string"
+    },
+    "initial_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "initial_float": {
+      "type": "string"
+    },
+    "population_mean_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "population_variance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "reference_estimate_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "returned_value_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "arithmetic_error_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "deterministic_deviation_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "residue_mean_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "residue_variance_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "residue_bias_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "float_bits": {
+      "$ref": "#/$defs/uint64"
+    },
+    "represented_float_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "sampling_diagnostic": {
+      "type": "string"
+    },
+    "epsilon_exact": {
+      "$ref": "#/$defs/positiveRational"
+    },
+    "reference_deviation_threshold_exact": {
+      "$ref": "#/$defs/positiveRational"
+    },
+    "deviation_threshold_exact": {
+      "$ref": "#/$defs/positiveRational"
+    },
+    "deviation_probability_bound_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "stopping_tolerance_exact": {
+      "$ref": "#/$defs/positiveRational"
+    },
+    "returned_stopping_threshold_exact": {
+      "$ref": "#/$defs/positiveRational"
+    },
+    "timeout_probability_bound_exact": {
+      "$ref": "#/$defs/rational"
+    },
+    "stopping_halted": {
+      "type": "boolean"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "algorithm": {
+            "const": "mean"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "sample_mean"
+        ],
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "sgd_estimate"
+              ]
+            },
+            {
+              "required": [
+                "initial_exact"
+              ]
+            },
+            {
+              "required": [
+                "initial_float"
+              ]
+            }
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "sgd_estimate",
+          "initial_exact",
+          "initial_float"
+        ],
+        "not": {
+          "required": [
+            "sample_mean"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "rng_protocol": {
+            "const": "finite_seed_v1"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "residue_mean_exact",
+          "residue_variance_exact",
+          "residue_bias_exact"
+        ],
+        "properties": {
+          "probability_model": {
+            "const": "uniform_uint64_seed"
+          },
+          "probability_bound_basis": {
+            "const": "pairwise_independence_with_residue_bias"
+          },
+          "ensemble_bound_proved": {
+            "const": true
+          },
+          "sampling_fallback": {
+            "const": false
+          }
+        },
+        "not": {
+          "required": [
+            "sampling_diagnostic"
+          ]
+        }
+      },
+      "else": {
+        "properties": {
+          "probability_model": {
+            "const": "arbitrary_seed_law"
+          },
+          "probability_bound_basis": {
+            "const": "unit_bound"
+          },
+          "ensemble_bound_proved": {
+            "const": false
+          },
+          "seed_fallback": {
+            "const": false
+          },
+          "deviation_probability_bound_exact": {
+            "const": "1"
+          },
+          "timeout_probability_bound_exact": {
+            "const": "1"
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "residue_mean_exact"
+              ]
+            },
+            {
+              "required": [
+                "residue_variance_exact"
+              ]
+            },
+            {
+              "required": [
+                "residue_bias_exact"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "result_encoding": {
+            "const": "float64"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "float_bits",
+          "represented_float_exact"
+        ],
+        "properties": {
+          "backend": {
+            "enum": [
+              "float",
+              "certified"
+            ]
+          },
+          "seed_fallback": {
+            "const": false
+          },
+          "numerical_fallback": {
+            "const": false
+          },
+          "sampling_fallback": {
+            "const": false
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "arithmetic_error_exact": {
+            "const": "0"
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "float_bits"
+              ]
+            },
+            {
+              "required": [
+                "represented_float_exact"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "backend": {
+            "const": "rational"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result_encoding": {
+            "const": "rational"
+          },
+          "numerical_fallback": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "numerical_fallback": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "result_encoding": {
+            "const": "rational"
+          },
+          "backend": {
+            "enum": [
+              "float",
+              "certified"
+            ]
+          },
+          "seed_fallback": {
+            "const": false
+          },
+          "sampling_fallback": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "seed_fallback": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "seed_fallback"
+          },
+          "samples_used": {
+            "const": 0
+          },
+          "result_encoding": {
+            "const": "rational"
+          },
+          "deterministic_deviation_exact": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "sampling_fallback": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "sampling_diagnostic"
+        ],
+        "properties": {
+          "status": {
+            "const": "sampling_fallback"
+          },
+          "samples_used": {
+            "const": 0
+          },
+          "result_encoding": {
+            "const": "rational"
+          },
+          "deterministic_deviation_exact": {
+            "const": "0"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "epsilon_exact"
+        ]
+      },
+      "then": {
+        "required": [
+          "reference_deviation_threshold_exact",
+          "deviation_threshold_exact",
+          "deviation_probability_bound_exact"
+        ],
+        "properties": {
+          "probability_bound_target": {
+            "const": "returned_value"
+          }
+        },
+        "not": {
+          "required": [
+            "stopping_tolerance_exact"
+          ]
+        }
+      },
+      "else": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "reference_deviation_threshold_exact"
+              ]
+            },
+            {
+              "required": [
+                "deviation_threshold_exact"
+              ]
+            },
+            {
+              "required": [
+                "deviation_probability_bound_exact"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "stopping_tolerance_exact"
+        ]
+      },
+      "then": {
+        "required": [
+          "returned_stopping_threshold_exact",
+          "timeout_probability_bound_exact",
+          "stopping_halted"
+        ],
+        "properties": {
+          "algorithm": {
+            "const": "sgd"
+          },
+          "probability_bound_target": {
+            "const": "reference_timeout"
+          },
+          "status": {
+            "enum": [
+              "stopped",
+              "timeout",
+              "seed_fallback",
+              "sampling_fallback"
+            ]
+          }
+        },
+        "not": {
+          "required": [
+            "epsilon_exact"
+          ]
+        }
+      },
+      "else": {
+        "properties": {
+          "probability_bound_target": {
+            "const": "returned_value"
+          },
+          "status": {
+            "enum": [
+              "fixed",
+              "seed_fallback",
+              "sampling_fallback"
+            ]
+          }
+        },
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "returned_stopping_threshold_exact"
+              ]
+            },
+            {
+              "required": [
+                "timeout_probability_bound_exact"
+              ]
+            },
+            {
+              "required": [
+                "stopping_halted"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "stopped"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "stopping_tolerance_exact"
+        ],
+        "properties": {
+          "stopping_halted": {
+            "const": true
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "timeout"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "stopping_tolerance_exact"
+        ],
+        "properties": {
+          "stopping_halted": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "seed_fallback"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "seed_fallback": {
+            "const": true
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "sampling_fallback"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "sampling_fallback": {
+            "const": true
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": false,
+  "$id": "urn:provenchance:cli-output:v3"
+}

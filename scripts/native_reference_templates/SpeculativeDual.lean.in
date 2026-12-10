@@ -1,0 +1,123 @@
+-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+module
+public import Stochastic.Sampling.Speculative.DualKey.Source
+@[expose] public section
+namespace SpeculativeDualNativeReference
+open Stochastic Stochastic.Speculative
+
+structure Fixture where
+  name : String
+  pbits : Array UInt64
+  qbits : Array UInt64
+  words : Array UInt64
+  fuel : Nat
+  draft : Option Nat
+  output : Option Nat
+  accepted : Option Bool
+  cost : Nat
+  draftStage : Option Nat
+  draftCost : Nat
+  correctionCost : Nat
+
+def checkResult (fixture : Fixture) {M : Nat} (actual : Option (Outcome M) × Nat) : IO Unit := do
+  unless actual.2==fixture.cost do throw (IO.userError s!"dual bit cost differs: {fixture.name}")
+  match actual.1,fixture.draft,fixture.output,fixture.accepted with
+  | none,none,none,none => pure ()
+  | some value,some draft,some output,some accepted =>
+      unless value.draft.val==draft && value.output.val==output && value.accepted==accepted do
+        throw (IO.userError s!"dual outcome/acceptance differs: {fixture.name}")
+  | _,_,_,_ => throw (IO.userError s!"dual optional outcome differs: {fixture.name}")
+
+def runCase (fixture : Fixture) : IO Unit := do
+  if hq : fixture.qbits.size=fixture.pbits.size then
+    let target : Vector Float fixture.pbits.size :=
+      ⟨fixture.pbits.map Float.ofBits,by simp only [Array.size_map]⟩
+    let draft : Vector Float fixture.pbits.size :=
+      ⟨fixture.qbits.map Float.ofBits,by simpa only [Array.size_map] using hq⟩
+
+    match prepareFloat target draft fixture.fuel with
+    | none => throw (IO.userError s!"valid dual Float profile rejected: {fixture.name}")
+    | some floatPlan =>
+      let plan := floatPlan.toPlan
+      unless fixture.words.size==2*plan.words do throw (IO.userError "dual reference entropy size differs")
+      let bytes := EntropyVector.encode (fun i : Fin fixture.words.size => fixture.words[i.val])
+      let source ← match EntropyVector.decode (2*plan.words) bytes with
+        | .error reason => throw (IO.userError reason)
+        | .ok words => pure words
+      let actual := plan.runDualWords source
+      checkResult fixture actual
+      let keys := DualPolynomialKeys.split plan.words source
+      let draftResult := BitProgram.fromWords (plan.pair.draft.sampler plan.fuel) plan.single_word_budget (keys 0)
+      unless draftResult.1.map Fin.val==fixture.draftStage && draftResult.2==fixture.draftCost do
+        throw (IO.userError s!"dual draft-stage reference differs: {fixture.name}")
+      match draftResult.1 with
+      | none => unless fixture.correctionCost==0 do throw (IO.userError "dual exhausted draft ran correction")
+      | some i =>
+          let corrected := BitProgram.fromWords (plan.pair.correction i plan.fuel) plan.single_word_budget (keys 1)
+          unless corrected.2==fixture.correctionCost do throw (IO.userError s!"dual correction-stage cost differs: {fixture.name}")
+      match plan.interpretDualRead (.ok bytes) with
+      | .error reason => throw (IO.userError reason)
+      | .ok value => unless value==actual do throw (IO.userError "dual pure read replay differs")
+      let calls ← IO.mkRef (0 : Nat)
+      let result ← floatFromDualWholeSource target draft fixture.fuel (fun requested => do
+        calls.modify (·+1)
+        unless requested.toNat==fixture.words.size*8 do throw (IO.userError "dual whole source request differs")
+        return bytes)
+      unless result==some actual && (← calls.get)==1 do throw (IO.userError s!"dual actual one-read replay differs: {fixture.name}")
+      IO.println s!"dual-speculative-case {fixture.name}"
+  else throw (IO.userError "dual reference shape differs")
+
+def readerFailures : IO Unit := do
+  let target : Vector Float 2 := #v[1,3]
+  let draft : Vector Float 2 := #v[3,1]
+  for mode in [:3] do
+    let calls ← IO.mkRef (0 : Nat)
+    let mut rejected := false
+    try
+      let _ ← floatFromDualWholeSource target draft 8 (fun requested => do
+        calls.modify (·+1)
+        unless requested.toNat==16 do throw (IO.userError "dual malformed-source request differs")
+        if mode==2 then throw (IO.userError "dual source exception")
+        return ByteArray.mk (Array.replicate (if mode==0 then 15 else 17) (0 : UInt8)))
+    catch _ => rejected := true
+    unless rejected && (← calls.get)==1 do throw (IO.userError "dual reader failure was hidden")
+    IO.println s!"dual-speculative-failure reader-{mode}"
+  for bits in [UInt64.ofNat 9221120237041090560,UInt64.ofNat 9218868437227405312,
+      UInt64.ofNat 13830554455654793216,UInt64.ofNat 0] do
+    let invalid : Vector Float 1 := #v[Float.ofBits bits]
+    let calls ← IO.mkRef (0 : Nat)
+    let result ← floatFromDualWholeSource invalid (#v[1] : Vector Float 1) 8
+      (fun _ => do calls.modify (·+1);throw (IO.userError "invalid dual profile read entropy"))
+    unless result.isNone && (← calls.get)==0 do throw (IO.userError "dual invalid weight preflight differs")
+    IO.println s!"dual-speculative-failure weight-{bits}"
+  let calls ← IO.mkRef (0 : Nat)
+  let result ← floatFromDualWholeSource target draft 4097
+    (fun _ => do calls.modify (·+1);throw (IO.userError "invalid dual fuel read entropy"))
+  unless result.isNone && (← calls.get)==0 do throw (IO.userError "dual invalid fuel preflight differs")
+  IO.println "dual-speculative-failure fuel"
+
+def codecCases : IO Unit := do
+  for width in [0,1,2,8,32,128,2048] do
+    let source := fun i : Fin (2*width) => UInt64.ofNat (i.val*104729+17)
+    let bytes := EntropyVector.encode source
+    let calls ← IO.mkRef (0 : Nat)
+    let keys ← DualPolynomialKeys.fromSource width (fun requested => do
+      calls.modify (·+1)
+      unless requested.toNat==16*width do throw (IO.userError "dual key codec request differs")
+      return bytes)
+    for row in List.finRange 2 do
+      for column in List.finRange width do
+        unless (keys row column).toNat==(row.val*width+column.val)*104729+17 do
+          throw (IO.userError "dual key partition differs")
+    unless (← calls.get)==1 do throw (IO.userError "dual key codec repeated source")
+    IO.println s!"dual-key-codec {width}"
+  let calls ← IO.mkRef (0 : Nat)
+  let mut rejected := false
+  try
+    let _ ← DualPolynomialKeys.fromSource 2049
+      (fun _ => do calls.modify (·+1);throw (IO.userError "dual oversized key read entropy"))
+  catch _ => rejected := true
+  unless rejected && (← calls.get)==0 do throw (IO.userError "dual oversized key preflight differs")
+  IO.println "dual-key-failure allocation"
+
+-- Generated fixture batches and the entry point follow this template.

@@ -1,0 +1,119 @@
+-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+module
+public import Stochastic.Sampling.Speculative.Gumbel.Source
+@[expose] public section
+namespace SpeculativeGumbelNativeReference
+open Stochastic Stochastic.Speculative
+
+structure Fixture where
+  name : String
+  pbits : Array UInt64
+  qbits : Array UInt64
+  logitsBits : Array UInt64
+  words : Array UInt64
+  scoresBits : Array UInt64
+  fuel : Nat
+  draft : Nat
+  output : Option Nat
+  accepted : Option Bool
+  cost : Nat
+  errorBudget : Rat
+
+def checkResult (fixture : Fixture) {M : Nat} (actual : Option (Outcome M) × Nat) : IO Unit := do
+  unless actual.2==fixture.cost do throw (IO.userError s!"Gumbel correction cost differs: {fixture.name}")
+  match actual.1,fixture.output,fixture.accepted with
+  | none,none,none => pure ()
+  | some value,some output,some accepted =>
+      unless value.draft.val==fixture.draft && value.output.val==output && value.accepted==accepted do
+        throw (IO.userError s!"Gumbel correction output or acceptance differs: {fixture.name}")
+  | _,_,_ => throw (IO.userError s!"Gumbel correction optional outcome differs: {fixture.name}")
+
+def runCase (fixture : Fixture) : IO Unit := do
+  if count : 0<fixture.qbits.size then
+    if same : fixture.pbits.size=fixture.qbits.size then
+      let draft : Vector Float (fixture.qbits.size-1+1) :=
+        ⟨fixture.qbits.map Float.ofBits,by simp only [Array.size_map];omega⟩
+      let target : Vector Float (fixture.qbits.size-1+1) :=
+        ⟨fixture.pbits.map Float.ofBits,by simp only [Array.size_map];omega⟩
+      let profile ← match GumbelWeights.prepare draft with
+        | .error reason => throw (IO.userError reason)
+        | .ok profile => pure profile
+      let plan ← match prepareFloat target draft fixture.fuel with
+        | none => throw (IO.userError "Valid weighted speculative profile rejected")
+        | some plan => pure plan
+      unless fixture.words.size==fixture.qbits.size+plan.toPlan.words do
+        throw (IO.userError "Weighted speculative entropy length differs")
+      let bytes := EntropyVector.encode (fun i : Fin fixture.words.size => fixture.words[i.val])
+      let words ← match EntropyVector.decode (fixture.qbits.size-1+1+plan.toPlan.words) bytes with
+        | .error reason => throw (IO.userError reason)
+        | .ok words => pure words
+      let keys := IndependentWordBlocks.split (fixture.qbits.size-1+1) plan.toPlan.words words
+      for i in List.finRange (fixture.qbits.size-1+1) do
+        unless (profile.logits i).toBits==fixture.logitsBits[i.val]! do
+          throw (IO.userError s!"Native correctly rounded weight log differs: {fixture.name}")
+        unless (GumbelMidpoint.score (profile.logits i) (GumbelMidpoint.scalarCode (keys.1 i))).toBits==fixture.scoresBits[i.val]! do
+          throw (IO.userError s!"Native weighted Gumbel score differs: {fixture.name}")
+      unless (GumbelMidpoint.execute profile.logits keys.1).val==fixture.draft do
+        throw (IO.userError s!"Native weighted Gumbel proposal differs: {fixture.name}")
+      unless profile.speculativeError plan.fuel==fixture.errorBudget do
+        throw (IO.userError s!"Computed weighted Gumbel error differs: {fixture.name}")
+      let actual := plan.toPlan.runGumbelWords profile.preparedScores words
+      checkResult fixture actual
+      let calls ← IO.mkRef (0 : Nat)
+      let replay ← GumbelWeights.fromStoredSource target draft fixture.fuel (fun requested => do
+        calls.modify (·+1)
+        unless requested.toNat==fixture.words.size*8 do throw (IO.userError "Weighted speculative byte request differs")
+        return bytes)
+      unless replay==actual && (← calls.get)==1 do
+        throw (IO.userError s!"Weighted speculative one-read replay differs: {fixture.name}")
+      IO.println s!"gumbel-speculative-case {fixture.name}"
+    else throw (IO.userError "Weighted speculative reference shape differs")
+  else throw (IO.userError "Weighted speculative reference is empty")
+
+def readerFailures : IO Unit := do
+  let target : Vector Float 2 := #v[1,3]
+  let draft : Vector Float 2 := #v[3,1]
+  for mode in [:3] do
+    let calls ← IO.mkRef (0 : Nat)
+    let mut rejected := false
+    try
+      let _ ← GumbelWeights.fromStoredSource target draft 8 (fun requested => do
+        calls.modify (·+1)
+        unless requested.toNat==24 do throw (IO.userError "Weighted speculative failure request differs")
+        if mode==2 then throw (IO.userError "Injected weighted speculative reader failure")
+        return ByteArray.mk (Array.replicate (if mode==0 then 23 else 25) (0 : UInt8)))
+    catch _ => rejected := true
+    unless rejected && (← calls.get)==1 do throw (IO.userError "Weighted speculative reader failure hidden")
+    IO.println s!"gumbel-speculative-reader-failure {mode}"
+  for bits in [UInt64.ofNat 0,UInt64.ofNat 1,UInt64.ofNat 9218868437227405312,
+      UInt64.ofNat 9221120237041090560,UInt64.ofNat 13830554455654793216,UInt64.ofNat 4764808405758050304] do
+    let invalid : Vector Float 1 := #v[Float.ofBits bits]
+    let calls ← IO.mkRef (0 : Nat)
+    let mut rejected := false
+    try
+      let _ ← GumbelWeights.fromStoredSource (#v[1] : Vector Float 1) invalid 8
+        (fun _ => do calls.modify (·+1);throw (IO.userError "Invalid Gumbel draft read entropy"))
+    catch _ => rejected := true
+    unless rejected && (← calls.get)==0 do throw (IO.userError "Invalid Gumbel draft validation differs")
+    IO.println s!"gumbel-speculative-profile-failure draft-{bits}"
+  for bits in [UInt64.ofNat 0,UInt64.ofNat 9218868437227405312,
+      UInt64.ofNat 9221120237041090560,UInt64.ofNat 13830554455654793216] do
+    let invalid : Vector Float 1 := #v[Float.ofBits bits]
+    let calls ← IO.mkRef (0 : Nat)
+    let mut rejected := false
+    try
+      let _ ← GumbelWeights.fromStoredSource invalid (#v[1] : Vector Float 1) 8
+        (fun _ => do calls.modify (·+1);throw (IO.userError "Invalid target read entropy"))
+    catch _ => rejected := true
+    unless rejected && (← calls.get)==0 do throw (IO.userError "Invalid target validation differs")
+    IO.println s!"gumbel-speculative-profile-failure target-{bits}"
+  let calls ← IO.mkRef (0 : Nat)
+  let mut rejected := false
+  try
+    let _ ← GumbelWeights.fromStoredSource target draft 4097
+      (fun _ => do calls.modify (·+1);throw (IO.userError "Invalid correction fuel read entropy"))
+  catch _ => rejected := true
+  unless rejected && (← calls.get)==0 do throw (IO.userError "Invalid correction fuel validation differs")
+  IO.println "gumbel-speculative-profile-failure fuel"
+
+-- Independent fixture declarations follow this template.

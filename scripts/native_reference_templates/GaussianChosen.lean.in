@@ -1,0 +1,92 @@
+-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+module
+public import Stochastic.Statistics.GaussianSmoothing.ChosenSource
+@[expose] public section
+namespace GaussianChosenNativeReference
+open Stochastic Stochastic.GaussianSmoothing
+
+def ensure (condition : Bool) (message : String) : IO Unit := do
+  unless condition do throw (IO.userError message)
+
+structure ChosenCase where
+  dimensions : Nat
+  centers : _root_.Vector Float dimensions
+  scale : Float
+  trials : Nat
+  words : _root_.Vector UInt64 ((dimensions+trials*dimensions)*4)
+  label : Fin 2
+  failures : Nat
+  level : ℚ
+  epsilon : ℚ
+  threshold : ℚ
+  fuel : Nat
+  lower : ℚ
+  upper : ℚ
+  radius : ℚ
+  gate : Bool
+  accepted : Bool
+
+def classify {n : Nat} (values : Fin n → Float) : Fin 2 :=
+  if h : 0<n then if values ⟨0,h⟩>0 then 1 else 0 else 1
+
+def checkChosen (index : Nat) (c : ChosenCase) : IO Unit := do
+  let center : Fin c.dimensions → Float := fun i => c.centers[i.val]
+  let some plan := prepare c.dimensions center c.scale
+    | throw (IO.userError "Valid chosen-class Gaussian profile was rejected")
+  let source : EntropyVector.Words ((c.dimensions+c.trials*c.dimensions)*4) := fun i => c.words[i.val]
+  let expected : ChosenReport 2 := ⟨c.label,c.trials,c.failures,c.lower,c.upper,c.radius,c.accepted⟩
+  let actual := runChosenWords c.trials plan.center plan.sigma classify c.level c.epsilon c.threshold c.fuel source
+  ensure (actual==expected) s!"Chosen Gaussian pilot/count/report changed at {index}"
+  ensure (radiusGate c.dimensions c.epsilon c.threshold==c.gate) "Chosen Gaussian CDF gate changed"
+  let expectedCertificate := if c.accepted then some (c.label,c.radius) else none
+  ensure (actual.certificate==expectedCertificate) "Chosen Gaussian optional certificate changed"
+  let calls ← IO.mkRef (0 : Nat)
+  let replay ← chosenFromStoredSource c.trials center c.scale classify c.level c.epsilon c.threshold c.fuel (fun requested => do
+    ensure (requested.toNat==32) "Chosen Gaussian requested the wrong chunk size"
+    let position ← calls.get
+    if h : position<c.dimensions+c.trials*c.dimensions then
+      calls.modify (·+1)
+      return EntropyVector.encode (SeededTrials.blockEquiv (c.dimensions+c.trials*c.dimensions) 4 source ⟨position,h⟩)
+    else throw (IO.userError "Chosen Gaussian repeated an entropy read"))
+  ensure ((← calls.get)==c.dimensions+c.trials*c.dimensions) "Chosen Gaussian omitted the pilot or confidence reads"
+  ensure (replay==expected && replay.certificate==expectedCertificate) "Chosen Gaussian reader/report/certificate differs"
+  IO.println s!"gaussian-chosen-case {index} {c.dimensions} {c.trials} {c.label.val} {c.accepted}"
+
+def checkReader (index dimensions failurePosition size : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← chosenFromStoredSource 2 (n := dimensions) (fun _ => 0) 1 classify (1/20) (1/4) (1/2) 12 (fun requested => do
+      ensure (requested.toNat==32) "Chosen Gaussian malformed reader request differs"
+      let position ← calls.get
+      calls.modify (·+1)
+      if position==failurePosition then
+        if size==0 then throw (IO.userError "chosen gaussian injected source failure")
+        else return ByteArray.mk (Array.replicate size 0)
+      else return ByteArray.mk (Array.replicate 32 0))
+    pure false
+  catch reason => pure (reason.toString==(if size==0 then "chosen gaussian injected source failure"
+    else "seed entropy source must return exactly 32 bytes"))
+  ensure (rejected && (← calls.get)==failurePosition+1) "Chosen Gaussian source failure was swallowed or repeated"
+  IO.println s!"gaussian-chosen-reader-failure {index}"
+
+def checkProfile (index : Nat) (center scale : Float) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← chosenFromStoredSource 1 (n := 1) (fun _ => center) scale classify (1/20) (1/4) (1/2) 12 (fun _ => do
+      calls.modify (·+1)
+      return ByteArray.mk (Array.replicate 32 0))
+    pure false
+  catch reason => pure (reason.toString=="Gaussian smoothing requires finite centers and a finite positive scale")
+  ensure (rejected && (← calls.get)==0) "Chosen Gaussian invalid stored profile reached entropy"
+  IO.println s!"gaussian-chosen-profile-failure {index}"
+
+def checkResource (index dimensions trials : Nat) (level epsilon threshold : ℚ) (fuel : Nat) : IO Unit := do
+  let calls ← IO.mkRef (0 : Nat)
+  let rejected ← try
+    let _ ← chosenFromStoredSource trials (n := dimensions) (fun _ => 0) 1 classify level epsilon threshold fuel (fun _ => do
+      calls.modify (·+1)
+      return ByteArray.mk (Array.replicate 32 0))
+    pure false
+  catch reason => pure (reason.toString=="Invalid Gaussian confidence or resource profile")
+  ensure (rejected && (← calls.get)==0) "Chosen Gaussian resource validation omitted the pilot budget"
+  IO.println s!"gaussian-chosen-resource-failure {index}"

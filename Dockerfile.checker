@@ -1,0 +1,32 @@
+# Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
+FROM --platform=$BUILDPLATFORM rust:1.95.0-slim-bookworm@sha256:d7482085ff5b415f84dba5647ae71606650bdef00db7aeb69f4b3d170c3e4082 AS builder
+ARG BUILDPLATFORM
+ARG TARGETPLATFORM
+RUN apt-get update && apt-get install --yes --no-install-recommends python3 \
+    && if [ "$BUILDPLATFORM" != "$TARGETPLATFORM" ]; then \
+         case "$TARGETPLATFORM" in \
+           linux/amd64) apt-get install --yes --no-install-recommends gcc-x86-64-linux-gnu libc6-dev-amd64-cross ;; \
+           linux/arm64) apt-get install --yes --no-install-recommends gcc-aarch64-linux-gnu libc6-dev-arm64-cross ;; \
+           *) exit 1 ;; \
+         esac; \
+       fi \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /opt/provenchance
+COPY scripts/nanoda.py scripts/verification.py scripts/nanoda-source.json /opt/provenchance/scripts/
+COPY tools/nanoda /opt/provenchance/tools/nanoda
+RUN case "$TARGETPLATFORM" in \
+      linux/amd64) checker_target=x86_64-unknown-linux-gnu ;; \
+      linux/arm64) checker_target=aarch64-unknown-linux-gnu ;; \
+      *) exit 1 ;; \
+    esac \
+    && if [ "$BUILDPLATFORM" != "$TARGETPLATFORM" ]; then \
+         rustup target add "$checker_target" \
+         && case "$TARGETPLATFORM" in \
+              linux/amd64) export CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_LINKER=x86_64-linux-gnu-gcc ;; \
+              linux/arm64) export CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_LINKER=aarch64-linux-gnu-gcc ;; \
+            esac; \
+       fi \
+    && python3 scripts/nanoda.py --build-candidate /out/nanoda_bin --target "$checker_target"
+
+FROM scratch AS artifacts
+COPY --from=builder /out/ /

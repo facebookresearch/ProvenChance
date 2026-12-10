@@ -1,0 +1,63 @@
+{
+  "cargo_lock_sha256": "b5e760944612c80f23247460dbbdfc76974274644e15aed2689652877f4ee8f2",
+  "commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "name": "nanoda",
+  "platforms": {
+    "Darwin-arm64": {
+      "build_record": "tools/nanoda/Darwin-arm64/build.json",
+      "bytes": 1223328,
+      "minimum_os": "11.0",
+      "path": "tools/nanoda/Darwin-arm64/nanoda_bin",
+      "sha256": "d624b8cb3892f33c26a6519c0807d9d7f173ddcb038d2d7695f8dc196296a3ab",
+      "target": "aarch64-apple-darwin"
+    },
+    "Linux-aarch64": {
+      "build_record": "tools/nanoda/Linux-aarch64/build.json",
+      "bytes": 1397448,
+      "minimum_os": "glibc 2.36",
+      "path": "tools/nanoda/Linux-aarch64/nanoda_bin",
+      "sha256": "f94a8b1d40a50f8b9ce8c6141260bb5548561de72c677b8a56aa305b6bf77dcf",
+      "target": "aarch64-unknown-linux-gnu"
+    },
+    "Linux-x86_64": {
+      "build_record": "tools/nanoda/Linux-x86_64/build.json",
+      "bytes": 1372344,
+      "minimum_os": "glibc 2.36",
+      "path": "tools/nanoda/Linux-x86_64/nanoda_bin",
+      "sha256": "8dab95bcab8a6feeaf0172d59e190178cf94678426fc62e914d95b13eab4e4fb",
+      "target": "x86_64-unknown-linux-gnu"
+    }
+  },
+  "repository": "https://github.com/ammkrn/nanoda_lib",
+  "resources": {
+    "tools/nanoda/Darwin-arm64/build.json": {
+      "bytes": 588,
+      "sha256": "5b4dd15e6452e9ee68adead9b0eb61f2ab818d80d053fa7028005fdacb35ace5"
+    },
+    "tools/nanoda/Linux-aarch64/build.json": {
+      "bytes": 571,
+      "sha256": "f0c02debb1b2f795aa8aa49b9d9a8dcdd456a51efad273c293ed9d39d8a2b605"
+    },
+    "tools/nanoda/Linux-x86_64/build.json": {
+      "bytes": 618,
+      "sha256": "a39f1e07c4c5c386d21eb90ff09355670292a0716c0bc9799b2f879747e1913f"
+    },
+    "tools/nanoda/RUST_NOTICES.txt": {
+      "bytes": 13230,
+      "sha256": "7e467ab66754616fff2f2206a78a22d58787cf65004647e61ca02bf5e3ba0b82"
+    },
+    "tools/nanoda/THIRD_PARTY_LICENSES.txt": {
+      "bytes": 317887,
+      "sha256": "3d8fa9a100f66f5bc3eda684da3ad291ff1a46d070d03c0fe2c3b24aaeb12dd5"
+    }
+  },
+  "rust_version": "1.95.0",
+  "schema_version": 1,
+  "source": {
+    "bytes": 97298,
+    "path": "tools/nanoda/source.tar.gz",
+    "sha256": "beaea6ee34af53036ac46e87fd8cb1d8040cce8520ff1a958a85e5b09d94391b",
+    "url": "https://codeload.github.com/ammkrn/nanoda_lib/tar.gz/7aa17cf6d5aca6a298db935f5a317076db2d1e25"
+  },
+  "version": "nanoda_bin 0.4.33"
+}
