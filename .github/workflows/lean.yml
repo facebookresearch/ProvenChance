@@ -15,7 +15,7 @@ jobs:
   development:
     if: github.event_name == 'pull_request'
     runs-on: macos-15
-    timeout-minutes: 90
+    timeout-minutes: 240
     env:
       LEAN_NUM_THREADS: "4"
       MATHLIB_CACHE_GET_URL: ""
@@ -23,6 +23,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Require the packaged macOS checker architecture
         run: test "$(uname -m)" = arm64
+      # The runner's default python3 has no wheels for the hash-pinned schema validator.
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.14"
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
           auto-config: "false"
@@ -32,10 +36,36 @@ jobs:
           use-mathlib-cache: "false"
       - run: python3 scripts/cache.py
       - run: python3 scripts/check.py --quick
+  # Pushes to main run the quick gate; the full macOS gate takes longer than a 3-core runner allows per push.
   macos:
-    if: github.event_name != 'pull_request'
+    if: github.event_name == 'push' && github.ref_type == 'branch'
     runs-on: macos-15
-    timeout-minutes: 180
+    timeout-minutes: 240
+    env:
+      LEAN_NUM_THREADS: "4"
+      MATHLIB_CACHE_GET_URL: ""
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Require the packaged macOS checker architecture
+        run: test "$(uname -m)" = arm64
+      # The runner's default python3 has no wheels for the hash-pinned schema validator.
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.14"
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+      - run: python3 scripts/cache.py
+      - name: Build, audit and test
+        run: python3 scripts/check.py --quick
+  macos-full:
+    if: github.event_name == 'workflow_dispatch' || github.ref_type == 'tag'
+    runs-on: macos-15
+    timeout-minutes: 360
     env:
       LEAN_NUM_THREADS: "4"
       # Use the pinned mathlib cache client's default endpoint.
@@ -44,6 +74,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - name: Require the packaged macOS checker architecture
         run: test "$(uname -m)" = arm64
+      # The runner's default python3 has no wheels for the hash-pinned schema validator.
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.14"
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
           auto-config: "false"
@@ -79,11 +113,23 @@ jobs:
   ubuntu-docker:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-24.04
-    timeout-minutes: 240
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      # The image, in-container certification and evidence need about 28 GB; hosted runners guarantee 14 GB.
+      - name: Free runner disk space for the Docker gate
+        run: |
+          df -h /
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL
+          sudo docker image prune --all --force
+          df -h /
       - name: Build clean Ubuntu and run the complete offline gate in Docker
         run: python3 scripts/docker.py --platform linux/amd64 --cpus 2 --memory 6g
+      - name: Report disk use after a failed gate
+        if: failure()
+        run: |
+          df -h /
+          docker system df || true
       - name: Preserve Ubuntu container evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

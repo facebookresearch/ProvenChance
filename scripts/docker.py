@@ -150,7 +150,7 @@ def main() -> None:
             require(re.fullmatch(r"[0-9a-f]{64}", created) is not None, "invalid Docker container identifier")
             container_id = created
             try:
-                checked(command + ["start", "--attach", container_id], timeout=10800, stdout=output,
+                checked(command + ["start", "--attach", container_id], timeout=18000, stdout=output,
                         stderr=subprocess.STDOUT)
                 inspection = process(command + ["inspect", container_id,
                                                  "--format", "{{json .State}}"], quiet=True)

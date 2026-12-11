@@ -33,7 +33,7 @@ def main() -> None:
     require(distro.get("ID") == "ubuntu" and distro.get("VERSION_ID") == "24.04",
             "verification requires Ubuntu 24.04")
     before = source_fingerprint()
-    checked([sys.executable, "scripts/check.py"], timeout=7200, stdout=sys.stdout.buffer)
+    checked([sys.executable, "scripts/check.py"], timeout=14400, stdout=sys.stdout.buffer)
     checked([sys.executable, "scripts/bench.py"], timeout=3600, stdout=sys.stdout.buffer)
     require(source_fingerprint() == before, "source changed during container verification")
     destination = Path("/evidence")

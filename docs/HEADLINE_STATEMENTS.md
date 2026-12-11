@@ -1,7 +1,7 @@
 <!-- # (c) Meta Platforms, Inc. and affiliates. -->
 # Frozen declaration type packet
 
-ProvenChance **0.4.0-rc.2**, Lean **4.36.0**, source fingerprint `6ce6f485c61eb8a1a4e37d9f579b1314f006894e3b2f39d25ae1dfc09e69af2e`.
+ProvenChance **0.4.0-rc.2**, Lean **4.36.0**, source fingerprint `eba44666044d35b24879db1b1de9719af9f66a5aa3ef3c9c94daab44786c6f6d`.
 
 The library contains **4,344 written theorem/lemma commands**, including private commands.
 The export separately contains **8,284 named public library theorem declarations**,

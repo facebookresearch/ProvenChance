@@ -1,5 +1,5 @@
 {
-  "completed_utc": "2026-12-10T19:39:33.214809+00:00",
+  "completed_utc": "2026-12-11T10:01:35.185217+00:00",
   "export_sha256": "b2e1c3dae3dbfa9b6d743d34494521e494a4d0d85ef0e1d0567455aadfe4055a",
   "lean_executable_sha256": "a4c5d3dfc1672faf014e59bd17724035259ff0d22a4ffbdf5a75e142f564817e",
   "measurements": [
@@ -22,7 +22,7 @@
         331,
         1413
       ],
-      "wall_seconds": 18.236636042012833
+      "wall_seconds": 6.361943166935816
     },
     {
       "counts": [
@@ -43,7 +43,7 @@
         331,
         1413
       ],
-      "wall_seconds": 6.480835833004676
+      "wall_seconds": 6.043640083051287
     },
     {
       "counts": [
@@ -64,7 +64,7 @@
         331,
         1413
       ],
-      "wall_seconds": 6.519238624954596
+      "wall_seconds": 6.119487541960552
     },
     {
       "counts": [
@@ -85,7 +85,7 @@
         331,
         1413
       ],
-      "wall_seconds": 6.594197582919151
+      "wall_seconds": 6.059741999953985
     },
     {
       "counts": [
@@ -106,7 +106,7 @@
         331,
         1413
       ],
-      "wall_seconds": 6.701284292037599
+      "wall_seconds": 6.080569667043164
     }
   ],
   "pairs": [
@@ -277,7 +277,7 @@
   "source_fingerprint": {
     "files": {
       ".dockerignore": "9913c540f4d68ca8bcd109b8690a555f62813cadbae114172b97a22fb16a5ac9",
-      ".github/workflows/lean.yml": "221765e22acda87a9bb7636c4b42fe5aff10396091c16397fb02527b2071f5ab",
+      ".github/workflows/lean.yml": "9c6ebcfcd5a80a665a988123feaabed810daae8eb0cd52a04565f837e9037e53",
       "Dockerfile": "8901ed3af635d73f2cc377cb9894e385e3856fc04c4ec0da3682b4feb2f13e83",
       "Dockerfile.checker": "edfc12c9e22c1339c77a7e99c7ecb85f3ea1886bf9294f85e193ac933bff3092",
       "Main.lean": "bf2e8fb295553fbff8640a84f60e15a7bf8c3534139db264cdfdeb6a8b5aeeeb",
@@ -1108,7 +1108,7 @@
       "StochasticTools/FiniteWitness.lean": "92e83026b4f4e56596cf46ade2d228381001e3f6725f327215041e349eecc710",
       "StochasticTools/Witness.lean": "a773f277b92e41e8972e6405ac385a89fb1b71922bfe23dfe27926fd38810823",
       "containers/install_toolchain.py": "ffe8d9c73e40e7f840568d401af05a00cb12d3f2a371cec7915a3d84b530f3fa",
-      "containers/run.py": "6685e50b3d09e924b581b0efd83aa492e9d06dadd429a1eb7422cf820e09977b",
+      "containers/run.py": "5c38f04f8acc7a529a747bb1bb90adba76307aaf019e946b470cff156d4c4af2",
       "containers/toolchains.json": "5de66f4a9199ded98f6206ead1f61f85678a7a9fbc58efe4a4426abb5cf208a2",
       "docs/anytime-output.schema.json": "4cab9a78e7cce0a612f0cf091cd106a53ec6977818f26f44d50862ff67cfe4b5",
       "docs/bit-trace.schema.json": "2893b789bcbcfb74bcb49ae01040bc0a91f1ef1ac573e1a56e3ba7fedeeafbf0",
@@ -1149,7 +1149,7 @@
       "scripts/cftp_buffer_reference.py": "f227ec993bfce413f91c893c635949d00f7ced4af39ad1fdd7cbe3cd373525d6",
       "scripts/cftp_reference.py": "172b36d3f5fcec72a21c8eb577cd51adbe825cc2c9af9b2f14c78aca44c667fc",
       "scripts/cftp_unbounded_reference.py": "bf27ce8421817083beb1b4c3514534533f6cd8d6fbcddde98638dcf78b66bf1a",
-      "scripts/check.py": "c96969895253c28d810e6642b2d936ee52cd3386a2012352577c93b675cc0889",
+      "scripts/check.py": "1cf56ea9c7f1b70f93d2da87479b38ac8165cc74f2b33f3b7ac3676b0b999102",
       "scripts/checkers.json": "eb5ebaf5464c1d2007cf6e60273de443f75c77738e14115b0d1007c44b04ce22",
       "scripts/checkers.py": "efc1936c994696d35d042723cb2a70d2e5f8796d176dfe852aab6f019fa9b831",
       "scripts/cli_tests.py": "fd2ec15067252575017f57de2c0b9dce6fd100a412b65a779d775579c30d3fef",
@@ -1174,7 +1174,7 @@
       "scripts/cp_tests.py": "e9a99ec7e379cfc4254c681e470d1286f67933d66b0ddb6b68f6de8f42de9eb1",
       "scripts/cp_witness.py": "bfa46f001f48e88bd5c69dbb2f16ccc51a1c1f817a85b1da8994be1578a84fef",
       "scripts/docgen-lock.json": "4175ea0e663d034589ab794925c1baae8d8cd6021b3a03711a6f2fd0ed350cd6",
-      "scripts/docker.py": "9916c49988fc9be708513956bc05d94b07d0cfef59374d81be728a5acb97f315",
+      "scripts/docker.py": "0bb725d300316d0e0ff65d9c7031f42f1ce28f84574ed9f2a3a9ec17e53bacad",
       "scripts/docs.py": "ad3b4094c037687b3e2312718e393944b229760664474fd4c04283fc4fa7b1bc",
       "scripts/even_tests.py": "41cf1d4e808655945ae7bb0966e13acaff63a3723247922887f08ed12ecbea55",
       "scripts/even_witness.py": "6bd470134fca56d2a04c831ed6494751057e972883c32e1aa5eec02c8f2f1a09",
@@ -1278,7 +1278,7 @@
       "tools/nanoda/THIRD_PARTY_LICENSES.txt": "3d8fa9a100f66f5bc3eda684da3ad291ff1a46d070d03c0fe2c3b24aaeb12dd5",
       "tools/nanoda/source.tar.gz": "beaea6ee34af53036ac46e87fd8cb1d8040cce8520ff1a958a85e5b09d94391b"
     },
-    "sha256": "6ce6f485c61eb8a1a4e37d9f579b1314f006894e3b2f39d25ae1dfc09e69af2e"
+    "sha256": "eba44666044d35b24879db1b1de9719af9f66a5aa3ef3c9c94daab44786c6f6d"
   },
   "source_sha256": "7debf11d7a14d479abcc7ab1431b1e0abf87194f29667ef47d0d14049b41c2b7",
   "status": "passed",

@@ -194,9 +194,11 @@ def main() -> None:
     source_guard_controls()
     run([sys.executable, "scripts/source_theorems_tests.py"], timeout=120)
     run([sys.executable, "scripts/contract_amendments_tests.py"], timeout=120)
-    run([sys.executable, "scripts/tooling_tests.py"], timeout=120)
     run([sys.executable, "scripts/evidence_tests.py"], timeout=120)
-    run(["lake", "build"], timeout=3600)
+    # A from-scratch build on a 3-core CI runner can take well over an hour.
+    run(["lake", "build"], timeout=10800)
+    # tooling_tests.py elaborates generated Lean files that import the built library.
+    run([sys.executable, "scripts/tooling_tests.py"], timeout=600)
     dependency_revisions = dependency_integrity()
     executables = native_executable_fingerprint()
     audit = run(["lake", "env", "lean", "-DwarningAsError=true", "-DautoImplicit=false",
