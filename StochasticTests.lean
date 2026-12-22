@@ -70,3 +70,9 @@ public import StochasticTests.FrontierClosurePositive
 public import StochasticTests.FrontierClosureCertification
 public import StochasticTests.AffineQuadratic
 public import StochasticTests.AffineQuadraticAnalytic
+public import StochasticTests.ChaCha20
+public import StochasticTests.ResearchUpdates
+public import StochasticTests.ResearchFrontier
+public import StochasticTests.FreivaldsCircuit
+public import StochasticTests.FreshPrecision
+public import StochasticTests.WalshThree

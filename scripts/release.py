@@ -4,6 +4,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 import sys
@@ -38,6 +39,7 @@ def release_files() -> list[Path]:
                               "EXECUTION_WITNESSES.json", "CONTAINER_VALIDATION.json", "RANDALG_BENCHMARKS.json"))
     paths.add(ROOT / "docs/SOURCE_THEOREMS.json")
     paths.add(ROOT / "docs/STATEMENT_PACKET.json")
+    paths.update((ROOT / "docs").glob("*.json"))
     container = json.loads((ROOT / "docs/CONTAINER_VALIDATION.json").read_text())
     evidence_directory = Path(container["evidence_directory"])
     require(evidence_directory.as_posix() in {"docs/platforms/ubuntu-24.04-arm64",
@@ -53,6 +55,10 @@ def release_files() -> list[Path]:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path,
+                        help="New output directory; default: dist/provenchance-VERSION")
+    args = parser.parse_args()
     current = source_fingerprint()
     certification = json.loads((ROOT / "docs/CERTIFICATION.json").read_text())
     validation = json.loads((ROOT / "docs/VALIDATION.json").read_text())
@@ -327,17 +333,18 @@ def main() -> None:
                 "contracts-hutchinson-grid53.json", "contracts-sketch-median.json", "contracts-gaussian-native.json",
                 "contracts-exponential-laplace.json", "contracts-continuous-compiler.json",
                 "contracts-moment-invariants.json", "contracts-categorical-block.json",
-                "contracts-watermarks.json", "contracts-library-api.json", "contracts-release-review.json"}
+                "contracts-watermarks.json", "contracts-library-api.json", "contracts-release-review.json",
+                "contracts-research.json"}
             and library_group["reviewed_contracts"].get("complete_named_public_library_theorem_coverage") is True
             and library_group["reviewed_contracts"].get("named_public_library_theorems", 0) > 0
             and library_group["reviewed_contracts"].get("complete_named_public_cli_definition_coverage") is True
             and set(library_group["reviewed_contracts"].get("protected_cli_report_functions", [])) == CLI_REPORT_FUNCTIONS,
-            "all thirteen source-contract baselines, named public library theorems and CLI definitions must be protected")
+            "all fourteen source-contract baselines, named public library theorems and CLI definitions must be protected")
     certified = [name for group in certification["groups"] for name in group["modules"]]
     expected = [".".join(path.relative_to(ROOT).with_suffix("").parts) for path in project_sources()]
     require(sorted(certified) == sorted(expected)
             and certification["module_count"] == len(expected), "incomplete certificate coverage")
-    require(validation["runtime_test_groups"] >= 70 and validation["cli_integration_cases"] >= 126
+    require(validation["runtime_test_groups"] >= 72 and validation["cli_integration_cases"] >= 126
             and validation.get("frontier_integration_cases", 0) >= 44
             and validation.get("anytime_integration_cases", 0) >= 50
             and validation.get("even_anytime_integration_cases", 0) >= 47
@@ -380,8 +387,14 @@ def main() -> None:
     require(set(current["files"]) <= {path.relative_to(ROOT).as_posix() for path in paths},
             "release would omit a source-fingerprinted file")
     hashes = {path.relative_to(ROOT).as_posix(): sha256(path) for path in paths}
-    destination = ROOT / "dist"
-    destination.mkdir(exist_ok=True)
+    destination = args.output_dir or ROOT / "dist" / prefix
+    if not destination.is_absolute():
+        destination = ROOT / destination
+    require(not destination.exists() and not destination.is_symlink(),
+            "release output directory already exists; choose a new --output-dir")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    require(not destination.parent.is_symlink(), "release output parent is a symlink")
+    destination.mkdir()
     evidence_assets = write_release_evidence(destination,current,container)
     manifest = {"schema_version": 1, "version": version, "license": "CC-BY-NC-4.0",
                 "source_fingerprint_sha256": current["sha256"], "files_sha256": hashes,

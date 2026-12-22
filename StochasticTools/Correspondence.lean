@@ -19,6 +19,7 @@ structure TraversalState where
   cached : Std.HashMap ExprKey Nat := {}
 
 structure InternState where
+  declaration : Name := .anonymous
   nodes : Array Node := #[]
   interned : Std.HashMap Node Nat := {}
   source : TraversalState := {}
@@ -39,7 +40,7 @@ def rememberWitness (index : Nat) (expression : Expr) : M Unit := do
   let traversal ← activeTraversal
   if index < traversal.witnesses.size then return
   unless index = traversal.witnesses.size do
-    throw (IO.userError "non-contiguous source/export witness graph")
+    throw (IO.userError s!"source/export declaration mismatch: {(← get).declaration}; non-contiguous witness graph")
   modifyTraversal fun traversal => {traversal with witnesses := traversal.witnesses.push expression}
 
 def internNode (node : Node) (expression : Expr) : M Nat := do
@@ -151,10 +152,16 @@ def compareModules (targets : Array Name) (exportPath reportPath : System.FilePa
   for name in expected do
     unless exported.constMap.contains name do
       throw (IO.userError s!"source declaration missing from export: {name}")
-  let (_, state) ← (do
-    for name in exported.constOrder do
-      let some original := env.find? name | throw (IO.userError s!"export contains unknown declaration: {name}")
-      let some parsed := exported.constMap[name]? | throw (IO.userError s!"export order has no declaration: {name}")
+  -- Constant references carry names, not indices in this expression graph.
+  -- Each declaration can therefore use a fresh graph without changing the
+  -- comparison of any type, body, recursor rule, or declaration field.
+  -- Check both witness graphs before releasing that declaration's caches.
+  let mut logicalNodes := 0
+  let mut maximumDeclarationNodes := 0
+  for name in exported.constOrder do
+    let some original := env.find? name | throw (IO.userError s!"export contains unknown declaration: {name}")
+    let some parsed := exported.constMap[name]? | throw (IO.userError s!"export order has no declaration: {name}")
+    let (_, state) ← (do
       if progress then liftM (IO.eprintln s!"compare/source {name}")
       modify fun state => {state with readingExport := false}
       let sourceRow ← row original
@@ -163,21 +170,25 @@ def compareModules (targets : Array Name) (exportPath reportPath : System.FilePa
       let exportedRow ← row parsed
       unless checkRow sourceRow exportedRow do
         throw (IO.userError s!"source/export declaration mismatch: {name}")
-    : M Unit).run {}
-  unless checkWitnessGraph state.nodes state.source.witnesses do
-    throw (IO.userError "source logical graph failed its expression provenance check")
-  unless checkWitnessGraph state.nodes state.exported.witnesses do
-    throw (IO.userError "export logical graph failed its expression provenance check")
+      : M Unit).run {declaration := name}
+    unless checkWitnessGraph state.nodes state.source.witnesses do
+      throw (IO.userError s!"source logical graph failed its expression provenance check: {name}")
+    unless checkWitnessGraph state.nodes state.exported.witnesses do
+      throw (IO.userError s!"export logical graph failed its expression provenance check: {name}")
+    logicalNodes := logicalNodes + state.nodes.size
+    maximumDeclarationNodes := max maximumDeclarationNodes state.nodes.size
   let report := Json.mkObj [
     ("schema_version", toJson (1 : Nat)),
     ("modules", toJson (targets.map Name.toString)),
     ("owned_declarations", toJson expected.size),
     ("dependency_closure_declarations", toJson exported.constOrder.size),
-    ("logical_expression_nodes", toJson state.nodes.size),
+    ("logical_expression_nodes", toJson logicalNodes),
+    ("logical_expression_node_count_scope", toJson "sum of per-declaration graphs; shared nodes may recur"),
+    ("maximum_declaration_logical_expression_nodes", toJson maximumDeclarationNodes),
     ("topological_graph_checked", toJson true),
     ("source_expression_provenance_checked", toJson true),
     ("separate_export_expression_provenance_checked", toJson true),
-    ("comparison", toJson "exact structural nodes; shared canonical graph"),
+    ("comparison", toJson "exact structural nodes; per-declaration shared canonical graphs"),
     ("erased_annotations", toJson (["binder display names", "binder annotations", "metadata", "let non-dependency hint"] : List String)),
     ("passed", toJson true)]
   IO.FS.writeFile reportPath (report.pretty ++ "\n")

@@ -1,6 +1,6 @@
 # Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.
 name = "provenchance"
-version = "0.4.0-rc.2"
+version = "0.4.0-rc.3"
 defaultTargets = ["ProvenChance", "provenchance", "Stochastic", "StochasticTests", "stochastic_tests", "stochastic_export"]
 
 [leanOptions]

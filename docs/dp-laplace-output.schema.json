@@ -1,0 +1,29 @@
+{
+  "$comment": "# (c) Meta Platforms, Inc. and affiliates.",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:provenchance:schema:dp-laplace-output-v1",
+  "title": "Binary64 clipped-mean Laplace release",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "algorithm", "research_revision", "public_size", "epsilon_exact", "scale_exact", "delta_bound_exact", "delta_bound_formula", "delta_formula", "output_bits", "output", "output_finite", "source_protocol", "reference_source_law", "physical_source_law_proved", "entropy_bytes", "report_privacy_theorem", "privacy_theorem"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "algorithm": {"const": "dp_laplace_clipped_mean_binary64_v1"},
+    "research_revision": {"const": "2026-12-14"},
+    "public_size": {"type": "integer", "minimum": 1, "maximum": 4096},
+    "epsilon_exact": {"type": "string", "pattern": "^[0-9]+(/[1-9][0-9]*)?$"},
+    "scale_exact": {"type": "string", "pattern": "^[0-9]+(/[1-9][0-9]*)?$"},
+    "delta_bound_exact": {"type": "string", "pattern": "^[0-9]+(/[1-9][0-9]*)?$"},
+    "delta_bound_formula": {"const": "(1+3^ceil(epsilon))/2^128"},
+    "delta_formula": {"const": "(1+exp(epsilon))*2^-128"},
+    "output_bits": {"type": "string", "pattern": "^(0|[1-9][0-9]{0,19})$"},
+    "output": {"type": "string"},
+    "output_finite": {"type": "boolean"},
+    "source_protocol": {"const": "os_random_device_256_v1"},
+    "reference_source_law": {"const": "uniform joint 256 bits"},
+    "physical_source_law_proved": {"const": false},
+    "entropy_bytes": {"const": 32},
+    "report_privacy_theorem": {"const": "Stochastic.CLI.Privacy.report_privacy"},
+    "privacy_theorem": {"const": "Stochastic.Privacy.releaseMean_privacy_rational"}
+  }
+}

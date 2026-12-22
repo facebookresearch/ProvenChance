@@ -39,13 +39,39 @@ def toolchain_prefix() -> Path:
     return Path(result.stdout.strip())
 
 
+@lru_cache(maxsize=1)
+def exporter_environment() -> dict[str, str]:
+    """Obtain Lake's environment, then release Lake before importing proofs.
+
+    Lake keeps its workspace resident while waiting for `lake env` children.
+    Capture the environment privately; its values are never written to evidence.
+    """
+    result = process(["lake", "env", sys.executable, "-c",
+                      "import json, os; print(json.dumps(dict(os.environ)))"], quiet=True)
+    require(result.returncode == 0, "cannot obtain the pinned exporter's environment")
+    try:
+        environment = json.loads(result.stdout)
+    except (ValueError, TypeError) as error:
+        raise RuntimeError("invalid exporter environment response") from error
+    require(isinstance(environment, dict)
+            and all(isinstance(key, str) and isinstance(value, str)
+                    for key, value in environment.items())
+            and bool(environment.get("LEAN_PATH"))
+            and bool(environment.get("LEAN_SYSROOT")), "incomplete exporter environment")
+    return environment
+
+
 def export(modules: list[str], label: str) -> tuple[Path, dict]:
     inventory = WORK / f"{label}.inventory.json"
     output = WORK / f"{label}.ndjson"
     with output.open("wb") as stream:
-        checked(["lake", "env", str(ROOT / ".lake/build/bin/stochastic_export"),
-                 "--priority-modules", str(ROOT / "scripts/export-module-priority.json"),
-                 str(inventory)] + modules, stdout=stream)
+        result = process([str(ROOT / ".lake/build/bin/stochastic_export"),
+                          "--priority-modules", str(ROOT / "scripts/export-module-priority.json"),
+                          str(inventory)] + modules, stdout=stream, env=exporter_environment())
+    require(result.returncode == 0,
+            f"export failed for {label}: {result.stderr[-5000:]}")
+    if result.stderr:
+        print(result.stderr, end="" if result.stderr.endswith("\n") else "\n", flush=True)
     data = json.loads(inventory.read_text())
     require(data.get("schema_version") == 2, "unknown inventory schema")
     require(data["modules"] == modules, f"wrong module inventory for {label}")
@@ -131,8 +157,9 @@ def compare_source(path: Path, modules: list[str], label: str, *, expected_succe
     report = WORK / f"{label}.correspondence.json"
     if report.exists():
         report.unlink()
-    result = process(["lake", "env", str(ROOT / ".lake/build/bin/stochastic_export"),
-                      "--compare", str(path), str(report)] + modules, timeout=1200)
+    result = process([str(ROOT / ".lake/build/bin/stochastic_export"),
+                      "--compare", str(path), str(report)] + modules, timeout=1200,
+                     env=exporter_environment())
     (WORK / f"{label}.correspondence.log").write_text(result.stdout + result.stderr)
     if not expected_success:
         require(result.returncode != 0 and not report.exists(),

@@ -1,15 +1,15 @@
 <!-- # (c) Meta Platforms, Inc. and affiliates. -->
 # Frozen declaration type packet
 
-ProvenChance **0.4.0-rc.2**, Lean **4.36.0**, source fingerprint `eba44666044d35b24879db1b1de9719af9f66a5aa3ef3c9c94daab44786c6f6d`.
+ProvenChance **0.4.0-rc.3**, Lean **4.36.0**, source fingerprint `1e6907d1f2dd3b74e8663eba0a22f7d1013ea1bb520d5d4540722b73b191b829`.
 
-The library contains **4,344 written theorem/lemma commands**, including private commands.
-The export separately contains **8,284 named public library theorem declarations**,
+The library contains **4,971 written theorem/lemma commands**, including private commands.
+The export separately contains **9,443 named public library theorem declarations**,
 including compiler-generated equations, helper proofs and constructor facts. These are different counting units.
 
-All **9,054 distinct frozen heads** are printed below with their actual source owners.
-The twelve predecessor contract files remain unchanged; exact release-review amendments are recorded separately.
-Public CLI definitions and every new named public theorem are protected by the additional baseline.
+All **10,249 distinct frozen heads** are printed below with their actual source owners.
+The thirteen predecessor contract files remain unchanged; exact release-review amendments are recorded separately.
+The research baseline also protects every added named public theorem and public CLI definition.
 
 The transcript comes from strict Lean environment lookup. Missing names are rejected in a separate control.
 Canonical theorem types and reachable model bodies are protected by the JSON contracts.
@@ -1388,7 +1388,7 @@ Independent human mathematical or originality approval has not been recorded.
 | contracts-library-api.json | [Stochastic.CFTP.stoppedBitCost_geometric_bound](../Stochastic/MCMC/CFTP/StoppedBitCost.lean) |
 | contracts-library-api.json | [Stochastic.CFTP.stoppedBitCost_of_map_execution](../Stochastic/MCMC/CFTP/BitStoppingPosition.lean) |
 | contracts-library-api.json | [Stochastic.CFTP.successful_atom_le_stationary](../Stochastic/MCMC/CFTP/Law.lean) |
-| contracts-library-api.json | [Stochastic.CFTP.unboundedBitOutput.congr_simp](../Stochastic/MCMC/CFTP/UnboundedBitCost.lean) |
+| contracts-library-api.json | [Stochastic.CFTP.unboundedBitOutput.congr_simp](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
 | contracts-library-api.json | [Stochastic.CFTP.unboundedBitOutput_aemeasurable](../Stochastic/MCMC/CFTP/UnboundedBitLaw.lean) |
 | contracts-library-api.json | [Stochastic.CFTP.unboundedBitOutput_eq_ae](../Stochastic/MCMC/CFTP/UnboundedBitLaw.lean) |
 | contracts-library-api.json | [Stochastic.CFTP.unboundedBitOutput_eq_optional](../Stochastic/MCMC/CFTP/BitSimulation.lean) |
@@ -9072,6 +9072,1201 @@ Independent human mathematical or originality approval has not been recorded.
 | contracts-release-review.json | [Stochastic.SGD.gradient_conditional](../Stochastic/Analysis/SGD.lean) |
 | contracts-release-review.json | [Stochastic.SGD.measurable_gradientUpdate](../Stochastic/Analysis/SGD.lean) |
 | contracts-release-review.json | [Stochastic.WatermarkRegistry.Registry.planFor_lookup](../Stochastic/Watermark/RegistryExecution.lean) |
+| contracts-research.json | [MeasurableEquiv.addRight.congr_simp](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [MeasurableEquiv.neg.congr_simp](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_10](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_12](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_14](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_16](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_2](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_4](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_6](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance._proof_8](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance.eq_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance_constants](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.advance_state](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.compile.eq_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.compile_cost](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.compile_queries](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.compile_run](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.failure.eq_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.failure_iff](../Stochastic/Optimization/BFloat16/Computational.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.finish._proof_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.finish.eq_1](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.finishRegisters.eq_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.finishRegisters_execute](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.finish_execute](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.finish_queries](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.finish_work](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.loop._proof_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.loop.eq_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.loop.eq_2](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.loop_execute](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.loop_queries](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.loop_work](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.oracle_cost](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.oracle_queries](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.stepCode.eq_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.stepCode_execute](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.stepCode_queries](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.Circuit.stepCode_work](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.chacha_failure_bound](../Stochastic/Optimization/BFloat16/Computational.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.choice._proof_1](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.choice._proof_2](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.choice_law](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.choices_law](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.error._proof_1](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.error._proof_2](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.error.eq_1](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.error_probability](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.ideal_failure_bound](../Stochastic/Optimization/BFloat16/Computational.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.integral_mse_bound](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.model_decode](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.model_dyadic](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.mse_bound](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.prf_failure_bound](../Stochastic/Optimization/BFloat16/PRF.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.program._proof_3](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.program.eq_1](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.program.eq_2](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.program_eq_fold](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.program_eq_fold._proof_1](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.residueEquiv._proof_1](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.residueEquiv_choice](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.residue_law](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.residue_law._proof_1](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.run._proof_1](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.runBits_decode](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.run_eq_fold](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.run_law](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.run_mse_bound](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.run_program](../Stochastic/Optimization/BFloat16/Native.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.step._proof_3](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.step.eq_1](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.step_mean](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.step_mse](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.step_mse_bound](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.value.eq_1](../Stochastic/Optimization/BFloat16/Quadratic.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.wordRunBits_decode](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.wordRun_law](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.BFloat16Quadratic.wordRun_mse_bound](../Stochastic/Optimization/BFloat16/WordSource.lean) |
+| contracts-research.json | [Stochastic.CFTP.AlmostSureCoalescence._proof_1](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.AlmostSureCoalescence.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.AlmostSureCoalescence.eq_1](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.ChoiceStream.head_law](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.ChoiceStream.head_tail_independent](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.ChoiceStream.measurable_tail](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.ChoiceStream.tail_law](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.Kernel.image.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Kernel.incoming.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond_eq_exp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond_positive](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.choice_sum](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coalescedLaw_eq_mass](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling_positive](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.detailed_balance](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.exact_law](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight_eq](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incoming_at_site](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel._proof_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_image](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_incoming](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_incoming._proof_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_mapPMF](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.local_balance](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_gibbs_formula](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_value](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_value._proof_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_eq_site_iff](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_injective](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_ne_self](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_previous](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition_eq_gibbs](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition_positive](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.previous_ne_self](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights._proof_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder_eq](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin.eq_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.stationary](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_not_outside](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_outside](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_sum](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.update_eq_iff](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.value_count](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_eq_exp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_eq_gibbs](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Hamiltonian.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_factor](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_positive](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.almostSureCoalescence](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.almostSureCoalescence._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.choice.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.compose_choice_force](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.compose_force_at](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.encode_packedUpdates](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.encoded_forcingWord_coalesces](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.force.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.force.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.force_apply](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.forced_value](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.forced_value._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.forcingWord_coalesces](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.fromSourceUnbounded._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.neighbours.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.neighbours.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.neighbours_le_two](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.neighbours_mono](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.next._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.next.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.packedAlmostSureCoalescence](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdate._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.previous._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.previous.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/Gibbs.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.stationary_law](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.threshold.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.threshold_probability](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.toConfiguration_packedUpdate](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.toConfiguration_packedUpdates](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass._proof_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass._proof_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_possible](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_value](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_value._proof_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.update._proof_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.update.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.update.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.update_at](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.update_nonconstant](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.update_other](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.updates.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.updates.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.updates_choice](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.value.congr_simp](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.value.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.CycleHeatBath.value_mono](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.instBoundedOrder._proof_1](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.instBoundedOrder._proof_2](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.mk.inj](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.mk.injEq](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.mk.sizeOf_spec](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration.eq_1](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration_toConfiguration](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.set.eq_1](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration._proof_2](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration.eq_1](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_bot](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_injective](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_ofConfiguration](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_set](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_top](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.bit_budget_encode](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.bit_step_encode](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.collapse_encode](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.compose._proof_1](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.compose.eq_1](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.compose.eq_2](../Stochastic/MCMC/CFTP/Monotone/CycleHeatBath.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.compose_encode_apply](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.configuration_card](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.encode.eq_1](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.encode_apply](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.encode_comp](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.encode_id](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.endpoints_constant](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.finiteOutput_sandwich](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.instDecidableEqPackedConfiguration.decEq._proof_1](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.instDecidableEqPackedConfiguration.decEq._proof_3](../Stochastic/MCMC/CFTP/Monotone/Packed.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.runUnboundedBits._proof_1](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.runUnboundedBits_encode](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.sandwich_some](../Stochastic/MCMC/CFTP/Monotone.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.unboundedBitOutput_encode](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.Monotone.unboundedBitOutput_stationary_law](../Stochastic/MCMC/CFTP/Monotone/Execution.lean) |
+| contracts-research.json | [Stochastic.CFTP.almostSureCoalescence_iff](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.almostSureCoalescence_of_blocks](../Stochastic/MCMC/CFTP/Blocks.lean) |
+| contracts-research.json | [Stochastic.CFTP.almostSureCoalescence_of_word](../Stochastic/MCMC/CFTP/CoalescingWord.lean) |
+| contracts-research.json | [Stochastic.CFTP.coalescedLaw._proof_1](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.coalescedLaw.congr_simp](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.coalescedLaw.eq_1](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.coalescedLaw_eq_stationary](../Stochastic/MCMC/CFTP/GeneralUniqueness.lean) |
+| contracts-research.json | [Stochastic.CFTP.coalescedLaw_le_stationary](../Stochastic/MCMC/CFTP/GeneralUniqueness.lean) |
+| contracts-research.json | [Stochastic.CFTP.coalescedLaw_optional](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.coalescedLaw_stationary](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.composePrefix_mem_support](../Stochastic/MCMC/CFTP/CoalescingWord.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalBitOutput_stationary](../Stochastic/MCMC/CFTP/GeneralBitLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalBitOutput_stationary_law](../Stochastic/MCMC/CFTP/GeneralBitLaw.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcomeLaw._proof_1](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcomeLaw._proof_2](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcomeLaw._proof_3](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcomeLaw.congr_simp](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcomeLaw_fixed_point](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcomeLaw_measure](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcomeLaw_none](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.generalOutcome_stationary_law](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.mapLaw_append](../Stochastic/MCMC/CFTP/Blocks.lean) |
+| contracts-research.json | [Stochastic.CFTP.mapLaw_blocks](../Stochastic/MCMC/CFTP/Blocks.lean) |
+| contracts-research.json | [Stochastic.CFTP.noncoalescence_lt_one_of_word](../Stochastic/MCMC/CFTP/CoalescingWord.lean) |
+| contracts-research.json | [Stochastic.CFTP.outcome_head_of_tail](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CFTP.output_failure_blocks](../Stochastic/MCMC/CFTP/Blocks.lean) |
+| contracts-research.json | [Stochastic.CFTP.output_failure_noncoalescence](../Stochastic/MCMC/CFTP/Blocks.lean) |
+| contracts-research.json | [Stochastic.CFTP.prefix_head_of_tail](../Stochastic/MCMC/CFTP/General.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config._sizeOf_1](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config._sizeOf_inst](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.casesOn](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.ctorIdx](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.epsilon](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.epsilon._default](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.json](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.json._default](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.mk._flat_ctor](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.mk.inj](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.mk.injEq](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.mk.noConfusion](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.mk.sizeOf_spec](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.noConfusion](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.noConfusionType](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.path](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.recOn](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.size](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.Config.size._default](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.parseOptions](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.parseOptions._f](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.parseOptions._sparseCasesOn_1](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.parseOptions._sunfold](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.parseOptions.match_1](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.parsePublicNatural](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.parsePublicNatural.match_1](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.report](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.report_privacy](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.run](../Stochastic/CLI/Privacy.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.run._sparseCasesOn_1](../Stochastic/CLI/Privacy.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.run._sparseCasesOn_2](../Stochastic/CLI/Privacy.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.run.match_1](../Stochastic/CLI/Privacy.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.runCommand](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.runCommand.match_1](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.runCommand.match_3](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.runConfig](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.runConfig._proof_5](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.runConfig.match_1](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.runConfig.match_3](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.usage](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.CLI.Privacy.validate](../Stochastic/CLI/Privacy/Core.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.family._proof_1](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.flatten_family](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.flatten_law](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.ideal.eq_1](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.ideal_probability](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.measurable_flatten](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.stream_secure](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.BlockPRF.word_secure](../Stochastic/Randomness/ChaCha20/BlockPRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.actual_acceptance](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.algorithm_bound](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.family._proof_2](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.family._proof_3](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.family._proof_4](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.family._proof_5](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.family.eq_1](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.prefix_eq](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.stream_secure](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.WordPRF.test_bound](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.algorithm_bound](../Stochastic/Randomness/ChaCha20/Source.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.block.eq_1](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.doubleRound._proof_1](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expand._proof_2](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expand._proof_3](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expand.eq_1](../Stochastic/Randomness/ChaCha20/Expansion.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expandCached._proof_2](../Stochastic/Randomness/ChaCha20/Expansion.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expandCached._proof_3](../Stochastic/Randomness/ChaCha20/Expansion.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expandCached._proof_4](../Stochastic/Randomness/ChaCha20/Expansion.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expandCached._proof_5](../Stochastic/Randomness/ChaCha20/Expansion.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expandCached.congr_simp](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expandCached.eq_1](../Stochastic/Randomness/ChaCha20/Expansion.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.expandCached_eq](../Stochastic/Randomness/ChaCha20/Expansion.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.fromReader._proof_2](../Stochastic/Randomness/ChaCha20/Source.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.fromReader.eq_1](../Stochastic/Randomness/ChaCha20/OSSource.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.fromReader_encoded](../Stochastic/Randomness/ChaCha20/OSSource.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.fromReader_encoded._proof_2](../Stochastic/Randomness/ChaCha20/OSSource.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.fromReader_zero](../Stochastic/Randomness/ChaCha20/OSSource.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_10](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_12](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_14](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_16](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_18](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_2](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_20](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_22](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_23](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_4](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_6](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.initial._proof_8](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.keyOfWords._proof_2](../Stochastic/Randomness/ChaCha20/Source.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.law.congr_simp](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.law.eq_1](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.quarterAt._proof_2](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.rfc_block_vector](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.rfc_quarter_vector](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.rounds_succ](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.rounds_zero](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.word._proof_2](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.word._proof_4](../Stochastic/Randomness/ChaCha20/Specification.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.words._proof_2](../Stochastic/Randomness/ChaCha20/Source.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.words._proof_3](../Stochastic/Randomness/ChaCha20/Source.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.words.congr_simp](../Stochastic/Randomness/ChaCha20/OSSource.lean) |
+| contracts-research.json | [Stochastic.ChaCha20.words.eq_1](../Stochastic/Randomness/ChaCha20/PRF.lean) |
+| contracts-research.json | [Stochastic.ComputationalSource.acceptance.eq_1](../Stochastic/Randomness/ComputationalSource.lean) |
+| contracts-research.json | [Stochastic.ComputationalSource.reference_transfer](../Stochastic/Randomness/ComputationalSource.lean) |
+| contracts-research.json | [Stochastic.ComputationalSource.transfer](../Stochastic/Randomness/ComputationalSource.lean) |
+| contracts-research.json | [Stochastic.ComputationalSource.transfer_algorithm](../Stochastic/Randomness/ComputationalSource.lean) |
+| contracts-research.json | [Stochastic.Concatenation.decode._proof_2](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.decode.congr_simp](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.decode_block](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.decode_encode](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.encode_decode](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.encode_injective](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.exists_level](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.level.congr_simp](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.level_lower](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.level_upper](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.partial_at_start](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.prefixSum.eq_1](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.start.eq_1](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.start_lower](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.start_strict](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.Concatenation.start_succ](../Stochastic/Analysis/Concatenation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.prefixPeak._proof_1](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.prefixPeak_nonnegative](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.prefix_square_le_peak](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.prefix_square_two_periods](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.rotatedPeak_nonnegative](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.rotated_square_le_peak](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.rotation_peak_comparison](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.rotation_peak_lower](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.CyclicMax.rotation_peak_upper](../Stochastic/Research/CyclicOscillation.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.centeredCount.eq_1](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.centeredCount_eq](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.centered_square](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.count.eq_1](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.measurable_centeredCount](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.realValue.eq_1](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.realValue_bounds](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.second_moment](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.value.eq_1](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.value_cast](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.value_le_one](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.FiniteBernoulli.value_nonnegative](../Stochastic/Statistics/FiniteBernoulli.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.accumulator_coefficient](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.accumulator_product](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.coefficient_product](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.input_scratch](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.mk.inj](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.mk.injEq](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.mk.sizeOf_spec](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.modulus_accumulator](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.modulus_coefficient](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.DotLayout.modulus_product](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.MatrixLayout.mk.inj](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.MatrixLayout.mk.injEq](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.MatrixLayout.mk.sizeOf_spec](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.MatrixLayout.output_injective](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.MatrixLayout.output_input](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.MatrixLayout.output_modulus](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.MatrixLayout.output_scratch](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admissible.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admissible_mixed_iff](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode._proof_1](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_digit](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_digit._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_digit._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_digit._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_digit._proof_8](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_flag](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_flag._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_preserves](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_queries](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.admitCode_work](../Stochastic/Algorithms/Freivalds/Circuit/Admit.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bankPosition_lt](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank_eq_same](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank_eq_same._simp_1](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank_lt_bank](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank_ne_bank](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank_ne_scratch](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank_ne_scratch._simp_1](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bank_val](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bodyCode.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bodyCode_flag](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bodyCode_queries](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.bodyCode_work](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareAll.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareAll_flag](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareAll_queries](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareAll_work](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareFold.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareFold.eq_2](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareFold_flag](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareFold_queries](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareFold_work](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep._proof_1](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep_flag](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep_flag._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep_flag._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep_flag._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep_preserves](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compareStep_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Compare.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compile.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compile_cost](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compile_queries](../Stochastic/Algorithms/Freivalds/PRF.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compile_run](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.compile_work](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeAll.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeAll_digits](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeAll_flag](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeAll_queries](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeAll_work](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_digit](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_digit._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_digit._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_digit._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_flag](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_flag._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_modulus](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_modulus._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_preserves](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_queries](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_radix](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_radix._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeCode_work](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold.eq_2](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_digits](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_digits._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_flag](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_flag._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_preserves](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_queries](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodeFold_work](../Stochastic/Algorithms/Freivalds/Circuit/DecodeLoop.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decode_admissible](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decode_exists](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decodedVector.eq_1](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.decoded_vector](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.digit_first](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.digit_second](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dot.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotFold.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotFold.eq_2](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotFold_accumulator](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotFold_preserves](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotFold_queries](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotFold_work](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_1](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_3](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_5](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_7](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotLayout._proof_8](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_accumulator](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_preserves](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_queries](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dotStep_work](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dot_output](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dot_preserves](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dot_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dot_queries](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.dot_work](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.extract_admissible](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.failure.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.finEquiv_toNat](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.finEquiv_value](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.ideal_failure_bound](../Stochastic/Algorithms/Freivalds/PRF.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode._proof_1](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode_queries](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode_values](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode_values._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode_values._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode_values._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.initializeCode_work](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixCode_output](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixCode_preserves](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixCode_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold.eq_2](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold_outputs](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold_preserves](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold_queries](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixFold_work](../Stochastic/Algorithms/Freivalds/Circuit/MatVec.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixLayout._proof_1](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixLayout._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixLayout._proof_3](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.matrixLayout.congr_simp](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode._proof_1](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode_output](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode_output._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode_preserves](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode_preserves._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode_queries](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixCode_work](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.mixedWord_eq](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode.congr_simp](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_bank](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_output](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_output._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_output._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_queries](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_scratch](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_scratch._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.multiplyCode_work](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.oracle_cost](../Stochastic/Algorithms/Freivalds/PRF.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.oracle_queries](../Stochastic/Algorithms/Freivalds/PRF.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.prf_failure_bound](../Stochastic/Algorithms/Freivalds/PRF.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode._proof_1](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode._proof_3](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_flag](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_flag._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_queries](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_vectors](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_vectors._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_vectors._proof_4](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_vectors._proof_6](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.productsCode_work](../Stochastic/Algorithms/Freivalds/Circuit/Products.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.radix_toNat](../Stochastic/Algorithms/Freivalds/Circuit/Decode.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.registerCount.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.scratch._proof_2](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.scratch_eq](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.scratch_eq._simp_1](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.scratch_ne_bank](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.scratch_ne_bank._simp_1](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.scratch_val](../Stochastic/Algorithms/Freivalds/Circuit/Layout.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.seededCheck_eq](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.seededCheck_some_true_iff](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.splitDigits_first](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.Circuit.splitDigits_second](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.encode.eq_1](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.encode_add](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.encode_injective](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.encode_mul](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.encode_nat](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.encode_toNat](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.encode_zero](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.prime_toNat](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.FieldWord.val_bound](../Stochastic/Algorithms/Freivalds/FieldWord.lean) |
+| contracts-research.json | [Stochastic.Freivalds.seedVector.eq_1](../Stochastic/Algorithms/Freivalds/Decoder.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.bitsProgram.eq_1](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.bitsProgram.eq_2](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.centered_mean](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.centered_meanBits](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.centered_mgfBits](../Stochastic/Numeric/FreshRounding/SubGaussian.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.centered_mse](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.centered_mseBits](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.mk.inj](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.mk.injEq](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.mk.sizeOf_spec](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.program.eq_1](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.program.eq_2](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.run._proof_1](../Stochastic/Numeric/FreshRounding/Native.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.run.eq_1](../Stochastic/Numeric/FreshRounding/Native.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.run.eq_2](../Stochastic/Numeric/FreshRounding/Native.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits._proof_1](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits.eq_1](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits.eq_2](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits_32](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits_bias_bound](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits_error_exponential](../Stochastic/Numeric/FreshRounding/SubGaussian.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits_error_probability](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits_program](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits_subgaussian](../Stochastic/Numeric/FreshRounding/SubGaussian.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runBits_subgaussian._proof_1](../Stochastic/Numeric/FreshRounding/SubGaussian.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runWords.eq_1](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runWords_error_exponential](../Stochastic/Numeric/FreshRounding/SubGaussian.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runWords_error_probability](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.runWords_law](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.run_bias_bound](../Stochastic/Numeric/FreshRounding/Native.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.run_centered_mse](../Stochastic/Numeric/FreshRounding/Native.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.run_error_probability](../Stochastic/Numeric/FreshRounding/Native.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Plan.run_program](../Stochastic/Numeric/FreshRounding/Native.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Result.centered.eq_1](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Result.mk.inj](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Result.mk.injEq](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.Result.mk.sizeOf_spec](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.localCentered.eq_1](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.localCenteredBits.eq_1](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_mean](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_meanBits](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_meanBits._proof_1](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_mgfBits](../Stochastic/Numeric/FreshRounding/SubGaussian.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_mgfBits._proof_1](../Stochastic/Numeric/FreshRounding/SubGaussian.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_mse](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_mseBits](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.local_mseBits_eq](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.prepend.eq_1](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.prependBits.eq_1](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.prependBits_32](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.prependBits_centered](../Stochastic/Numeric/FreshRounding/Moments.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.prepend_centered](../Stochastic/Numeric/FreshRounding.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.wordTicket.congr_simp](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.wordTicket_law](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.wordTicket_law._proof_1](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.wordTickets_law](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.FreshRounding.word_countable](../Stochastic/Numeric/FreshRounding/WordSource.lean) |
+| contracts-research.json | [Stochastic.Generator.mix.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Mix.lean) |
+| contracts-research.json | [Stochastic.IntegerTailMoment.majorant._proof_1](../Stochastic/Statistics/IntegerTailMoment.lean) |
+| contracts-research.json | [Stochastic.IntegerTailMoment.majorant.eq_1](../Stochastic/Statistics/IntegerTailMoment.lean) |
+| contracts-research.json | [Stochastic.IntegerTailMoment.majorant_nonnegative](../Stochastic/Statistics/IntegerTailMoment.lean) |
+| contracts-research.json | [Stochastic.IntegerTailMoment.program_second_moment_le](../Stochastic/Statistics/IntegerTailMoment.lean) |
+| contracts-research.json | [Stochastic.IntegerTailMoment.squared_le_majorant](../Stochastic/Statistics/IntegerTailMoment.lean) |
+| contracts-research.json | [Stochastic.IntegerTailMoment.sum_odds](../Stochastic/Statistics/IntegerTailMoment.lean) |
+| contracts-research.json | [Stochastic.LimitedProduct.independent_pullback](../Stochastic/Analysis/LimitedProduct.lean) |
+| contracts-research.json | [Stochastic.LimitedProduct.limited_sigma](../Stochastic/Analysis/LimitedProduct.lean) |
+| contracts-research.json | [Stochastic.Privacy.BoundedQuery.clip_le_one](../Stochastic/Privacy/BoundedQuery.lean) |
+| contracts-research.json | [Stochastic.Privacy.BoundedQuery.clip_nonnegative](../Stochastic/Privacy/BoundedQuery.lean) |
+| contracts-research.json | [Stochastic.Privacy.BoundedQuery.mean_binary64_privacy](../Stochastic/Privacy/BoundedQuery.lean) |
+| contracts-research.json | [Stochastic.Privacy.BoundedQuery.mean_sensitivity](../Stochastic/Privacy/BoundedQuery.lean) |
+| contracts-research.json | [Stochastic.Privacy.BoundedQuery.sum_difference](../Stochastic/Privacy/BoundedQuery.lean) |
+| contracts-research.json | [Stochastic.Privacy.BoundedQuery.sum_sensitivity](../Stochastic/Privacy/BoundedQuery.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.absolute_tail](../Stochastic/Privacy/GaussianTail.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.binary64_bound](../Stochastic/Privacy/GaussianMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.density_bound](../Stochastic/Privacy/GaussianDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.epsilon._proof_1](../Stochastic/Privacy/GaussianDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.lower_tail](../Stochastic/Privacy/GaussianTail.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.measure_bound](../Stochastic/Privacy/GaussianMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.measure_bound_exception](../Stochastic/Privacy/GaussianDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.real_density_bound](../Stochastic/Privacy/GaussianDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.rounded_bound](../Stochastic/Privacy/GaussianMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.tailError._proof_1](../Stochastic/Privacy/GaussianMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.upper_tail](../Stochastic/Privacy/GaussianTail.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.variance._proof_1](../Stochastic/Privacy/GaussianMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.variance_positive](../Stochastic/Privacy/GaussianMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Gaussian.word_bound](../Stochastic/Privacy/GaussianMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.binary64_bound](../Stochastic/Privacy/LaplaceMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.density._proof_1](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.density_measurable](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.density_shift_bound](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.exponential_density](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.exponential_density_measurable](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.location_shift_bound](../Stochastic/Privacy/LaplaceMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.measure_bound](../Stochastic/Privacy/LaplaceMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.measure_density](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.rounded_bound](../Stochastic/Privacy/LaplaceMechanism.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.shift_bound](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.Laplace.shift_density](../Stochastic/Privacy/LaplaceDensity.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.mk.inj](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.mk.injEq](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.mk.sizeOf_spec](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.positive](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.privacy_epsilon](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.scale._proof_1](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.scale._proof_2](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.scale._proof_3](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.MeanParameters.scale.eq_1](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.approximate_event](../Stochastic/Privacy/MeasureTools.lean) |
+| contracts-research.json | [Stochastic.Privacy.deltaBound.eq_1](../Stochastic/Privacy/RationalBudget.lean) |
+| contracts-research.json | [Stochastic.Privacy.exp_le_three_ceil](../Stochastic/Privacy/RationalBudget.lean) |
+| contracts-research.json | [Stochastic.Privacy.map_density_equiv](../Stochastic/Privacy/MeasureTools.lean) |
+| contracts-research.json | [Stochastic.Privacy.numerical_slack_le_deltaBound](../Stochastic/Privacy/RationalBudget.lean) |
+| contracts-research.json | [Stochastic.Privacy.postprocess](../Stochastic/Privacy/MeasureTools.lean) |
+| contracts-research.json | [Stochastic.Privacy.releaseMeanFromReader.eq_1](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.releaseMeanFromReader_encoded](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.releaseMean_law](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.releaseMean_privacy](../Stochastic/Privacy/Execution.lean) |
+| contracts-research.json | [Stochastic.Privacy.releaseMean_privacy_rational](../Stochastic/Privacy/RationalBudget.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.Moments.mean](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.Moments.pair](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.Moments.triple](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.Moments.unit](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.limited_output](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.limited_real](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.one_point](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.output.eq_1](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.output_eq_iff](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.output_mass](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.output_sign](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.point_indicator](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.point_mass_real](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.sign.eq_1](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.three_point](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.tuple_independent](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.tuple_law](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.RademacherThree.two_point](../Stochastic/Randomness/RademacherThree.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.carryBits_mean](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.carryBits_mean._proof_1](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.driftBits.eq_1](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.driftBits_32](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.driftBits_bound](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.errorBits_bound](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.mean_errorBits](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.roundProbabilityBits.eq_1](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.runtimeBits_32](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.runtimeBits_decode](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.runtimeBits_finite](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.valueBits_32](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.valueBits_as_carry](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.Cell.valueBits_mean](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.lowerValue.eq_1](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SRCell.upperValue.eq_1](../Stochastic/Numeric/FreshRounding/Precision.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.augmented.eq_1](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.augmented.eq_2](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.card_le_seed_card](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.centered_card_bound](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.gram.eq_1](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.gram_sum_left](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.linearIndependent_of_gram](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedCapacity.no_all_time_uncorrelated](../Stochastic/Randomness/SeedCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedSupport.domination_obstruction](../Stochastic/Randomness/SeedSupport.lean) |
+| contracts-research.json | [Stochastic.SeedSupport.image_probability](../Stochastic/Randomness/SeedSupport.lean) |
+| contracts-research.json | [Stochastic.SeedSupport.uniform_image_bound](../Stochastic/Randomness/SeedSupport.lean) |
+| contracts-research.json | [Stochastic.SeedThreeCapacity.gram_expect](../Stochastic/Randomness/SeedThreeCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedThreeCapacity.seed_bits_bound](../Stochastic/Randomness/SeedThreeCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedThreeCapacity.seed_card_bound](../Stochastic/Randomness/SeedThreeCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedThreeCapacity.vector_pair](../Stochastic/Randomness/SeedThreeCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedThreeCapacity.vector_unit](../Stochastic/Randomness/SeedThreeCapacity.lean) |
+| contracts-research.json | [Stochastic.SeedThreeCapacity.walsh_optimal](../Stochastic/Randomness/SeedThreeCapacity.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.block_sum](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.bool_sum](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.character.eq_1](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.character_comm](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.character_mul](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.character_square](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.character_sum](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.character_zero](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.expect_sum](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.limited_independent](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.mean_zero](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.measure_mass](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.moments](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.outputBit.eq_1](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.output_card](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.output_eq](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.pair_moment](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.point_indicator](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.realValue.eq_1](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.second_moment](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.seedEquiv._proof_1](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.seedEquiv._proof_2](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.seedEquiv._proof_3](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.seedProgram.eq_1](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.seed_card](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.seed_mass](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.sign.eq_1](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.sign_square](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.spike_probability](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.sum_pair](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.sum_triple](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.sum_value](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.triple_moment](../Stochastic/Randomness/Walsh/Law.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.tuple_law](../Stochastic/Randomness/Walsh/Joint.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.value.eq_1](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.value_mul](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.value_square](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshBlock.xor_nonzero](../Stochastic/Randomness/Walsh/Block.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.cutoff](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.log_sqrt_bound](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.loglog_upper](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.max_loglog_upper](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.ordinary_width_le](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.sqrt_small](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.width._proof_1](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.width_nonneg](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.width_scaled](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.width_small](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshGrowth.width_square](../Stochastic/Analysis/Walsh/Growth.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.block_sum](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.expect_sum](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.flip.eq_1](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.flip_twice](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.limited_independent](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.measure_mass](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.moments](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.offsets_injective](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.outputBit.eq_1](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.output_card](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.output_eq](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.realValue.eq_1](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.seedProgram.eq_1](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.seed_card](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.seed_mass](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.sign_abs](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.sign_not](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.spike_probability](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.sum_cancel](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.sum_pair](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.sum_triple](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.sum_value](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.total_sum_abs](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.tuple_law](../Stochastic/Randomness/Walsh/LevelLaw.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.value.eq_1](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.value_flip](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.value_flip_here](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.value_flip_other](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.value_square](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.xor_twice](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshLevel.xor_zero_iff](../Stochastic/Randomness/Walsh/Level.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.before.eq_1](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.before_lower](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.before_succ](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.enough_addresses](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.horizon.eq_1](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.horizon_bound](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.horizon_exponential](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.horizon_lower](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.horizon_scaled](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.horizon_succ](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.length.eq_1](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.length_doubles](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.length_pos](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.multiplicity.eq_1](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.multiplicity_budget](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.multiplicity_le](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.multiplicity_monotone](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.multiplicity_pos](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.probability_lower](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshSchedule.reciprocal_budget](../Stochastic/Analysis/Walsh/Schedule.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.bit_marginal](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.bits_limited_independent](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.bits_tuple_law](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.decidableSpike._proof_1](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.increment_abs](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.infinitely_many_spikes](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.instIsProbabilityMeasureSourceMeasure](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.levelProgram.eq_1](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.lil_counterexample](../Stochastic/Analysis/Walsh/LIL.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.lil_failure_at_spikes](../Stochastic/Analysis/Walsh/LIL.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.limited_independent](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.limsup_iff](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.localSpike_measurable](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.local_bit_law](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.local_limited_bits](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.mean_zero](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.offset_injective](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.ordinary_lil_counterexample](../Stochastic/Analysis/Walsh/LIL.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.partial_at_before](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.partial_before_succ](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.partial_eq_sum](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.prefixSum.eq_1](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spikeSet.eq_1](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spikeSet_measurable](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spike_checkpoint](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spike_measure](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spike_probability_lower](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spike_real](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spike_tsum](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.spikes_independent](../Stochastic/Analysis/Walsh/Events.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.square_one](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.time_decode](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.timedBit_measurable](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.timedReal_integrable](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.timedReal_measurable](../Stochastic/Analysis/Walsh/Marginals.lean) |
+| contracts-research.json | [Stochastic.WalshTimeline.unit](../Stochastic/Analysis/Walsh/Timeline.lean) |
+| contracts-research.json | [Stochastic.WatermarkDetector.Plan.mk.congr_simp](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.brecOn](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.count_le](../Stochastic/Watermark/Robust/Score.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.filtered_gained_le](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.filtered_lost_le](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.gained_le](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.length_le](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.lost_le](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.map](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.refl](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.score_abs_sub_le](../Stochastic/Watermark/Robust/Score.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.score_le](../Stochastic/Watermark/Robust/Score.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.Alignment.symm](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.insert_sdiff_insert_subset](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.insert_sdiff_subset](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.score.congr_simp](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.score_nonnegative](../Stochastic/Watermark/Robust/Score.lean) |
+| contracts-research.json | [Stochastic.WatermarkEdits.sdiff_insert_subset](../Stochastic/Watermark/Robust/Edits.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.inj](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.injEq](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.sizeOf_spec](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.State.step.eq_1](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.cast_level](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution.eq_1](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution_expectation](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution_measurable](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.ever_alarm](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.ever_capital](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.initial.eq_1](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.instFiniteUInt64_stochastic](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.level.eq_1](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.level_le](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.level_nonnegative](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects.eq_1](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects.eq_2](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects_sound](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.scan.eq_1](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.scan.eq_2](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_alarm_iff](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_capital_eq](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_capital_nonnegative](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_fields](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.stopped_alarm](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.stopped_capital_expectation](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.sum_levels](../Stochastic/Watermark/Polynomial/Erasure/Anytime.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital.eq_1](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital_expectation](../Stochastic/Watermark/Polynomial/Erasure/EProcess.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.FixedKey.bad_key_probability](../Stochastic/Watermark/Polynomial/Erasure/FixedKey.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.FixedKey.instFiniteUInt64_stochastic](../Stochastic/Watermark/Polynomial/Erasure/FixedKey.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Prepared.evaluate.eq_1](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.inj](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.injEq](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.sizeOf_spec](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Report.mk.inj](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Report.mk.injEq](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.Report.mk.sizeOf_spec](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.evaluateTokens.eq_1](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.evaluateTokens_calibrated](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.registered_lookup](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.Erasure.retained_plan_complete](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkPolynomial.KeyPlan.mk.congr_simp](../Stochastic/Watermark/Polynomial/Erasure.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.Report.mk.inj](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.Report.mk.injEq](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.Report.mk.sizeOf_spec](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.anyBit.eq_1](../Stochastic/Watermark/Robust/Choice.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.anyBit_cons](../Stochastic/Watermark/Robust/Choice.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.anyBit_mean](../Stochastic/Watermark/Robust/Choice.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.bit_law](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.bit_mean](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.bits_pairwise](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.block_bit](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.card_toFinset_le](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.choose._proof_1](../Stochastic/Watermark/Robust/Choice.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.choose_marked](../Stochastic/Watermark/Robust/Choice.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.coefficient_bits_law](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.edited_failure_probability](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.edited_failure_probability._proof_1](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.edited_large](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.evaluate.eq_1](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.evaluate_calibrated](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.false_positive](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.iid_select_law](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.instDecidablePredTokenKnown._proof_1](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.marked_mean](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.measurable_bit](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.measurable_marked](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.null_second_moment](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.point.congr_simp](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.point_position](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.raw_calibrated](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.rejects.eq_1](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.rejects.eq_2](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.rejects_of_score](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.rejects_sound](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.report.eq_1](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.retained_count_le](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.score.eq_1](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.score_edit_bound](../Stochastic/Watermark/Robust/Detector.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.score_le_count](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.score_write](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.threshold_pvalue](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.tokenWord_decoded](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.tokens_edited_failure_probability](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.tokens_edited_failure_probability._proof_1](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.tokens_false_positive](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.tuple_law](../Stochastic/Watermark/Robust/Bits.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write._proof_2](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write.congr_simp](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write.eq_1](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writeTokens.congr_simp](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writeTokens.eq_1](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writeTokensFromReader._proof_2](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writeTokensFromReader.eq_1](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writeTokensFromReader_const](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writeTokensFromReader_invalid](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writeTokens_decoded](../Stochastic/Watermark/Robust/TokenCodec.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write_distinct](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write_eq](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write_known](../Stochastic/Watermark/Robust/Power.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write_length](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.write_marked](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writer_mean](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WatermarkRobust.writer_second_moment](../Stochastic/Watermark/Robust/Writer.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.brecOn.eq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.cost.eq_1](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.description_bounded](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.execute.eq_1](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.execute.eq_2](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.execute_reindex](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.halt.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.halt.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.halt.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.instructions.eq_1](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.instructions.eq_2](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.reindex.eq_1](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.reindex.eq_2](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.run.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Compiler.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.step.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.step.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.step.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.work.eq_1](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.work.eq_2](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Code.work_reindex](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.add.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.add.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.add.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.and.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.and.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.and.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.constant.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.constant.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.constant.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.copy.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.copy.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.copy.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.div.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.div.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.div.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.equal.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.equal.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.equal.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval._proof_4](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_1](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_10](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_11](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_12](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_13](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_14](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_15](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_16](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_2](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_3](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_4](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_5](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_6](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_7](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_8](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval.eq_9](../Stochastic/Optimization/BFloat16/Circuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.eval_reindex](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.input.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.input.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.input.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.less.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.less.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.less.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.mod.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.mod.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.mod.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.mul.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.mul.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.mul.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.or.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.or.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.or.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_1](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_10](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_11](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_12](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_13](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_14](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_15](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_16](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_2](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_3](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_4](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_5](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_6](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_7](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_8](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.reindex.eq_9](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.select.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.select.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.select.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.shiftLeft.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.shiftLeft.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.shiftLeft.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.shiftRight.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.shiftRight.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.shiftRight.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.sub.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.sub.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.sub.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work._sparseCasesOn_1.else_eq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work.eq_1](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work.eq_2](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work.eq_3](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work.eq_4](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work.eq_5](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work_positive](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.work_reindex](../Stochastic/Randomness/WordCircuit/Reindex.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.xor.inj](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.xor.injEq](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Operation.xor.sizeOf_spec](../Stochastic/Randomness/WordCircuit.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.compile.eq_1](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.compile.eq_2](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.compile_execute](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.compile_queries](../Stochastic/Randomness/WordCircuit/SequenceOracle.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.compile_work](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.execute._proof_4](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.execute.eq_1](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.execute.eq_2](../Stochastic/Algorithms/Freivalds/Circuit/Dot.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.execute_append](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.queries._sparseCasesOn_1.else_eq](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.queries.eq_1](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.queries.eq_2](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.queries.eq_3](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.queries.eq_def](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.queries_append](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.work.eq_1](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.work.eq_2](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordCircuit.Sequence.work_append](../Stochastic/Randomness/WordCircuit/Sequence.lean) |
+| contracts-research.json | [Stochastic.WordOracle.compile.congr_simp](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.compile.eq_1](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.compile_budget](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.compile_cost](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.compile_run](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.cost.eq_1](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.description_bounded](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.ideal_acceptance](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.ideal_probability](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.instFiniteUInt64_stochastic](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.measurable_run](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.pmf_acceptance](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.prefix_law](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.queries._sparseCasesOn_1.else_eq](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.queries.eq_1](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.queries.eq_2](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.queries.eq_3](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.queries.eq_def](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.queries_le_work](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
+| contracts-research.json | [Stochastic.WordOracle.queries_reindex](../Stochastic/Randomness/WordCircuit/Oracle.lean) |
 
 ```text
 checked declaration: Stochastic.CLI.finiteFixed_bound
@@ -52249,4 +53444,7247 @@ Stochastic.WatermarkRegistry.Registry.planFor_lookup.{u_1} {Context : Type u_1} 
   (base : Stochastic.WatermarkPolynomial.KeyPlan Context n W)
   (plan : Stochastic.WatermarkPolynomialIndexed.Plan Context n W) (h : registry.planFor base = some plan)
   (i : Fin (n + 1)) : registry.lookup (plan.base.document.at i) = some plan.identifiers[↑i]
+checked declaration: MeasurableEquiv.addRight.congr_simp
+MeasurableEquiv.addRight.congr_simp.{u_1} {G : Type u_1} [AddGroup G] [MeasurableSpace G] [MeasurableAdd G] (g g✝ : G)
+  (e_g : g = g✝) : MeasurableEquiv.addRight g = MeasurableEquiv.addRight g✝
+checked declaration: MeasurableEquiv.neg.congr_simp
+MeasurableEquiv.neg.congr_simp.{u_4} (G : Type u_4) [MeasurableSpace G] [InvolutiveNeg G] [MeasurableNeg G] :
+  MeasurableEquiv.neg G = MeasurableEquiv.neg G
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_10
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_10 : 2 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_12
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_12 : 0 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_14
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_14 : 6 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_16
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_16 : 7 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_2
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_2 : 3 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_4
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_4 : 1 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_6
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_6 : 4 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance._proof_8
+Stochastic.BFloat16Quadratic.Circuit.advance._proof_8 : 5 < 8
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance.eq_1
+Stochastic.BFloat16Quadratic.Circuit.advance.eq_1 (registers : Vector UInt64 8) (word : UInt64) :
+  Stochastic.BFloat16Quadratic.Circuit.advance registers word =
+    (((((((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                        (registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                  5
+                                  (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                    ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                              5
+                              ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                          4
+                          (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                5
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                  (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[4] *
+                            ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                5
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                  (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[2])
+                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                      6
+                      ((((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                5
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                  (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                            4
+                            (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[4] *
+                              ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[2])
+                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[0] +
+                        (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                5
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                  (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                            4
+                            (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[4] *
+                              ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[2])
+                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[4])
+                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_14).set
+                  7
+                  (((((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                5
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                  (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                            4
+                            (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[4] *
+                              ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[2])
+                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                        6
+                        ((((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                              4
+                              (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                    5
+                                    ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[4] *
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                    5
+                                    ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[2])
+                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[0] +
+                          (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                        ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                  5
+                                  ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                              4
+                              (((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                    5
+                                    ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[4] *
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                            ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                              (registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                        5
+                                        (((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                          ((registers.set 3 word
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                    5
+                                    ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5] %
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                              4
+                                              ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                (registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                          5
+                                          (((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                            ((registers.set 3 word
+                                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                                4
+                                                ((registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                                  (registers.set 3 word
+                                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[2])
+                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[4])
+                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_14)[6] %
+                    ((((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                        ((registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                          (registers.set 3 word
+                                              Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    5
+                                    (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[3] /
+                                      ((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                          4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6)[1])
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                                5
+                                ((((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                          ((registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] %
+                                            (registers.set 3 word
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[1])
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                      5
+                                      (((registers.set 3 word Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                            4 ((registers.set 3 ⋯ ⋯)[⋯] % ⋯) ⋯)[⋯] /
+                                        ⋯)
+                                      ⋯)[⋯] %
+                                  ⋯)
+                                ⋯).set
+                            ⋯ ⋯ ⋯).set
+                        ⋯ ⋯ ⋯)[⋯])
+                  ⋯).set
+              ⋯ ⋯ ⋯).set
+          ⋯ ⋯ ⋯).set
+      ⋯ ⋯ ⋯
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance_constants
+Stochastic.BFloat16Quadratic.Circuit.advance_constants (registers : Vector UInt64 8) (word : UInt64) :
+  (Stochastic.BFloat16Quadratic.Circuit.advance registers word)[1] = registers[1] ∧
+    (Stochastic.BFloat16Quadratic.Circuit.advance registers word)[2] = registers[2]
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.advance_state
+Stochastic.BFloat16Quadratic.Circuit.advance_state (registers : Vector UInt64 8) (word : UInt64)
+  (state : Stochastic.BFloat16Quadratic.State) (stored : registers[0] = UInt64.ofNat ↑state) (two : registers[1] = 2)
+  (sixtyFour : registers[2] = 64) :
+  (Stochastic.BFloat16Quadratic.Circuit.advance registers word)[0] =
+    UInt64.ofNat ↑(Stochastic.BFloat16Quadratic.step state (Stochastic.BFloat16Quadratic.choice word))
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.compile.eq_1
+Stochastic.BFloat16Quadratic.Circuit.compile.eq_1 (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33) :
+  Stochastic.BFloat16Quadratic.Circuit.compile n initial m =
+    Stochastic.WordCircuit.Code.step 0 (Stochastic.WordCircuit.Operation.constant (UInt64.ofNat ↑initial))
+      (Stochastic.WordCircuit.Code.step 1 (Stochastic.WordCircuit.Operation.constant 2)
+        (Stochastic.WordCircuit.Code.step 2 (Stochastic.WordCircuit.Operation.constant 64)
+          (Stochastic.BFloat16Quadratic.Circuit.loop m n)))
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.compile_cost
+Stochastic.BFloat16Quadratic.Circuit.compile_cost (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33) :
+  (Stochastic.BFloat16Quadratic.Circuit.compile n initial m).cost = 120 * n + 118
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.compile_queries
+Stochastic.BFloat16Quadratic.Circuit.compile_queries (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State)
+  (m : Fin 33) : Stochastic.WordOracle.queries (Stochastic.BFloat16Quadratic.Circuit.compile n initial m) = n
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.compile_run
+Stochastic.BFloat16Quadratic.Circuit.compile_run (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33) :
+  (Stochastic.BFloat16Quadratic.Circuit.compile n initial m).run = fun source =>
+    Stochastic.BFloat16Quadratic.Circuit.failure m (Stochastic.BFloat16Quadratic.wordRun n initial source)
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.failure.eq_1
+Stochastic.BFloat16Quadratic.Circuit.failure.eq_1 (m : Fin 33) (state : Stochastic.BFloat16Quadratic.State) :
+  Stochastic.BFloat16Quadratic.Circuit.failure m state = decide (↑state ≤ 32 - ↑m ∨ 32 + ↑m ≤ ↑state)
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.failure_iff
+Stochastic.BFloat16Quadratic.Circuit.failure_iff (m : Fin 33) (state : Stochastic.BFloat16Quadratic.State) :
+  Stochastic.BFloat16Quadratic.Circuit.failure m state = true ↔ ↑↑m / 128 ≤ |Stochastic.BFloat16Quadratic.error state|
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.finish._proof_1
+Stochastic.BFloat16Quadratic.Circuit.finish._proof_1 : NeZero (7 + 1)
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.finish.eq_1
+Stochastic.BFloat16Quadratic.Circuit.finish.eq_1 {W : ℕ} (m : Fin 33) :
+  Stochastic.BFloat16Quadratic.Circuit.finish m =
+    Stochastic.WordCircuit.Code.step 3 (Stochastic.WordCircuit.Operation.constant (UInt64.ofNat (33 - ↑m)))
+      (Stochastic.WordCircuit.Code.step 4 (Stochastic.WordCircuit.Operation.less 0 3)
+        (Stochastic.WordCircuit.Code.step 3 (Stochastic.WordCircuit.Operation.constant (UInt64.ofNat (32 + ↑m)))
+          (Stochastic.WordCircuit.Code.step 5 (Stochastic.WordCircuit.Operation.less 0 3)
+            (Stochastic.WordCircuit.Code.step 6 (Stochastic.WordCircuit.Operation.constant 0)
+              (Stochastic.WordCircuit.Code.step 5 (Stochastic.WordCircuit.Operation.equal 5 6)
+                (Stochastic.WordCircuit.Code.step 4 (Stochastic.WordCircuit.Operation.or 4 5)
+                  (Stochastic.WordCircuit.Code.halt 4)))))))
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.finishRegisters.eq_1
+Stochastic.BFloat16Quadratic.Circuit.finishRegisters.eq_1 (m : Fin 33) (registers : Vector UInt64 8) :
+  Stochastic.BFloat16Quadratic.Circuit.finishRegisters m registers =
+    ((((((registers.set 3 (UInt64.ofNat (33 - ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                          (if
+                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                            1
+                          else 0)
+                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                      3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                  5
+                  (if
+                      (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                4
+                                (if
+                                    (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                  1
+                                else 0)
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                            3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                        (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                4
+                                (if
+                                    (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                  1
+                                else 0)
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                            3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                    1
+                  else 0)
+                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+              6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14).set
+          5
+          (if
+              (((((registers.set 3 (UInt64.ofNat (33 - ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                                (if
+                                    (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                  1
+                                else 0)
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                            3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                        5
+                        (if
+                            (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                      4
+                                      (if
+                                          (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                        1
+                                      else 0)
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                  3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                              (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                      4
+                                      (if
+                                          (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                        1
+                                      else 0)
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                  3 (UInt64.ofNat (32 + ↑m))
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                          1
+                        else 0)
+                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                    6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14)[5] =
+                (((((registers.set 3 (UInt64.ofNat (33 - ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                4
+                                (if
+                                    (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                  1
+                                else 0)
+                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                            3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                        5
+                        (if
+                            (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                      4
+                                      (if
+                                          (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                        1
+                                      else 0)
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                  3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                              (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                      4
+                                      (if
+                                          (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                        1
+                                      else 0)
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                  3 (UInt64.ofNat (32 + ↑m))
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                          1
+                        else 0)
+                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                    6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14)[6] then
+            1
+          else 0)
+          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+      4
+      (((((((registers.set 3 (UInt64.ofNat (33 - ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                            (if
+                                (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                  (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                              1
+                            else 0)
+                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                        3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                    5
+                    (if
+                        (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                          (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                      1
+                    else 0)
+                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14).set
+            5
+            (if
+                (((((registers.set 3 (UInt64.ofNat (33 - ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                          5
+                          (if
+                              (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                            1
+                          else 0)
+                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                      6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14)[5] =
+                  (((((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                          5
+                          (if
+                              (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                            1
+                          else 0)
+                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                      6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14)[6] then
+              1
+            else 0)
+            Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[4] |||
+        ((((((registers.set 3 (UInt64.ofNat (33 - ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set 4
+                            (if
+                                (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                  (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                              1
+                            else 0)
+                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                        3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                    5
+                    (if
+                        (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                          (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                      1
+                    else 0)
+                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14).set
+            5
+            (if
+                (((((registers.set 3 (UInt64.ofNat (33 - ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                          5
+                          (if
+                              (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                            1
+                          else 0)
+                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                      6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14)[5] =
+                  (((((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                      Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                  4
+                                  (if
+                                      (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                        (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                    1
+                                  else 0)
+                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                              3 (UInt64.ofNat (32 + ↑m)) Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                          5
+                          (if
+                              (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                (((registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                            Stochastic.BFloat16Quadratic.Circuit.advance._proof_2).set
+                                        4
+                                        (if
+                                            (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[0] <
+                                              (registers.set 3 (UInt64.ofNat (33 - ↑m))
+                                                  Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                                          1
+                                        else 0)
+                                        Stochastic.BFloat16Quadratic.Circuit.advance._proof_6).set
+                                    3 (UInt64.ofNat (32 + ↑m))
+                                    Stochastic.BFloat16Quadratic.Circuit.advance._proof_2)[3] then
+                            1
+                          else 0)
+                          Stochastic.BFloat16Quadratic.Circuit.advance._proof_8).set
+                      6 0 Stochastic.BFloat16Quadratic.Circuit.advance._proof_14)[6] then
+              1
+            else 0)
+            Stochastic.BFloat16Quadratic.Circuit.advance._proof_8)[5])
+      Stochastic.BFloat16Quadratic.Circuit.advance._proof_6
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.finishRegisters_execute
+Stochastic.BFloat16Quadratic.Circuit.finishRegisters_execute {W : ℕ} (m : Fin 33) (source : Fin W → UInt64)
+  (registers : Vector UInt64 8) :
+  Stochastic.WordCircuit.Code.execute source (Stochastic.BFloat16Quadratic.Circuit.finish m) registers =
+    ((Stochastic.BFloat16Quadratic.Circuit.finishRegisters m registers)[4] != 0)
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.finish_execute
+Stochastic.BFloat16Quadratic.Circuit.finish_execute {W : ℕ} (m : Fin 33) (source : Fin W → UInt64)
+  (registers : Vector UInt64 8) (state : Stochastic.BFloat16Quadratic.State)
+  (stored : registers[0] = UInt64.ofNat ↑state) :
+  Stochastic.WordCircuit.Code.execute source (Stochastic.BFloat16Quadratic.Circuit.finish m) registers =
+    Stochastic.BFloat16Quadratic.Circuit.failure m state
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.finish_queries
+Stochastic.BFloat16Quadratic.Circuit.finish_queries {W : ℕ} (m : Fin 33) :
+  Stochastic.WordOracle.queries (Stochastic.BFloat16Quadratic.Circuit.finish m) = 0
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.finish_work
+Stochastic.BFloat16Quadratic.Circuit.finish_work {W : ℕ} (m : Fin 33) :
+  (Stochastic.BFloat16Quadratic.Circuit.finish m).work = 80
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.loop._proof_1
+Stochastic.BFloat16Quadratic.Circuit.loop._proof_1 (n : ℕ) : NeZero (n + 1)
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.loop.eq_1
+Stochastic.BFloat16Quadratic.Circuit.loop.eq_1 (m : Fin 33) :
+  Stochastic.BFloat16Quadratic.Circuit.loop m 0 = Stochastic.BFloat16Quadratic.Circuit.finish m
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.loop.eq_2
+Stochastic.BFloat16Quadratic.Circuit.loop.eq_2 (m : Fin 33) (n : ℕ) :
+  Stochastic.BFloat16Quadratic.Circuit.loop m n.succ =
+    Stochastic.BFloat16Quadratic.Circuit.stepCode 0
+      (Stochastic.WordCircuit.Code.reindex Fin.succ (Stochastic.BFloat16Quadratic.Circuit.loop m n))
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.loop_execute
+Stochastic.BFloat16Quadratic.Circuit.loop_execute (m : Fin 33) (n : ℕ) (state : Stochastic.BFloat16Quadratic.State)
+  (source : Fin n → UInt64) (registers : Vector UInt64 8) (stored : registers[0] = UInt64.ofNat ↑state)
+  (two : registers[1] = 2) (sixtyFour : registers[2] = 64) :
+  Stochastic.WordCircuit.Code.execute source (Stochastic.BFloat16Quadratic.Circuit.loop m n) registers =
+    Stochastic.BFloat16Quadratic.Circuit.failure m (Stochastic.BFloat16Quadratic.wordRun n state source)
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.loop_queries
+Stochastic.BFloat16Quadratic.Circuit.loop_queries (m : Fin 33) (n : ℕ) :
+  Stochastic.WordOracle.queries (Stochastic.BFloat16Quadratic.Circuit.loop m n) = n
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.loop_work
+Stochastic.BFloat16Quadratic.Circuit.loop_work (m : Fin 33) (n : ℕ) :
+  (Stochastic.BFloat16Quadratic.Circuit.loop m n).work = 119 * n + 80
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.oracle_cost
+Stochastic.BFloat16Quadratic.Circuit.oracle_cost (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33)
+  (horizon : n ≤ Stochastic.WordOracle.domain) :
+  Stochastic.WordOracle.cost
+      (Stochastic.WordOracle.compile horizon (Stochastic.BFloat16Quadratic.Circuit.compile n initial m)) =
+    126 * n + 118
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.oracle_queries
+Stochastic.BFloat16Quadratic.Circuit.oracle_queries (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33)
+  (horizon : n ≤ Stochastic.WordOracle.domain) :
+  Stochastic.WordOracle.queries
+      (Stochastic.WordOracle.compile horizon (Stochastic.BFloat16Quadratic.Circuit.compile n initial m)) =
+    n
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.stepCode.eq_1
+Stochastic.BFloat16Quadratic.Circuit.stepCode.eq_1 {W : ℕ} (i : Fin W) (next : Stochastic.WordCircuit.Code W 8) :
+  Stochastic.BFloat16Quadratic.Circuit.stepCode i next =
+    Stochastic.WordCircuit.Code.step 3 (Stochastic.WordCircuit.Operation.input i)
+      (Stochastic.WordCircuit.Code.step 4 (Stochastic.WordCircuit.Operation.mod 3 1)
+        (Stochastic.WordCircuit.Code.step 5 (Stochastic.WordCircuit.Operation.div 3 1)
+          (Stochastic.WordCircuit.Code.step 5 (Stochastic.WordCircuit.Operation.mod 5 1)
+            (Stochastic.WordCircuit.Code.step 4 (Stochastic.WordCircuit.Operation.mul 4 2)
+              (Stochastic.WordCircuit.Code.step 6 (Stochastic.WordCircuit.Operation.add 0 4)
+                (Stochastic.WordCircuit.Code.step 7 (Stochastic.WordCircuit.Operation.mod 6 1)
+                  (Stochastic.WordCircuit.Code.step 7 (Stochastic.WordCircuit.Operation.mul 7 5)
+                    (Stochastic.WordCircuit.Code.step 0 (Stochastic.WordCircuit.Operation.div 6 1)
+                      (Stochastic.WordCircuit.Code.step 0 (Stochastic.WordCircuit.Operation.add 0 7) next)))))))))
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.stepCode_execute
+Stochastic.BFloat16Quadratic.Circuit.stepCode_execute {W : ℕ} (source : Fin W → UInt64) (i : Fin W)
+  (next : Stochastic.WordCircuit.Code W 8) (registers : Vector UInt64 8) :
+  Stochastic.WordCircuit.Code.execute source (Stochastic.BFloat16Quadratic.Circuit.stepCode i next) registers =
+    Stochastic.WordCircuit.Code.execute source next (Stochastic.BFloat16Quadratic.Circuit.advance registers (source i))
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.stepCode_queries
+Stochastic.BFloat16Quadratic.Circuit.stepCode_queries {W : ℕ} (i : Fin W) (next : Stochastic.WordCircuit.Code W 8) :
+  Stochastic.WordOracle.queries (Stochastic.BFloat16Quadratic.Circuit.stepCode i next) =
+    1 + Stochastic.WordOracle.queries next
+checked declaration: Stochastic.BFloat16Quadratic.Circuit.stepCode_work
+Stochastic.BFloat16Quadratic.Circuit.stepCode_work {W : ℕ} (i : Fin W) (next : Stochastic.WordCircuit.Code W 8) :
+  (Stochastic.BFloat16Quadratic.Circuit.stepCode i next).work = 119 + next.work
+checked declaration: Stochastic.BFloat16Quadratic.chacha_failure_bound
+Stochastic.BFloat16Quadratic.chacha_failure_bound (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33)
+  (positive : 0 < ↑m) (fits : (n + 7) / 8 ≤ 2 ^ 32) (advantage : ℝ)
+  (secure : Stochastic.ChaCha20.Secure n fits (120 * n + 118) advantage) :
+  ((PMF.map
+          (fun source =>
+            Stochastic.BFloat16Quadratic.Circuit.failure m (Stochastic.BFloat16Quadratic.wordRun n initial source))
+          (Stochastic.ChaCha20.law n fits))
+        true).toReal ≤
+    ((1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)) /
+        (↑↑m / 128) ^ 2 +
+      advantage
+checked declaration: Stochastic.BFloat16Quadratic.choice._proof_1
+Stochastic.BFloat16Quadratic.choice._proof_1 : 0 < 4
+checked declaration: Stochastic.BFloat16Quadratic.choice._proof_2
+Stochastic.BFloat16Quadratic.choice._proof_2 (word : UInt64) : word.toNat % 4 < 4
+checked declaration: Stochastic.BFloat16Quadratic.choice_law
+Stochastic.BFloat16Quadratic.choice_law :
+  PMF.map Stochastic.BFloat16Quadratic.choice Stochastic.SplitMix.seedProgram.law =
+    (Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.choice._proof_1).law
+checked declaration: Stochastic.BFloat16Quadratic.choices_law
+Stochastic.BFloat16Quadratic.choices_law (n : ℕ) :
+  PMF.map (fun source i => Stochastic.BFloat16Quadratic.choice (source i))
+      (Stochastic.EntropyVector.seedProgram n).law =
+    (Stochastic.Program.iid n (Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.choice._proof_1)).law
+checked declaration: Stochastic.BFloat16Quadratic.error._proof_1
+Stochastic.BFloat16Quadratic.error._proof_1 : (4 + 1).AtLeastTwo
+checked declaration: Stochastic.BFloat16Quadratic.error._proof_2
+Stochastic.BFloat16Quadratic.error._proof_2 : (3 + 1).AtLeastTwo
+checked declaration: Stochastic.BFloat16Quadratic.error.eq_1
+Stochastic.BFloat16Quadratic.error.eq_1 (state : Stochastic.BFloat16Quadratic.State) :
+  Stochastic.BFloat16Quadratic.error state = ↑(Stochastic.BFloat16Quadratic.value state) - 5 / 4
+checked declaration: Stochastic.BFloat16Quadratic.error_probability
+Stochastic.BFloat16Quadratic.error_probability (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (t : ℝ)
+  (positive : 0 < t) :
+  (Stochastic.BFloat16Quadratic.program n initial).law.toMeasure.real
+      {state | t ≤ |Stochastic.BFloat16Quadratic.error state|} ≤
+    ((1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)) / t ^ 2
+checked declaration: Stochastic.BFloat16Quadratic.ideal_failure_bound
+Stochastic.BFloat16Quadratic.ideal_failure_bound (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33)
+  (positive : 0 < ↑m) :
+  ((PMF.map
+          (fun source =>
+            Stochastic.BFloat16Quadratic.Circuit.failure m (Stochastic.BFloat16Quadratic.wordRun n initial source))
+          (Stochastic.EntropyVector.seedProgram n).law)
+        true).toReal ≤
+    ((1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)) /
+      (↑↑m / 128) ^ 2
+checked declaration: Stochastic.BFloat16Quadratic.integral_mse_bound
+Stochastic.BFloat16Quadratic.integral_mse_bound (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  ∫ (state : Stochastic.BFloat16Quadratic.State),
+      Stochastic.BFloat16Quadratic.error state ^ 2 ∂(Stochastic.BFloat16Quadratic.program n initial).law.toMeasure ≤
+    (1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)
+checked declaration: Stochastic.BFloat16Quadratic.model_decode
+Stochastic.BFloat16Quadratic.model_decode (state : Stochastic.BFloat16Quadratic.State) :
+  (Stochastic.BFloat16Quadratic.model state).toRat? = some (Stochastic.BFloat16Quadratic.value state)
+checked declaration: Stochastic.BFloat16Quadratic.model_dyadic
+Stochastic.BFloat16Quadratic.model_dyadic (state : Stochastic.BFloat16Quadratic.State) :
+  (Stochastic.BFloat16Quadratic.model state).toDyadic? =
+    some { negative := false, significand := 128 + ↑state, exponent := -7 }
+checked declaration: Stochastic.BFloat16Quadratic.mse_bound
+Stochastic.BFloat16Quadratic.mse_bound (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  ((Stochastic.BFloat16Quadratic.program n initial).expect fun state => Stochastic.BFloat16Quadratic.error state ^ 2) ≤
+    (1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)
+checked declaration: Stochastic.BFloat16Quadratic.prf_failure_bound
+Stochastic.BFloat16Quadratic.prf_failure_bound (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) (m : Fin 33)
+  (positive : 0 < ↑m) (fits : (n + 7) / 8 ≤ 2 ^ 32) (advantage : ℝ)
+  (secure : Stochastic.ChaCha20.BlockPRF.Secure (126 * n + 118) n advantage) :
+  ((PMF.map
+          (fun source =>
+            Stochastic.BFloat16Quadratic.Circuit.failure m (Stochastic.BFloat16Quadratic.wordRun n initial source))
+          (Stochastic.ChaCha20.law n fits))
+        true).toReal ≤
+    ((1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)) /
+        (↑↑m / 128) ^ 2 +
+      advantage
+checked declaration: Stochastic.BFloat16Quadratic.program._proof_3
+Stochastic.BFloat16Quadratic.program._proof_3 : 0 < 4
+checked declaration: Stochastic.BFloat16Quadratic.program.eq_1
+Stochastic.BFloat16Quadratic.program.eq_1 (x✝ : Stochastic.BFloat16Quadratic.State) :
+  Stochastic.BFloat16Quadratic.program 0 x✝ = Stochastic.Program.pure x✝
+checked declaration: Stochastic.BFloat16Quadratic.program.eq_2
+Stochastic.BFloat16Quadratic.program.eq_2 (x✝ : Stochastic.BFloat16Quadratic.State) (n : ℕ) :
+  Stochastic.BFloat16Quadratic.program n.succ x✝ =
+    Stochastic.Program.draw 4 Stochastic.BFloat16Quadratic.program._proof_3 fun choice =>
+      Stochastic.BFloat16Quadratic.program n (Stochastic.BFloat16Quadratic.step x✝ choice)
+checked declaration: Stochastic.BFloat16Quadratic.program_eq_fold
+Stochastic.BFloat16Quadratic.program_eq_fold (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  Stochastic.BFloat16Quadratic.program n initial =
+    Stochastic.Program.foldSamples n
+      (Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.program_eq_fold._proof_1)
+      Stochastic.BFloat16Quadratic.step initial
+checked declaration: Stochastic.BFloat16Quadratic.program_eq_fold._proof_1
+Stochastic.BFloat16Quadratic.program_eq_fold._proof_1 : 0 < 4
+checked declaration: Stochastic.BFloat16Quadratic.residueEquiv._proof_1
+Stochastic.BFloat16Quadratic.residueEquiv._proof_1 : UInt64.size = 2 ^ 62 * 4
+checked declaration: Stochastic.BFloat16Quadratic.residueEquiv_choice
+Stochastic.BFloat16Quadratic.residueEquiv_choice (word : UInt64) :
+  (Stochastic.BFloat16Quadratic.residueEquiv word).2 = Stochastic.BFloat16Quadratic.choice word
+checked declaration: Stochastic.BFloat16Quadratic.residue_law
+Stochastic.BFloat16Quadratic.residue_law :
+  PMF.map (⇑Stochastic.BFloat16Quadratic.residueEquiv) Stochastic.SplitMix.seedProgram.law =
+    ((Stochastic.Program.uniform (2 ^ 62) Stochastic.BFloat16Quadratic.residue_law._proof_1).pair
+        (Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.choice._proof_1)).law
+checked declaration: Stochastic.BFloat16Quadratic.residue_law._proof_1
+Stochastic.BFloat16Quadratic.residue_law._proof_1 : 0 < 2 ^ 62
+checked declaration: Stochastic.BFloat16Quadratic.run._proof_1
+Stochastic.BFloat16Quadratic.run._proof_1 (n : ℕ) : NeZero (n + 1)
+checked declaration: Stochastic.BFloat16Quadratic.runBits_decode
+Stochastic.BFloat16Quadratic.runBits_decode (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State)
+  (source : Fin n → Fin 4) :
+  (FloatLib.Floats.Formats.BinaryInterchange.Model.ofNatBits
+        (Stochastic.BFloat16Quadratic.runBits n initial source).toNat).toRat? =
+    some (Stochastic.BFloat16Quadratic.value (Stochastic.BFloat16Quadratic.run n initial source))
+checked declaration: Stochastic.BFloat16Quadratic.run_eq_fold
+Stochastic.BFloat16Quadratic.run_eq_fold (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State)
+  (source : Fin n → Fin 4) :
+  Stochastic.BFloat16Quadratic.run n initial source =
+    Stochastic.Program.foldValues Stochastic.BFloat16Quadratic.step n initial source
+checked declaration: Stochastic.BFloat16Quadratic.run_law
+Stochastic.BFloat16Quadratic.run_law (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  PMF.map (Stochastic.BFloat16Quadratic.run n initial)
+      (Stochastic.Program.iid n
+          (Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.program_eq_fold._proof_1)).law =
+    (Stochastic.BFloat16Quadratic.program n initial).law
+checked declaration: Stochastic.BFloat16Quadratic.run_mse_bound
+Stochastic.BFloat16Quadratic.run_mse_bound (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  ((Stochastic.Program.iid n
+          (Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.program_eq_fold._proof_1)).expect
+      fun source => Stochastic.BFloat16Quadratic.error (Stochastic.BFloat16Quadratic.run n initial source) ^ 2) ≤
+    (1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)
+checked declaration: Stochastic.BFloat16Quadratic.run_program
+Stochastic.BFloat16Quadratic.run_program (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  Stochastic.Program.map (Stochastic.BFloat16Quadratic.run n initial)
+      (Stochastic.Program.iid n (Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.program_eq_fold._proof_1)) =
+    Stochastic.BFloat16Quadratic.program n initial
+checked declaration: Stochastic.BFloat16Quadratic.step._proof_3
+Stochastic.BFloat16Quadratic.step._proof_3 (state : Stochastic.BFloat16Quadratic.State) (choice : Fin 4) :
+  ((↑state + 64 * (↑choice % 2)) / 2 + if (↑state + 64 * (↑choice % 2)) % 2 = 1 ∧ ↑choice / 2 = 1 then 1 else 0) < 65
+checked declaration: Stochastic.BFloat16Quadratic.step.eq_1
+Stochastic.BFloat16Quadratic.step.eq_1 (state : Stochastic.BFloat16Quadratic.State) (choice : Fin 4) :
+  Stochastic.BFloat16Quadratic.step state choice =
+    ⟨(↑state + 64 * (↑choice % 2)) / 2 + if (↑state + 64 * (↑choice % 2)) % 2 = 1 ∧ ↑choice / 2 = 1 then 1 else 0, ⋯⟩
+checked declaration: Stochastic.BFloat16Quadratic.step_mean
+Stochastic.BFloat16Quadratic.step_mean (state : Stochastic.BFloat16Quadratic.State) :
+  ((Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.program._proof_3).expect fun choice =>
+      Stochastic.BFloat16Quadratic.error (Stochastic.BFloat16Quadratic.step state choice)) =
+    Stochastic.BFloat16Quadratic.error state / 2
+checked declaration: Stochastic.BFloat16Quadratic.step_mse
+Stochastic.BFloat16Quadratic.step_mse (state : Stochastic.BFloat16Quadratic.State) :
+  ((Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.program._proof_3).expect fun choice =>
+      Stochastic.BFloat16Quadratic.error (Stochastic.BFloat16Quadratic.step state choice) ^ 2) =
+    Stochastic.BFloat16Quadratic.error state ^ 2 / 4 + 1 / 64 + if ↑state % 2 = 1 then 1 / 65536 else 0
+checked declaration: Stochastic.BFloat16Quadratic.step_mse_bound
+Stochastic.BFloat16Quadratic.step_mse_bound (state : Stochastic.BFloat16Quadratic.State) :
+  ((Stochastic.Program.uniform 4 Stochastic.BFloat16Quadratic.program._proof_3).expect fun choice =>
+      Stochastic.BFloat16Quadratic.error (Stochastic.BFloat16Quadratic.step state choice) ^ 2) ≤
+    Stochastic.BFloat16Quadratic.error state ^ 2 / 4 + 1025 / 65536
+checked declaration: Stochastic.BFloat16Quadratic.value.eq_1
+Stochastic.BFloat16Quadratic.value.eq_1 (state : Stochastic.BFloat16Quadratic.State) :
+  Stochastic.BFloat16Quadratic.value state = (128 + ↑↑state) / 128
+checked declaration: Stochastic.BFloat16Quadratic.wordRunBits_decode
+Stochastic.BFloat16Quadratic.wordRunBits_decode (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State)
+  (source : Stochastic.EntropyVector.Words n) :
+  (FloatLib.Floats.Formats.BinaryInterchange.Model.ofNatBits
+        (Stochastic.BFloat16Quadratic.wordRunBits n initial source).toNat).toRat? =
+    some (Stochastic.BFloat16Quadratic.value (Stochastic.BFloat16Quadratic.wordRun n initial source))
+checked declaration: Stochastic.BFloat16Quadratic.wordRun_law
+Stochastic.BFloat16Quadratic.wordRun_law (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  PMF.map (Stochastic.BFloat16Quadratic.wordRun n initial) (Stochastic.EntropyVector.seedProgram n).law =
+    (Stochastic.BFloat16Quadratic.program n initial).law
+checked declaration: Stochastic.BFloat16Quadratic.wordRun_mse_bound
+Stochastic.BFloat16Quadratic.wordRun_mse_bound (n : ℕ) (initial : Stochastic.BFloat16Quadratic.State) :
+  ((Stochastic.EntropyVector.seedProgram n).expect fun source =>
+      Stochastic.BFloat16Quadratic.error (Stochastic.BFloat16Quadratic.wordRun n initial source) ^ 2) ≤
+    (1 / 4) ^ n * Stochastic.BFloat16Quadratic.error initial ^ 2 + (1 - (1 / 4) ^ n) * (1025 / 49152)
+checked declaration: Stochastic.CFTP.AlmostSureCoalescence._proof_1
+Stochastic.CFTP.AlmostSureCoalescence._proof_1 {L : ℕ} :
+  MeasureTheory.OuterMeasureClass (MeasureTheory.Measure (ℕ → Fin L)) (ℕ → Fin L)
+checked declaration: Stochastic.CFTP.AlmostSureCoalescence.congr_simp
+Stochastic.CFTP.AlmostSureCoalescence.congr_simp {N L : ℕ} (positive : 0 < N)
+  (images images✝ : Fin L → Stochastic.CFTP.StateMap N) (e_images : images = images✝) (choices choices✝ : PMF (Fin L))
+  (e_choices : choices = choices✝) :
+  Stochastic.CFTP.AlmostSureCoalescence positive images choices =
+    Stochastic.CFTP.AlmostSureCoalescence positive images✝ choices✝
+checked declaration: Stochastic.CFTP.AlmostSureCoalescence.eq_1
+Stochastic.CFTP.AlmostSureCoalescence.eq_1 {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) :
+  Stochastic.CFTP.AlmostSureCoalescence positive images choices =
+    ∀ᵐ (source : ℕ → Fin L) ∂Stochastic.CFTP.ChoiceStream.measure choices,
+      ∃ n output, Stochastic.CFTP.prefixOutput positive images n source = some output
+checked declaration: Stochastic.CFTP.ChoiceStream.head_law
+Stochastic.CFTP.ChoiceStream.head_law {L : ℕ} (choices : PMF (Fin L)) :
+  MeasureTheory.Measure.map (fun source => source 0) (Stochastic.CFTP.ChoiceStream.measure choices) = choices.toMeasure
+checked declaration: Stochastic.CFTP.ChoiceStream.head_tail_independent
+Stochastic.CFTP.ChoiceStream.head_tail_independent {L : ℕ} (choices : PMF (Fin L)) :
+  ProbabilityTheory.IndepFun (fun source => source 0) Stochastic.CFTP.ChoiceStream.tail
+    (Stochastic.CFTP.ChoiceStream.measure choices)
+checked declaration: Stochastic.CFTP.ChoiceStream.measurable_tail
+Stochastic.CFTP.ChoiceStream.measurable_tail {L : ℕ} : Measurable Stochastic.CFTP.ChoiceStream.tail
+checked declaration: Stochastic.CFTP.ChoiceStream.tail_law
+Stochastic.CFTP.ChoiceStream.tail_law {L : ℕ} (choices : PMF (Fin L)) :
+  MeasureTheory.Measure.map Stochastic.CFTP.ChoiceStream.tail (Stochastic.CFTP.ChoiceStream.measure choices) =
+    Stochastic.CFTP.ChoiceStream.measure choices
+checked declaration: Stochastic.CFTP.Kernel.image.eq_1
+Stochastic.CFTP.Kernel.image.eq_1 {N L : ℕ} (kernel : Stochastic.CFTP.Kernel N L) (choice : Fin L) :
+  kernel.image choice = kernel.images[↑choice]
+checked declaration: Stochastic.CFTP.Kernel.incoming.eq_1
+Stochastic.CFTP.Kernel.incoming.eq_1 {N L : ℕ} (kernel : Stochastic.CFTP.Kernel N L)
+  (initial : Stochastic.Speculative.Mass N) (output : Fin N) :
+  kernel.incoming initial output =
+    ∑ choice,
+      kernel.choices.values[↑choice] *
+        ∑ state, if output = (kernel.image choice).apply state then initial.values[↑state] else 0
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond.eq_1 (left right : Bool) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond left right = if left = right then 2 else 1
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond_eq_exp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond_eq_exp (left right : Bool) :
+  ↑(Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond left right) =
+    Real.exp
+      (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling *
+        (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin left *
+            Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin right +
+          1))
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond_positive
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond_positive (left right : Bool) :
+  0 < Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond left right
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.choice_sum
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.choice_sum {n : ℕ} (f : Fin (n * 30) → ℚ) :
+  ∑ selected, f selected = ∑ site, ∑ ticket, f (Stochastic.CFTP.Monotone.CycleHeatBath.choice site ticket)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coalescedLaw_eq_mass
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coalescedLaw_eq_mass {n : ℕ} (size : 1 < n) (positive : 0 < n) :
+  Stochastic.CFTP.coalescedLaw ⋯
+      (fun selected =>
+        Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+          (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected))
+      (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯).pmf ⋯ =
+    (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive).pmf
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling._proof_1 : (1 + 1).AtLeastTwo
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling_positive
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling_positive :
+  0 < Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.detailed_balance
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.detailed_balance {n : ℕ} (size : 1 < n) (positive : 0 < n) (site : Fin n)
+  (left right : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive left *
+      Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site left right =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive right *
+      Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site right left
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.exact_law
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.exact_law {n : ℕ} (size : 3 ≤ n) (positive : 0 < n) :
+  MeasureTheory.Measure.map
+      (fun bits =>
+        Option.map (⇑(Stochastic.CFTP.Monotone.CycleHeatBath.packedEncoding n))
+          (Stochastic.CFTP.Monotone.unboundedBitOutput (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯)
+            (Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates positive) bits))
+      Stochastic.FairBitStream.measure =
+    (PMF.map some (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive).pmf).toMeasure
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight.eq_1 {n : ℕ} (positive : 0 < n)
+  (right : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight positive right =
+    ∑ selected,
+      1 / ↑(n * 30) *
+        ∑ left,
+          if right = (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected) left then
+            Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive left
+          else 0
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight_eq
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight_eq {n : ℕ} (size : 1 < n) (positive : 0 < n)
+  (right : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incomingWeight positive right =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive right
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incoming_at_site
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.incoming_at_site {n : ℕ} (size : 1 < n) (positive : 0 < n) (site : Fin n)
+  (right : Stochastic.CFTP.Monotone.Configuration n) :
+  ∑ left,
+      Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive left *
+        Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site left right =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive right * 30
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction.congr_simp {n : ℕ} (positive : 0 < n)
+  (state state✝ : Stochastic.CFTP.Monotone.Configuration n) (e_state : state = state✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction positive state =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction positive state✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel._proof_1 : 0 < 30
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel._proof_2
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel._proof_2 {n : ℕ} (positive : 0 < n) : 0 < n * 30
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel.congr_simp {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel positive =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel positive
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel.eq_1 {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel positive =
+    { choices := Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯,
+      images :=
+        Vector.ofFn fun selected =>
+          Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+            (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected) }
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_image
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_image {n : ℕ} (positive : 0 < n) (selected : Fin (n * 30)) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel positive).image selected =
+    Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+      (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_incoming
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_incoming {n : ℕ} (size : 1 < n) (positive : 0 < n)
+  (right : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel positive).incoming
+      (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive)
+      ((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n) right) =
+    (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass
+          positive).values[↑((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n) right)]
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_incoming._proof_2
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_incoming._proof_2 {n : ℕ}
+  (right : Stochastic.CFTP.Monotone.Configuration n) :
+  ↑((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n) right) < 2 ^ n
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_mapPMF
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel_mapPMF {n : ℕ} (positive : 0 < n) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.kernel positive).mapPMF =
+    PMF.map
+      (fun selected =>
+        Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+          (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected))
+      (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯).pmf
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.local_balance
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.local_balance (left right first second : Bool) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond left first *
+        Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond first right *
+      if second = true then ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold (left.toNat + right.toNat))
+      else 30 - ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold (left.toNat + right.toNat))) =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond left second *
+        Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond second right *
+      if first = true then ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold (left.toNat + right.toNat))
+      else 30 - ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold (left.toNat + right.toNat))
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass.congr_simp {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass.eq_1 {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive =
+    Stochastic.Speculative.Mass.ofRational (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights positive)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_gibbs_formula
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_gibbs_formula {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive).pmf
+      ((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n) state) =
+    ENNReal.ofReal
+      (Real.exp
+          (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling *
+            Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction positive state) /
+        ∑ other,
+          Real.exp
+            (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling *
+              Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction positive other))
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_value
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_value {n : ℕ} (positive : 0 < n) (state : Fin (2 ^ n)) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive).values[↑state] =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive
+        ((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n).symm state) /
+      Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition positive
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_value._proof_2
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass_value._proof_2 {n : ℕ} (state : Fin (2 ^ n)) : ↑state < 2 ^ n
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_eq_site_iff
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_eq_site_iff {n : ℕ} (positive : 0 < n) (site other : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.next positive other = site ↔
+    other = Stochastic.CFTP.Monotone.CycleHeatBath.previous positive site
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_injective
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_injective {n : ℕ} (positive : 0 < n) :
+  Function.Injective (Stochastic.CFTP.Monotone.CycleHeatBath.next positive)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_ne_self
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_ne_self {n : ℕ} (size : 1 < n) (positive : 0 < n) (site : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.next positive site ≠ site
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_previous
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.next_previous {n : ℕ} (positive : 0 < n) (site : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.next positive (Stochastic.CFTP.Monotone.CycleHeatBath.previous positive site) =
+    site
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition.congr_simp {n n✝ : ℕ} (e_n : n = n✝) (positive : 0 < n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition positive =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition ⋯
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition.eq_1 {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition positive =
+    ∑ state, Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition_eq_gibbs
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition_eq_gibbs {n : ℕ} (positive : 0 < n) :
+  ↑(Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition positive) =
+    Real.exp (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling * ↑n) *
+      ∑ state,
+        Real.exp
+          (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling *
+            Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction positive state)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition_positive
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition_positive {n : ℕ} (positive : 0 < n) :
+  0 < Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.partition positive
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.previous_ne_self
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.previous_ne_self {n : ℕ} (size : 1 < n) (positive : 0 < n) (site : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.previous positive site ≠ site
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights._proof_1 {n : ℕ} (positive : 0 < n) (i : Fin (2 ^ n)) :
+  0 ≤
+    (Vector.ofFn fun state =>
+        Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive
+          ((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n).symm state))[↑i]
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights._proof_2
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights._proof_2 {n : ℕ} (positive : 0 < n) :
+  0 <
+    ∑ i,
+      (Vector.ofFn fun state =>
+          Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive
+            ((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n).symm state))[↑i]
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights.eq_1 {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.rawWeights positive =
+    {
+      values :=
+        Vector.ofFn fun state =>
+          Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive
+            ((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n).symm state),
+      nonnegative := ⋯, positive := ⋯ }
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder.congr_simp {n : ℕ} (positive : 0 < n) (site site✝ : Fin n)
+  (e_site : site = site✝) (state state✝ : Stochastic.CFTP.Monotone.Configuration n) (e_state : state = state✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder positive site state =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder positive site✝ state✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder_eq
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder_eq {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (left right : Stochastic.CFTP.Monotone.Configuration n)
+  (outside : Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.sameOutside site left right) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder positive site left =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder positive site right
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin.eq_1 : Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin false = -1
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin.eq_2
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin.eq_2 : Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.spin true = 1
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.stationary
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.stationary {n : ℕ} (size : 1 < n) (positive : 0 < n) :
+  Stochastic.CFTP.Stationary
+    (PMF.map
+      (fun selected =>
+        Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+          (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected))
+      (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯).pmf)
+    (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.mass positive).pmf
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount.congr_simp {n : ℕ} (positive : 0 < n) (site site✝ : Fin n)
+  (e_site : site = site✝) (left left✝ : Stochastic.CFTP.Monotone.Configuration n) (e_left : left = left✝)
+  (right right✝ : Stochastic.CFTP.Monotone.Configuration n) (e_right : right = right✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site left right =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site✝ left✝ right✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount.eq_1 {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (left right : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site left right =
+    ∑ ticket, if (Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket) left = right then 1 else 0
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_not_outside
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_not_outside {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (left right : Stochastic.CFTP.Monotone.Configuration n)
+  (outside : ¬Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.sameOutside site left right) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site left right = 0
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_outside
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_outside {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (left right : Stochastic.CFTP.Monotone.Configuration n)
+  (outside : Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.sameOutside site left right) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site left right =
+    if right site = true then
+      ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold
+          (Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive left site))
+    else
+      30 -
+        ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold
+            (Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive left site))
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_sum
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount_sum {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (left : Stochastic.CFTP.Monotone.Configuration n) :
+  ∑ right, Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.ticketCount positive site left right = 30
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.update_eq_iff
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.update_eq_iff {n : ℕ} (positive : 0 < n) (site : Fin n) (ticket : Fin 30)
+  (left right : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket) left = right ↔
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.sameOutside site left right ∧
+      Stochastic.CFTP.Monotone.CycleHeatBath.value positive left site ticket = right site
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.value_count
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.value_count (count : ℕ) (range : count ≤ 2) (spin : Bool) :
+  (∑ ticket, if decide (↑ticket < Stochastic.CFTP.Monotone.CycleHeatBath.threshold count) = spin then 1 else 0) =
+    if spin = true then ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold count)
+    else 30 - ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold count)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight.congr_simp {n : ℕ} (positive : 0 < n)
+  (state state✝ : Stochastic.CFTP.Monotone.Configuration n) (e_state : state = state✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight.eq_1 {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state =
+    ∏ site,
+      Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond (state site)
+        (state (Stochastic.CFTP.Monotone.CycleHeatBath.next positive site))
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_eq_exp
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_eq_exp {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  ↑(Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state) =
+    Real.exp
+      (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling *
+        (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction positive state + ↑n))
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_eq_gibbs
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_eq_gibbs {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  ↑(Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state) =
+    Real.exp (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling * ↑n) *
+      Real.exp
+        (Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.coupling *
+          Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.interaction positive state)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_factor
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_factor {n : ℕ} (size : 1 < n) (positive : 0 < n) (site : Fin n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state =
+    Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond
+          (state (Stochastic.CFTP.Monotone.CycleHeatBath.previous positive site)) (state site) *
+        Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.bond (state site)
+          (state (Stochastic.CFTP.Monotone.CycleHeatBath.next positive site)) *
+      Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.remainder positive site state
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_positive
+Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight_positive {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  0 < Stochastic.CFTP.Monotone.CycleHeatBath.Gibbs.weight positive state
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.almostSureCoalescence
+Stochastic.CFTP.Monotone.CycleHeatBath.almostSureCoalescence {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.AlmostSureCoalescence ⋯
+    (fun i =>
+      Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+        (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive i))
+    (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯).pmf
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.almostSureCoalescence._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.almostSureCoalescence._proof_1 : 0 < 30
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.choice.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.choice.eq_1 {n : ℕ} (site : Fin n) (ticket : Fin 30) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.choice site ticket = finProdFinEquiv (site, ticket)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.compose_choice_force
+Stochastic.CFTP.Monotone.CycleHeatBath.compose_choice_force {n : ℕ} (positive : 0 < n) (block : ℕ)
+  (sites : Fin block → Fin n) :
+  (Stochastic.CFTP.Monotone.compose (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive) block fun i =>
+      Stochastic.CFTP.Monotone.CycleHeatBath.choice (sites i)
+        ⟨29, Stochastic.CFTP.Monotone.CycleHeatBath.forced_value._proof_1⟩) =
+    Stochastic.CFTP.Monotone.compose (Stochastic.CFTP.Monotone.CycleHeatBath.force positive) block sites
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.compose_force_at
+Stochastic.CFTP.Monotone.CycleHeatBath.compose_force_at {n : ℕ} (positive : 0 < n) (block : ℕ)
+  (sites : Fin block → Fin n) (state : Stochastic.CFTP.Monotone.Configuration n) (target : Fin n)
+  (present : ∃ i, sites i = target) :
+  (Stochastic.CFTP.Monotone.compose (Stochastic.CFTP.Monotone.CycleHeatBath.force positive) block sites) state target =
+    false
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.encode_packedUpdates
+Stochastic.CFTP.Monotone.CycleHeatBath.encode_packedUpdates {n : ℕ} (positive : 0 < n) (selected : Fin (n * 30)) :
+  Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.packedEncoding n)
+      (Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates positive selected) =
+    Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+      (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.encoded_forcingWord_coalesces
+Stochastic.CFTP.Monotone.CycleHeatBath.encoded_forcingWord_coalesces {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.StateMap.collapse ⋯
+      (Stochastic.CFTP.composePrefix
+        (fun i =>
+          Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+            (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive i))
+        n Stochastic.CFTP.Monotone.CycleHeatBath.forcingWord) =
+    some ((Stochastic.CFTP.Monotone.CycleHeatBath.encoding n) ⊥)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.force.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.force.congr_simp {n : ℕ} (positive : 0 < n) (site site✝ : Fin n)
+  (e_site : site = site✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.force positive site =
+    Stochastic.CFTP.Monotone.CycleHeatBath.force positive site✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.force.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.force.eq_1 {n : ℕ} (positive : 0 < n) (site : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.force positive site =
+    Stochastic.CFTP.Monotone.CycleHeatBath.update positive site
+      ⟨29, Stochastic.CFTP.Monotone.CycleHeatBath.forced_value._proof_1⟩
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.force_apply
+Stochastic.CFTP.Monotone.CycleHeatBath.force_apply {n : ℕ} (positive : 0 < n) (site target : Fin n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.force positive site) state target =
+    if target = site then false else state target
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.forced_value
+Stochastic.CFTP.Monotone.CycleHeatBath.forced_value {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.value positive state site
+      ⟨29, Stochastic.CFTP.Monotone.CycleHeatBath.forced_value._proof_1⟩ =
+    false
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.forced_value._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.forced_value._proof_1 : 29 < 30
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.forcingWord_coalesces
+Stochastic.CFTP.Monotone.CycleHeatBath.forcingWord_coalesces {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.compose (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive) n
+        Stochastic.CFTP.Monotone.CycleHeatBath.forcingWord)
+      state =
+    ⊥
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.fromSourceUnbounded._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.fromSourceUnbounded._proof_1 {n : ℕ} (positive : 0 < n) : 0 < n * 30
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.neighbours.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.neighbours.congr_simp {n : ℕ} (positive : 0 < n)
+  (state state✝ : Stochastic.CFTP.Monotone.Configuration n) (e_state : state = state✝) (site site✝ : Fin n)
+  (e_site : site = site✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive state site =
+    Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive state✝ site✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.neighbours.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.neighbours.eq_1 {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) (site : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive state site =
+    (state (Stochastic.CFTP.Monotone.CycleHeatBath.previous positive site)).toNat +
+      (state (Stochastic.CFTP.Monotone.CycleHeatBath.next positive site)).toNat
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.neighbours_le_two
+Stochastic.CFTP.Monotone.CycleHeatBath.neighbours_le_two {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) (site : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive state site ≤ 2
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.neighbours_mono
+Stochastic.CFTP.Monotone.CycleHeatBath.neighbours_mono {n : ℕ} (positive : 0 < n)
+  {left right : Stochastic.CFTP.Monotone.Configuration n} (order : left ≤ right) (site : Fin n) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive left site ≤
+    Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive right site
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.next._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.next._proof_1 {n : ℕ} (positive : 0 < n) (site : Fin n) : (↑site + 1) % n < n
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.next.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.next.congr_simp {n : ℕ} (positive : 0 < n) (site site✝ : Fin n)
+  (e_site : site = site✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.next positive site = Stochastic.CFTP.Monotone.CycleHeatBath.next positive site✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.packedAlmostSureCoalescence
+Stochastic.CFTP.Monotone.CycleHeatBath.packedAlmostSureCoalescence {n : ℕ} (positive : 0 < n) :
+  Stochastic.CFTP.AlmostSureCoalescence ⋯
+    (fun i =>
+      Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.packedEncoding n)
+        (Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates positive i))
+    (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯).pmf
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdate._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdate._proof_1 {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (ticket : Fin 30) :
+  Monotone fun state =>
+    state.set site (Stochastic.CFTP.Monotone.CycleHeatBath.value positive state.toConfiguration site ticket)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates.congr_simp {n : ℕ} (positive : 0 < n)
+  (selected selected✝ : Fin (n * 30)) (e_selected : selected = selected✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates positive selected =
+    Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates positive selected✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.previous._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.previous._proof_1 {n : ℕ} (positive : 0 < n) (site : Fin n) :
+  (↑site + n - 1) % n < n
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.previous.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.previous.congr_simp {n : ℕ} (positive : 0 < n) (site site✝ : Fin n)
+  (e_site : site = site✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.previous positive site =
+    Stochastic.CFTP.Monotone.CycleHeatBath.previous positive site✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.stationary_law
+Stochastic.CFTP.Monotone.CycleHeatBath.stationary_law {n : ℕ} (positive : 0 < n) :
+  MeasureTheory.Measure.map
+      (fun bits =>
+        Option.map (⇑(Stochastic.CFTP.Monotone.CycleHeatBath.packedEncoding n))
+          (Stochastic.CFTP.Monotone.unboundedBitOutput (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯)
+            (Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates positive) bits))
+      Stochastic.FairBitStream.measure =
+    (PMF.map some
+        (Stochastic.CFTP.coalescedLaw ⋯
+          (fun i =>
+            Stochastic.CFTP.Monotone.encode (Stochastic.CFTP.Monotone.CycleHeatBath.encoding n)
+              (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive i))
+          (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass (n * 30) ⋯).pmf ⋯)).toMeasure
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.threshold.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.threshold.eq_1 (count : ℕ) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.threshold count = 6 + 9 * count
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.threshold_probability
+Stochastic.CFTP.Monotone.CycleHeatBath.threshold_probability (count : ℕ) (range : count ≤ 2) :
+  ↑(Stochastic.CFTP.Monotone.CycleHeatBath.threshold count) / 30 = 4 ^ count / (4 + 4 ^ count)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.toConfiguration_packedUpdate
+Stochastic.CFTP.Monotone.CycleHeatBath.toConfiguration_packedUpdate {n : ℕ} (positive : 0 < n) (site : Fin n)
+  (ticket : Fin 30) (state : Stochastic.CFTP.Monotone.PackedConfiguration n) :
+  ((Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdate positive site ticket) state).toConfiguration =
+    (Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket) state.toConfiguration
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.toConfiguration_packedUpdates
+Stochastic.CFTP.Monotone.CycleHeatBath.toConfiguration_packedUpdates {n : ℕ} (positive : 0 < n)
+  (selected : Fin (n * 30)) (state : Stochastic.CFTP.Monotone.PackedConfiguration n) :
+  ((Stochastic.CFTP.Monotone.CycleHeatBath.packedUpdates positive selected) state).toConfiguration =
+    (Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected) state.toConfiguration
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass._proof_1
+Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass._proof_1 (L : ℕ) (i : Fin L) : 0 ≤ (Vector.replicate L 1)[↑i]
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass._proof_2
+Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass._proof_2 (L : ℕ) (positive : 0 < L) :
+  0 < ∑ i, (Vector.replicate L 1)[↑i]
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass.congr_simp (L : ℕ) (positive : 0 < L) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass L positive =
+    Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass L positive
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass.eq_1 (L : ℕ) (positive : 0 < L) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass L positive =
+    Stochastic.Speculative.Mass.ofRational { values := Vector.replicate L 1, nonnegative := ⋯, positive := ⋯ }
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_possible
+Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_possible (L : ℕ) (positive : 0 < L) (i : Fin L) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass L positive).pmf i ≠ 0
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_value
+Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_value (L : ℕ) (positive : 0 < L) (i : Fin L) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass L positive).values[↑i] = 1 / ↑L
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_value._proof_2
+Stochastic.CFTP.Monotone.CycleHeatBath.uniformMass_value._proof_2 (L : ℕ) (i : Fin L) : ↑i < L
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.update._proof_2
+Stochastic.CFTP.Monotone.CycleHeatBath.update._proof_2 {n : ℕ} (positive : 0 < n) (site : Fin n) (ticket : Fin 30) :
+  Monotone fun state =>
+    Function.update state site (Stochastic.CFTP.Monotone.CycleHeatBath.value positive state site ticket)
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.update.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.update.congr_simp {n : ℕ} (positive : 0 < n) (site site✝ : Fin n)
+  (e_site : site = site✝) (ticket ticket✝ : Fin 30) (e_ticket : ticket = ticket✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket =
+    Stochastic.CFTP.Monotone.CycleHeatBath.update positive site✝ ticket✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.update.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.update.eq_1 {n : ℕ} (positive : 0 < n) (site : Fin n) (ticket : Fin 30) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket =
+    {
+      toFun := fun state =>
+        Function.update state site (Stochastic.CFTP.Monotone.CycleHeatBath.value positive state site ticket),
+      monotone' := ⋯ }
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.update_at
+Stochastic.CFTP.Monotone.CycleHeatBath.update_at {n : ℕ} (positive : 0 < n) (site : Fin n) (ticket : Fin 30)
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket) state site =
+    Stochastic.CFTP.Monotone.CycleHeatBath.value positive state site ticket
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.update_nonconstant
+Stochastic.CFTP.Monotone.CycleHeatBath.update_nonconstant {n : ℕ} (size : 1 < n) (positive : 0 < n) (site : Fin n)
+  (ticket : Fin 30) :
+  ∃ left right,
+    (Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket) left ≠
+      (Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket) right
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.update_other
+Stochastic.CFTP.Monotone.CycleHeatBath.update_other {n : ℕ} (positive : 0 < n) (site target : Fin n) (ticket : Fin 30)
+  (different : target ≠ site) (state : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket) state target = state target
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.updates.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.updates.congr_simp {n : ℕ} (positive : 0 < n) (selected selected✝ : Fin (n * 30))
+  (e_selected : selected = selected✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected =
+    Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.updates.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.updates.eq_1 {n : ℕ} (positive : 0 < n) (selected : Fin (n * 30)) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.updates positive selected =
+    Stochastic.CFTP.Monotone.CycleHeatBath.update positive (finProdFinEquiv.symm selected).1
+      (finProdFinEquiv.symm selected).2
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.updates_choice
+Stochastic.CFTP.Monotone.CycleHeatBath.updates_choice {n : ℕ} (positive : 0 < n) (site : Fin n) (ticket : Fin 30) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.updates positive (Stochastic.CFTP.Monotone.CycleHeatBath.choice site ticket) =
+    Stochastic.CFTP.Monotone.CycleHeatBath.update positive site ticket
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.value.congr_simp
+Stochastic.CFTP.Monotone.CycleHeatBath.value.congr_simp {n : ℕ} (positive : 0 < n)
+  (state state✝ : Stochastic.CFTP.Monotone.Configuration n) (e_state : state = state✝) (site site✝ : Fin n)
+  (e_site : site = site✝) (ticket ticket✝ : Fin 30) (e_ticket : ticket = ticket✝) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.value positive state site ticket =
+    Stochastic.CFTP.Monotone.CycleHeatBath.value positive state✝ site✝ ticket✝
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.value.eq_1
+Stochastic.CFTP.Monotone.CycleHeatBath.value.eq_1 {n : ℕ} (positive : 0 < n)
+  (state : Stochastic.CFTP.Monotone.Configuration n) (site : Fin n) (ticket : Fin 30) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.value positive state site ticket =
+    decide
+      (↑ticket <
+        Stochastic.CFTP.Monotone.CycleHeatBath.threshold
+          (Stochastic.CFTP.Monotone.CycleHeatBath.neighbours positive state site))
+checked declaration: Stochastic.CFTP.Monotone.CycleHeatBath.value_mono
+Stochastic.CFTP.Monotone.CycleHeatBath.value_mono {n : ℕ} (positive : 0 < n)
+  {left right : Stochastic.CFTP.Monotone.Configuration n} (order : left ≤ right) (site : Fin n) (ticket : Fin 30) :
+  Stochastic.CFTP.Monotone.CycleHeatBath.value positive left site ticket ≤
+    Stochastic.CFTP.Monotone.CycleHeatBath.value positive right site ticket
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.instBoundedOrder._proof_1
+Stochastic.CFTP.Monotone.PackedConfiguration.instBoundedOrder._proof_1 {n : ℕ}
+  (a : Stochastic.CFTP.Monotone.PackedConfiguration n) :
+  a ≤ Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration ⊤
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.instBoundedOrder._proof_2
+Stochastic.CFTP.Monotone.PackedConfiguration.instBoundedOrder._proof_2 {n : ℕ}
+  (a : Stochastic.CFTP.Monotone.PackedConfiguration n) :
+  Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration ⊥ ≤ a
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.mk.inj
+Stochastic.CFTP.Monotone.PackedConfiguration.mk.inj {n : ℕ} {values values✝ : Vector Bool n} :
+  { values := values } = { values := values✝ } → values = values✝
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.mk.injEq
+Stochastic.CFTP.Monotone.PackedConfiguration.mk.injEq {n : ℕ} (values values✝ : Vector Bool n) :
+  ({ values := values } = { values := values✝ }) = (values = values✝)
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.mk.sizeOf_spec
+Stochastic.CFTP.Monotone.PackedConfiguration.mk.sizeOf_spec {n : ℕ} (values : Vector Bool n) :
+  sizeOf { values := values } = 1 + sizeOf values
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration.eq_1
+Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration.eq_1 {n : ℕ}
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration state = { values := Vector.ofFn state }
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration_toConfiguration
+Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration_toConfiguration {n : ℕ}
+  (state : Stochastic.CFTP.Monotone.PackedConfiguration n) :
+  Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration state.toConfiguration = state
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.set.eq_1
+Stochastic.CFTP.Monotone.PackedConfiguration.set.eq_1 {n : ℕ} (state : Stochastic.CFTP.Monotone.PackedConfiguration n)
+  (site : Fin n) (value : Bool) : state.set site value = { values := state.values.set (↑site) value ⋯ }
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration._proof_2
+Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration._proof_2 {n : ℕ} (site : Fin n) : ↑site < n
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration.eq_1
+Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration.eq_1 {n : ℕ}
+  (state : Stochastic.CFTP.Monotone.PackedConfiguration n) (site : Fin n) :
+  state.toConfiguration site = state.values[↑site]
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_bot
+Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_bot (n : ℕ) : ⊥.toConfiguration = ⊥
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_injective
+Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_injective {n : ℕ} :
+  Function.Injective Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_ofConfiguration
+Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_ofConfiguration {n : ℕ}
+  (state : Stochastic.CFTP.Monotone.Configuration n) :
+  (Stochastic.CFTP.Monotone.PackedConfiguration.ofConfiguration state).toConfiguration = state
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_set
+Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_set {n : ℕ}
+  (state : Stochastic.CFTP.Monotone.PackedConfiguration n) (site : Fin n) (value : Bool) :
+  (state.set site value).toConfiguration = Function.update state.toConfiguration site value
+checked declaration: Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_top
+Stochastic.CFTP.Monotone.PackedConfiguration.toConfiguration_top (n : ℕ) : ⊤.toConfiguration = ⊤
+checked declaration: Stochastic.CFTP.Monotone.bit_budget_encode
+Stochastic.CFTP.Monotone.bit_budget_encode {α : Type} [PartialOrder α] [BoundedOrder α] [DecidableEq α] {N L : ℕ}
+  (positive : 0 < N) (e : α ≃ Fin N) (data : Stochastic.CategoricalDigits.Weights L) (updates : Fin L → α →o α)
+  (bits : ℕ → Bool) (fuel : ℕ) (recent : α →o α) (position : ℕ) :
+  Stochastic.Until.runBudget
+      (Stochastic.CFTP.step positive
+        (Stochastic.CFTP.bitDraw data (fun i => Stochastic.CFTP.Monotone.encode e (updates i))
+          (Stochastic.BitProgram.streamBit bits)))
+      fuel (Stochastic.CFTP.Monotone.encode e recent) position =
+    Option.map (fun result => (Option.map (⇑e) result.1, result.2))
+      (Stochastic.Until.runBudget
+        (Stochastic.CFTP.Monotone.step
+          (Stochastic.CFTP.Monotone.bitDraw data updates (Stochastic.BitProgram.streamBit bits)))
+        fuel recent position)
+checked declaration: Stochastic.CFTP.Monotone.bit_step_encode
+Stochastic.CFTP.Monotone.bit_step_encode {α : Type} [PartialOrder α] [BoundedOrder α] [DecidableEq α] {N L : ℕ}
+  (positive : 0 < N) (e : α ≃ Fin N) (data : Stochastic.CategoricalDigits.Weights L) (updates : Fin L → α →o α)
+  (bits : ℕ → Bool) (recent : α →o α) (position : ℕ) :
+  Stochastic.CFTP.step positive
+      (Stochastic.CFTP.bitDraw data (fun i => Stochastic.CFTP.Monotone.encode e (updates i))
+        (Stochastic.BitProgram.streamBit bits))
+      (Stochastic.CFTP.Monotone.encode e recent) position =
+    Option.map (fun result => (Sum.map (⇑e) (Stochastic.CFTP.Monotone.encode e) result.1, result.2))
+      (Stochastic.CFTP.Monotone.step
+        (Stochastic.CFTP.Monotone.bitDraw data updates (Stochastic.BitProgram.streamBit bits)) recent position)
+checked declaration: Stochastic.CFTP.Monotone.collapse_encode
+Stochastic.CFTP.Monotone.collapse_encode {α : Type} [PartialOrder α] [BoundedOrder α] [DecidableEq α] {N : ℕ}
+  (positive : 0 < N) (e : α ≃ Fin N) (update : α →o α) :
+  Stochastic.CFTP.StateMap.collapse positive (Stochastic.CFTP.Monotone.encode e update) =
+    Option.map (⇑e) (Stochastic.CFTP.Monotone.collapse update)
+checked declaration: Stochastic.CFTP.Monotone.compose._proof_1
+Stochastic.CFTP.Monotone.compose._proof_1 (n : ℕ) : NeZero (n + 1)
+checked declaration: Stochastic.CFTP.Monotone.compose.eq_1
+Stochastic.CFTP.Monotone.compose.eq_1.{u_1} {α : Type u_1} [Preorder α] {L : ℕ} (updates : Fin L → α →o α)
+  (x_2 : Fin 0 → Fin L) : Stochastic.CFTP.Monotone.compose updates 0 x_2 = OrderHom.id
+checked declaration: Stochastic.CFTP.Monotone.compose.eq_2
+Stochastic.CFTP.Monotone.compose.eq_2.{u_1} {α : Type u_1} [Preorder α] {L : ℕ} (updates : Fin L → α →o α) (n : ℕ)
+  (source : Fin (n + 1) → Fin L) :
+  Stochastic.CFTP.Monotone.compose updates n.succ source =
+    (updates (source 0)).comp (Stochastic.CFTP.Monotone.compose updates n (Fin.tail source))
+checked declaration: Stochastic.CFTP.Monotone.compose_encode_apply
+Stochastic.CFTP.Monotone.compose_encode_apply.{u_1} {α : Type u_1} [Preorder α] {N L : ℕ} (e : α ≃ Fin N)
+  (updates : Fin L → α →o α) (n : ℕ) (source : Fin n → Fin L) (state : α) :
+  (Stochastic.CFTP.composePrefix (fun choice => Stochastic.CFTP.Monotone.encode e (updates choice)) n source).apply
+      (e state) =
+    e ((Stochastic.CFTP.Monotone.compose updates n source) state)
+checked declaration: Stochastic.CFTP.Monotone.configuration_card
+Stochastic.CFTP.Monotone.configuration_card (n : ℕ) : Fintype.card (Stochastic.CFTP.Monotone.Configuration n) = 2 ^ n
+checked declaration: Stochastic.CFTP.Monotone.encode.eq_1
+Stochastic.CFTP.Monotone.encode.eq_1.{u_1} {α : Type u_1} [Preorder α] {N : ℕ} (e : α ≃ Fin N) (update : α →o α) :
+  Stochastic.CFTP.Monotone.encode e update = { images := Vector.ofFn fun state => e (update (e.symm state)) }
+checked declaration: Stochastic.CFTP.Monotone.encode_apply
+Stochastic.CFTP.Monotone.encode_apply.{u_1} {α : Type u_1} [Preorder α] {N : ℕ} (e : α ≃ Fin N) (update : α →o α)
+  (state : α) : (Stochastic.CFTP.Monotone.encode e update).apply (e state) = e (update state)
+checked declaration: Stochastic.CFTP.Monotone.encode_comp
+Stochastic.CFTP.Monotone.encode_comp {α : Type} [Preorder α] {N : ℕ} (e : α ≃ Fin N) (recent older : α →o α) :
+  Stochastic.CFTP.Monotone.encode e (recent.comp older) =
+    (Stochastic.CFTP.Monotone.encode e recent).prepend (Stochastic.CFTP.Monotone.encode e older)
+checked declaration: Stochastic.CFTP.Monotone.encode_id
+Stochastic.CFTP.Monotone.encode_id {α : Type} [Preorder α] {N : ℕ} (e : α ≃ Fin N) :
+  Stochastic.CFTP.Monotone.encode e OrderHom.id = Stochastic.CFTP.StateMap.identity N
+checked declaration: Stochastic.CFTP.Monotone.endpoints_constant
+Stochastic.CFTP.Monotone.endpoints_constant.{u_1} {α : Type u_1} [PartialOrder α] [BoundedOrder α] (f : α →o α)
+  (equal : f ⊥ = f ⊤) (state : α) : f state = f ⊥
+checked declaration: Stochastic.CFTP.Monotone.finiteOutput_sandwich
+Stochastic.CFTP.Monotone.finiteOutput_sandwich.{u_1} {α : Type u_1} [PartialOrder α] [BoundedOrder α] [DecidableEq α]
+  {N L : ℕ} (positive : 0 < N) (e : α ≃ Fin N) (updates : Fin L → α →o α) (n : ℕ) (source : Fin n → Fin L) :
+  Stochastic.CFTP.finiteOutput positive (fun choice => Stochastic.CFTP.Monotone.encode e (updates choice)) n source =
+    Option.map (⇑e) (Stochastic.CFTP.Monotone.sandwich updates n source)
+checked declaration: Stochastic.CFTP.Monotone.instDecidableEqPackedConfiguration.decEq._proof_1
+Stochastic.CFTP.Monotone.instDecidableEqPackedConfiguration.decEq._proof_1 {n✝ : ℕ} (a✝ : Vector Bool n✝) :
+  { values := a✝ } = { values := a✝ }
+checked declaration: Stochastic.CFTP.Monotone.instDecidableEqPackedConfiguration.decEq._proof_3
+Stochastic.CFTP.Monotone.instDecidableEqPackedConfiguration.decEq._proof_3 {n✝ : ℕ} (a✝ b✝ : Vector Bool n✝) :
+  ¬a✝ = b✝ → ¬{ values := a✝ } = { values := b✝ }
+checked declaration: Stochastic.CFTP.Monotone.runUnboundedBits._proof_1
+Stochastic.CFTP.Monotone.runUnboundedBits._proof_1 {α : Type} [PartialOrder α] [BoundedOrder α] : Nonempty α
+checked declaration: Stochastic.CFTP.Monotone.runUnboundedBits_encode
+Stochastic.CFTP.Monotone.runUnboundedBits_encode {α : Type} [PartialOrder α] [BoundedOrder α] [DecidableEq α] {N L : ℕ}
+  (positive : 0 < N) (e : α ≃ Fin N) (data : Stochastic.CategoricalDigits.Weights L) (updates : Fin L → α →o α)
+  (bits : ℕ → Bool) (position : ℕ) :
+  Stochastic.CFTP.runUnboundedBits positive data (fun i => Stochastic.CFTP.Monotone.encode e (updates i))
+      (Stochastic.BitProgram.streamBit bits) position =
+    Option.map (fun result => (e result.1, result.2))
+      (Stochastic.CFTP.Monotone.runUnboundedBits data updates (Stochastic.BitProgram.streamBit bits) position)
+checked declaration: Stochastic.CFTP.Monotone.sandwich_some
+Stochastic.CFTP.Monotone.sandwich_some.{u_1} {α : Type u_1} [PartialOrder α] [BoundedOrder α] [DecidableEq α] {L : ℕ}
+  (updates : Fin L → α →o α) (n : ℕ) (source : Fin n → Fin L) (output : α) :
+  Stochastic.CFTP.Monotone.sandwich updates n source = some output ↔
+    n ≠ 0 ∧ ∀ (state : α), (Stochastic.CFTP.Monotone.compose updates n source) state = output
+checked declaration: Stochastic.CFTP.Monotone.unboundedBitOutput_encode
+Stochastic.CFTP.Monotone.unboundedBitOutput_encode {α : Type} [PartialOrder α] [BoundedOrder α] [DecidableEq α]
+  {N L : ℕ} (positive : 0 < N) (e : α ≃ Fin N) (mass : Stochastic.Speculative.Mass L) (updates : Fin L → α →o α)
+  (bits : ℕ → Bool) :
+  Option.map (⇑e) (Stochastic.CFTP.Monotone.unboundedBitOutput mass updates bits) =
+    Stochastic.CFTP.unboundedBitOutput positive mass (fun i => Stochastic.CFTP.Monotone.encode e (updates i)) bits
+checked declaration: Stochastic.CFTP.Monotone.unboundedBitOutput_stationary_law
+Stochastic.CFTP.Monotone.unboundedBitOutput_stationary_law {α : Type} [PartialOrder α] [BoundedOrder α] [DecidableEq α]
+  {N L : ℕ} (positive : 0 < N) (e : α ≃ Fin N) (mass : Stochastic.Speculative.Mass L) (updates : Fin L → α →o α)
+  (coalescence :
+    Stochastic.CFTP.AlmostSureCoalescence positive (fun i => Stochastic.CFTP.Monotone.encode e (updates i)) mass.pmf) :
+  MeasureTheory.Measure.map
+      (fun bits => Option.map (⇑e) (Stochastic.CFTP.Monotone.unboundedBitOutput mass updates bits))
+      Stochastic.FairBitStream.measure =
+    (PMF.map some
+        (Stochastic.CFTP.coalescedLaw positive (fun i => Stochastic.CFTP.Monotone.encode e (updates i)) mass.pmf
+          coalescence)).toMeasure
+checked declaration: Stochastic.CFTP.almostSureCoalescence_iff
+Stochastic.CFTP.almostSureCoalescence_iff {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) :
+  Stochastic.CFTP.AlmostSureCoalescence positive images choices ↔
+    (Stochastic.CFTP.ChoiceStream.measure choices) {source | Stochastic.CFTP.outcome positive images source = none} = 0
+checked declaration: Stochastic.CFTP.almostSureCoalescence_of_blocks
+Stochastic.CFTP.almostSureCoalescence_of_blocks {N L : ℕ} (positive : 0 < N)
+  (images : Fin L → Stochastic.CFTP.StateMap N) (choices : PMF (Fin L)) (block : ℕ) (blockPositive : 0 < block)
+  (coalescence : Stochastic.CFTP.noncoalescence positive (Stochastic.CFTP.mapLaw (PMF.map images choices) block) < 1) :
+  Stochastic.CFTP.AlmostSureCoalescence positive images choices
+checked declaration: Stochastic.CFTP.almostSureCoalescence_of_word
+Stochastic.CFTP.almostSureCoalescence_of_word {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (block : ℕ) (blockPositive : 0 < block) (word : Fin block → Fin L) (output : Fin N)
+  (possible : ∀ (i : Fin block), choices (word i) ≠ 0)
+  (coalesces :
+    Stochastic.CFTP.StateMap.collapse positive (Stochastic.CFTP.composePrefix images block word) = some output) :
+  Stochastic.CFTP.AlmostSureCoalescence positive images choices
+checked declaration: Stochastic.CFTP.coalescedLaw._proof_1
+Stochastic.CFTP.coalescedLaw._proof_1 {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  ∑ a, (Stochastic.CFTP.generalOutcomeLaw positive images choices) (some a) = 1
+checked declaration: Stochastic.CFTP.coalescedLaw.congr_simp
+Stochastic.CFTP.coalescedLaw.congr_simp {N L : ℕ} (positive : 0 < N)
+  (images images✝ : Fin L → Stochastic.CFTP.StateMap N) (e_images : images = images✝) (choices choices✝ : PMF (Fin L))
+  (e_choices : choices = choices✝) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  Stochastic.CFTP.coalescedLaw positive images choices coalescence =
+    Stochastic.CFTP.coalescedLaw positive images✝ choices✝ ⋯
+checked declaration: Stochastic.CFTP.coalescedLaw.eq_1
+Stochastic.CFTP.coalescedLaw.eq_1 {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  Stochastic.CFTP.coalescedLaw positive images choices coalescence =
+    PMF.ofFintype (fun output => (Stochastic.CFTP.generalOutcomeLaw positive images choices) (some output)) ⋯
+checked declaration: Stochastic.CFTP.coalescedLaw_eq_stationary
+Stochastic.CFTP.coalescedLaw_eq_stationary {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices)
+  (target : PMF (Fin N)) (stationary : Stochastic.CFTP.Stationary (PMF.map images choices) target) :
+  Stochastic.CFTP.coalescedLaw positive images choices coalescence = target
+checked declaration: Stochastic.CFTP.coalescedLaw_le_stationary
+Stochastic.CFTP.coalescedLaw_le_stationary {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices)
+  (target : PMF (Fin N)) (stationary : Stochastic.CFTP.Stationary (PMF.map images choices) target) (output : Fin N) :
+  (Stochastic.CFTP.coalescedLaw positive images choices coalescence) output ≤ target output
+checked declaration: Stochastic.CFTP.coalescedLaw_optional
+Stochastic.CFTP.coalescedLaw_optional {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  PMF.map some (Stochastic.CFTP.coalescedLaw positive images choices coalescence) =
+    Stochastic.CFTP.generalOutcomeLaw positive images choices
+checked declaration: Stochastic.CFTP.coalescedLaw_stationary
+Stochastic.CFTP.coalescedLaw_stationary {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  Stochastic.CFTP.Stationary (PMF.map images choices) (Stochastic.CFTP.coalescedLaw positive images choices coalescence)
+checked declaration: Stochastic.CFTP.composePrefix_mem_support
+Stochastic.CFTP.composePrefix_mem_support {N L : ℕ} (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (block : ℕ) (word : Fin block → Fin L) (possible : ∀ (i : Fin block), choices (word i) ≠ 0) :
+  Stochastic.CFTP.composePrefix images block word ∈ (Stochastic.CFTP.mapLaw (PMF.map images choices) block).support
+checked declaration: Stochastic.CFTP.generalBitOutput_stationary
+Stochastic.CFTP.generalBitOutput_stationary {N L : ℕ} (positive : 0 < N) (mass : Stochastic.Speculative.Mass L)
+  (images : Fin L → Stochastic.CFTP.StateMap N)
+  (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images mass.pmf) :
+  Stochastic.CFTP.Stationary (PMF.map images mass.pmf)
+    (Stochastic.CFTP.coalescedLaw positive images mass.pmf coalescence)
+checked declaration: Stochastic.CFTP.generalBitOutput_stationary_law
+Stochastic.CFTP.generalBitOutput_stationary_law {N L : ℕ} (positive : 0 < N) (mass : Stochastic.Speculative.Mass L)
+  (images : Fin L → Stochastic.CFTP.StateMap N)
+  (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images mass.pmf) :
+  MeasureTheory.Measure.map (Stochastic.CFTP.unboundedBitOutput positive mass images) Stochastic.FairBitStream.measure =
+    (PMF.map some (Stochastic.CFTP.coalescedLaw positive images mass.pmf coalescence)).toMeasure
+checked declaration: Stochastic.CFTP.generalOutcomeLaw._proof_1
+Stochastic.CFTP.generalOutcomeLaw._proof_1 {N : ℕ} : Countable (Option (Fin N))
+checked declaration: Stochastic.CFTP.generalOutcomeLaw._proof_2
+Stochastic.CFTP.generalOutcomeLaw._proof_2 {N : ℕ} : MeasurableSingletonClass (Option (Fin N))
+checked declaration: Stochastic.CFTP.generalOutcomeLaw._proof_3
+Stochastic.CFTP.generalOutcomeLaw._proof_3 {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) :
+  MeasureTheory.IsProbabilityMeasure
+    (MeasureTheory.Measure.map (Stochastic.CFTP.outcome positive images) (Stochastic.CFTP.ChoiceStream.measure choices))
+checked declaration: Stochastic.CFTP.generalOutcomeLaw.congr_simp
+Stochastic.CFTP.generalOutcomeLaw.congr_simp {N L : ℕ} (positive : 0 < N)
+  (images images✝ : Fin L → Stochastic.CFTP.StateMap N) (e_images : images = images✝) (choices choices✝ : PMF (Fin L))
+  (e_choices : choices = choices✝) :
+  Stochastic.CFTP.generalOutcomeLaw positive images choices =
+    Stochastic.CFTP.generalOutcomeLaw positive images✝ choices✝
+checked declaration: Stochastic.CFTP.generalOutcomeLaw_fixed_point
+Stochastic.CFTP.generalOutcomeLaw_fixed_point {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  Stochastic.CFTP.generalOutcomeLaw positive images choices =
+    choices.bind fun choice =>
+      PMF.map (Option.map (images choice).apply) (Stochastic.CFTP.generalOutcomeLaw positive images choices)
+checked declaration: Stochastic.CFTP.generalOutcomeLaw_measure
+Stochastic.CFTP.generalOutcomeLaw_measure {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) :
+  (Stochastic.CFTP.generalOutcomeLaw positive images choices).toMeasure =
+    MeasureTheory.Measure.map (Stochastic.CFTP.outcome positive images) (Stochastic.CFTP.ChoiceStream.measure choices)
+checked declaration: Stochastic.CFTP.generalOutcomeLaw_none
+Stochastic.CFTP.generalOutcomeLaw_none {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  (Stochastic.CFTP.generalOutcomeLaw positive images choices) none = 0
+checked declaration: Stochastic.CFTP.generalOutcome_stationary_law
+Stochastic.CFTP.generalOutcome_stationary_law {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (coalescence : Stochastic.CFTP.AlmostSureCoalescence positive images choices) :
+  MeasureTheory.Measure.map (Stochastic.CFTP.outcome positive images) (Stochastic.CFTP.ChoiceStream.measure choices) =
+    (PMF.map some (Stochastic.CFTP.coalescedLaw positive images choices coalescence)).toMeasure
+checked declaration: Stochastic.CFTP.mapLaw_append
+Stochastic.CFTP.mapLaw_append {N : ℕ} (maps : PMF (Stochastic.CFTP.StateMap N)) (recent older : ℕ) :
+  Stochastic.CFTP.mapLaw maps (recent + older) =
+    (Stochastic.CFTP.mapLaw maps recent).bind fun head => PMF.map head.prepend (Stochastic.CFTP.mapLaw maps older)
+checked declaration: Stochastic.CFTP.mapLaw_blocks
+Stochastic.CFTP.mapLaw_blocks {N : ℕ} (maps : PMF (Stochastic.CFTP.StateMap N)) (block count : ℕ) :
+  Stochastic.CFTP.mapLaw maps (block * count) = Stochastic.CFTP.mapLaw (Stochastic.CFTP.mapLaw maps block) count
+checked declaration: Stochastic.CFTP.noncoalescence_lt_one_of_word
+Stochastic.CFTP.noncoalescence_lt_one_of_word {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (choices : PMF (Fin L)) (block : ℕ) (word : Fin block → Fin L) (output : Fin N)
+  (possible : ∀ (i : Fin block), choices (word i) ≠ 0)
+  (coalesces :
+    Stochastic.CFTP.StateMap.collapse positive (Stochastic.CFTP.composePrefix images block word) = some output) :
+  Stochastic.CFTP.noncoalescence positive (Stochastic.CFTP.mapLaw (PMF.map images choices) block) < 1
+checked declaration: Stochastic.CFTP.outcome_head_of_tail
+Stochastic.CFTP.outcome_head_of_tail {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (source : ℕ → Fin L) (output : Fin N)
+  (accepted : Stochastic.CFTP.outcome positive images (Stochastic.CFTP.ChoiceStream.tail source) = some output) :
+  Stochastic.CFTP.outcome positive images source = some ((images (source 0)).apply output)
+checked declaration: Stochastic.CFTP.output_failure_blocks
+Stochastic.CFTP.output_failure_blocks {N : ℕ} (positive : 0 < N) (maps : PMF (Stochastic.CFTP.StateMap N)) (block : ℕ)
+  (blockPositive : 0 < block) (count : ℕ) :
+  (Stochastic.CFTP.outputLaw positive maps (block * count)) none ≤
+    Stochastic.CFTP.noncoalescence positive (Stochastic.CFTP.mapLaw maps block) ^ count
+checked declaration: Stochastic.CFTP.output_failure_noncoalescence
+Stochastic.CFTP.output_failure_noncoalescence {N : ℕ} (positive : 0 < N) (maps : PMF (Stochastic.CFTP.StateMap N))
+  (steps : ℕ) (nonempty : 0 < steps) :
+  (Stochastic.CFTP.outputLaw positive maps steps) none =
+    Stochastic.CFTP.noncoalescence positive (Stochastic.CFTP.mapLaw maps steps)
+checked declaration: Stochastic.CFTP.prefix_head_of_tail
+Stochastic.CFTP.prefix_head_of_tail {N L : ℕ} (positive : 0 < N) (images : Fin L → Stochastic.CFTP.StateMap N)
+  (source : ℕ → Fin L) (n : ℕ) (output : Fin N)
+  (accepted : Stochastic.CFTP.prefixOutput positive images n (Stochastic.CFTP.ChoiceStream.tail source) = some output) :
+  Stochastic.CFTP.prefixOutput positive images (n + 1) source = some ((images (source 0)).apply output)
+checked declaration: Stochastic.CLI.Privacy.Config._sizeOf_1
+Stochastic.CLI.Privacy.Config._sizeOf_1 (t : Stochastic.CLI.Privacy.Config) : ℕ
+checked declaration: Stochastic.CLI.Privacy.Config._sizeOf_inst
+Stochastic.CLI.Privacy.Config._sizeOf_inst : SizeOf Stochastic.CLI.Privacy.Config
+checked declaration: Stochastic.CLI.Privacy.Config.casesOn
+Stochastic.CLI.Privacy.Config.casesOn.{u} {motive : Stochastic.CLI.Privacy.Config → Sort u}
+  (t : Stochastic.CLI.Privacy.Config)
+  (mk :
+    (path : System.FilePath) →
+      (size : ℕ) →
+        (epsilon : ℚ) → (json : Bool) → motive { path := path, size := size, epsilon := epsilon, json := json }) :
+  motive t
+checked declaration: Stochastic.CLI.Privacy.Config.ctorIdx
+Stochastic.CLI.Privacy.Config.ctorIdx : Stochastic.CLI.Privacy.Config → ℕ
+checked declaration: Stochastic.CLI.Privacy.Config.epsilon
+Stochastic.CLI.Privacy.Config.epsilon (self : Stochastic.CLI.Privacy.Config) : ℚ
+checked declaration: Stochastic.CLI.Privacy.Config.epsilon._default
+Stochastic.CLI.Privacy.Config.epsilon._default : ℚ
+checked declaration: Stochastic.CLI.Privacy.Config.json
+Stochastic.CLI.Privacy.Config.json (self : Stochastic.CLI.Privacy.Config) : Bool
+checked declaration: Stochastic.CLI.Privacy.Config.json._default
+Stochastic.CLI.Privacy.Config.json._default : Bool
+checked declaration: Stochastic.CLI.Privacy.Config.mk._flat_ctor
+Stochastic.CLI.Privacy.Config.mk._flat_ctor (path : System.FilePath) (size : ℕ) (epsilon : ℚ) (json : Bool) :
+  Stochastic.CLI.Privacy.Config
+checked declaration: Stochastic.CLI.Privacy.Config.mk.inj
+Stochastic.CLI.Privacy.Config.mk.inj {path : System.FilePath} {size : ℕ} {epsilon : ℚ} {json : Bool}
+  {path✝ : System.FilePath} {size✝ : ℕ} {epsilon✝ : ℚ} {json✝ : Bool} :
+  { path := path, size := size, epsilon := epsilon, json := json } =
+      { path := path✝, size := size✝, epsilon := epsilon✝, json := json✝ } →
+    path = path✝ ∧ size = size✝ ∧ epsilon = epsilon✝ ∧ json = json✝
+checked declaration: Stochastic.CLI.Privacy.Config.mk.injEq
+Stochastic.CLI.Privacy.Config.mk.injEq (path : System.FilePath) (size : ℕ) (epsilon : ℚ) (json : Bool)
+  (path✝ : System.FilePath) (size✝ : ℕ) (epsilon✝ : ℚ) (json✝ : Bool) :
+  ({ path := path, size := size, epsilon := epsilon, json := json } =
+      { path := path✝, size := size✝, epsilon := epsilon✝, json := json✝ }) =
+    (path = path✝ ∧ size = size✝ ∧ epsilon = epsilon✝ ∧ json = json✝)
+checked declaration: Stochastic.CLI.Privacy.Config.mk.noConfusion
+Stochastic.CLI.Privacy.Config.mk.noConfusion.{u} {P : Sort u} {path : System.FilePath} {size : ℕ} {epsilon : ℚ}
+  {json : Bool} {path' : System.FilePath} {size' : ℕ} {epsilon' : ℚ} {json' : Bool}
+  (eq :
+    { path := path, size := size, epsilon := epsilon, json := json } =
+      { path := path', size := size', epsilon := epsilon', json := json' })
+  (k : path = path' → size = size' → epsilon = epsilon' → json = json' → P) : P
+checked declaration: Stochastic.CLI.Privacy.Config.mk.sizeOf_spec
+Stochastic.CLI.Privacy.Config.mk.sizeOf_spec (path : System.FilePath) (size : ℕ) (epsilon : ℚ) (json : Bool) :
+  sizeOf { path := path, size := size, epsilon := epsilon, json := json } =
+    1 + sizeOf path + sizeOf size + sizeOf epsilon + sizeOf json
+checked declaration: Stochastic.CLI.Privacy.Config.noConfusion
+Stochastic.CLI.Privacy.Config.noConfusion.{u} {P : Sort u} {t t' : Stochastic.CLI.Privacy.Config} (eq : t = t') :
+  Stochastic.CLI.Privacy.Config.noConfusionType P t t'
+checked declaration: Stochastic.CLI.Privacy.Config.noConfusionType
+Stochastic.CLI.Privacy.Config.noConfusionType.{u} (P : Sort u) (t t' : Stochastic.CLI.Privacy.Config) : Sort u
+checked declaration: Stochastic.CLI.Privacy.Config.path
+Stochastic.CLI.Privacy.Config.path (self : Stochastic.CLI.Privacy.Config) : System.FilePath
+checked declaration: Stochastic.CLI.Privacy.Config.recOn
+Stochastic.CLI.Privacy.Config.recOn.{u} {motive : Stochastic.CLI.Privacy.Config → Sort u}
+  (t : Stochastic.CLI.Privacy.Config)
+  (mk :
+    (path : System.FilePath) →
+      (size : ℕ) →
+        (epsilon : ℚ) → (json : Bool) → motive { path := path, size := size, epsilon := epsilon, json := json }) :
+  motive t
+checked declaration: Stochastic.CLI.Privacy.Config.size
+Stochastic.CLI.Privacy.Config.size (self : Stochastic.CLI.Privacy.Config) : ℕ
+checked declaration: Stochastic.CLI.Privacy.Config.size._default
+Stochastic.CLI.Privacy.Config.size._default : ℕ
+checked declaration: Stochastic.CLI.Privacy.parseOptions
+Stochastic.CLI.Privacy.parseOptions (config : Stochastic.CLI.Privacy.Config) :
+  List String → Except String Stochastic.CLI.Privacy.Config
+checked declaration: Stochastic.CLI.Privacy.parseOptions._f
+Stochastic.CLI.Privacy.parseOptions._f (x✝ : List String)
+  (f : List.below (motive := fun x => Stochastic.CLI.Privacy.Config → Except String Stochastic.CLI.Privacy.Config) x✝)
+  (config : Stochastic.CLI.Privacy.Config) : Except String Stochastic.CLI.Privacy.Config
+checked declaration: Stochastic.CLI.Privacy.parseOptions._sparseCasesOn_1
+Stochastic.CLI.Privacy.parseOptions._sparseCasesOn_1.{u_1, u} {α : Type u} {motive : List α → Sort u_1} (t : List α)
+  (cons : (head : α) → (tail : List α) → motive (head :: tail)) : (Nat.hasNotBit 2 t.ctorIdx → motive t) → motive t
+checked declaration: Stochastic.CLI.Privacy.parseOptions._sunfold
+Stochastic.CLI.Privacy.parseOptions._sunfold (config : Stochastic.CLI.Privacy.Config) :
+  List String → Except String Stochastic.CLI.Privacy.Config
+checked declaration: Stochastic.CLI.Privacy.parseOptions.match_1
+Stochastic.CLI.Privacy.parseOptions.match_1.{u_1} (motive : List String → Sort u_1) (x✝ : List String)
+  (h_1 : Unit → motive []) (h_2 : (text : String) → (rest : List String) → motive ("--size" :: text :: rest))
+  (h_3 : (text : String) → (rest : List String) → motive ("--epsilon" :: text :: rest))
+  (h_4 : (rest : List String) → motive ("--json" :: rest))
+  (h_5 : (head : String) → (tail : List String) → motive (head :: tail)) : motive x✝
+checked declaration: Stochastic.CLI.Privacy.parsePublicNatural
+Stochastic.CLI.Privacy.parsePublicNatural (text label : String) : Except String ℕ
+checked declaration: Stochastic.CLI.Privacy.parsePublicNatural.match_1
+Stochastic.CLI.Privacy.parsePublicNatural.match_1.{u_1} (motive : Option ℕ → Sort u_1) (x✝ : Option ℕ)
+  (h_1 : (n : ℕ) → motive (some n)) (h_2 : Unit → motive none) : motive x✝
+checked declaration: Stochastic.CLI.Privacy.report
+Stochastic.CLI.Privacy.report (parameters : Stochastic.Privacy.MeanParameters) (output : Float) : Lean.Json
+checked declaration: Stochastic.CLI.Privacy.report_privacy
+Stochastic.CLI.Privacy.report_privacy (parameters : Stochastic.Privacy.MeanParameters)
+  (left right : Fin parameters.size → ℚ) (adjacent : Stochastic.Privacy.BoundedQuery.Adjacent left right)
+  (s : Set Lean.Json) :
+  (PMF.map (Stochastic.CLI.Privacy.report parameters)
+          (PMF.map (Stochastic.Privacy.releaseMean parameters left)
+            (Stochastic.EntropyVector.seedProgram 4).law)).toOuterMeasure
+      s ≤
+    ENNReal.ofReal (Real.exp ↑parameters.epsilon.value) *
+        (PMF.map (Stochastic.CLI.Privacy.report parameters)
+              (PMF.map (Stochastic.Privacy.releaseMean parameters right)
+                (Stochastic.EntropyVector.seedProgram 4).law)).toOuterMeasure
+          s +
+      ENNReal.ofReal ↑(Stochastic.Privacy.deltaBound parameters.epsilon.value)
+checked declaration: Stochastic.CLI.Privacy.run
+Stochastic.CLI.Privacy.run (args : List String) : IO UInt32
+checked declaration: Stochastic.CLI.Privacy.run._sparseCasesOn_1
+Stochastic.CLI.Privacy.run._sparseCasesOn_1.{u_1, u} {α : Type u} {motive : List α → Sort u_1} (t : List α)
+  (cons : (head : α) → (tail : List α) → motive (head :: tail)) : (Nat.hasNotBit 2 t.ctorIdx → motive t) → motive t
+checked declaration: Stochastic.CLI.Privacy.run._sparseCasesOn_2
+Stochastic.CLI.Privacy.run._sparseCasesOn_2.{u_1, u} {α : Type u} {motive : List α → Sort u_1} (t : List α)
+  (nil : motive []) : (Nat.hasNotBit 1 t.ctorIdx → motive t) → motive t
+checked declaration: Stochastic.CLI.Privacy.run.match_1
+Stochastic.CLI.Privacy.run.match_1.{u_1} (motive : List String → Sort u_1) (args✝ : List String)
+  (h_1 : (rest : List String) → motive ("dp-laplace" :: rest)) (h_2 : Unit → motive ["--help"])
+  (h_3 : (x : List String) → motive x) : motive args✝
+checked declaration: Stochastic.CLI.Privacy.runCommand
+Stochastic.CLI.Privacy.runCommand (args : List String) : IO UInt32
+checked declaration: Stochastic.CLI.Privacy.runCommand.match_1
+Stochastic.CLI.Privacy.runCommand.match_1.{u_1} (motive : Except String Stochastic.CLI.Privacy.Config → Sort u_1)
+  (x✝ : Except String Stochastic.CLI.Privacy.Config) (h_1 : (error : String) → motive (Except.error error))
+  (h_2 : (config : Stochastic.CLI.Privacy.Config) → motive (Except.ok config)) : motive x✝
+checked declaration: Stochastic.CLI.Privacy.runCommand.match_3
+Stochastic.CLI.Privacy.runCommand.match_3.{u_1} (motive : List String → Sort u_1) (args✝ : List String)
+  (h_1 : Unit → motive []) (h_2 : (path : String) → (options : List String) → motive (path :: options)) : motive args✝
+checked declaration: Stochastic.CLI.Privacy.runConfig
+Stochastic.CLI.Privacy.runConfig (config : Stochastic.CLI.Privacy.Config) : IO UInt32
+checked declaration: Stochastic.CLI.Privacy.runConfig._proof_5
+Stochastic.CLI.Privacy.runConfig._proof_5 (config : Stochastic.CLI.Privacy.Config)
+  (data : Stochastic.Dataset Stochastic.Input.Number) (positive : 0 < config.size)
+  (epsilonPositive : 0 < config.epsilon) (length : data.values.size = config.size)
+  (i :
+    Fin
+      { size := config.size, positive := positive,
+          epsilon := { value := config.epsilon, positive := epsilonPositive } }.size) :
+  ↑i < data.values.size
+checked declaration: Stochastic.CLI.Privacy.runConfig.match_1
+Stochastic.CLI.Privacy.runConfig.match_1.{u_1} (motive : Except String Stochastic.CLI.Privacy.Config → Sort u_1)
+  (x✝ : Except String Stochastic.CLI.Privacy.Config)
+  (h_1 : (checked : Stochastic.CLI.Privacy.Config) → motive (Except.ok checked))
+  (h_2 : (a : String) → motive (Except.error a)) : motive x✝
+checked declaration: Stochastic.CLI.Privacy.runConfig.match_3
+Stochastic.CLI.Privacy.runConfig.match_3.{u_1}
+  (motive : Except String (Stochastic.Dataset Stochastic.Input.Number) → Sort u_1)
+  (__do_lift✝ : Except String (Stochastic.Dataset Stochastic.Input.Number))
+  (h_1 : (data : Stochastic.Dataset Stochastic.Input.Number) → motive (Except.ok data))
+  (h_2 : (a : String) → motive (Except.error a)) : motive __do_lift✝
+checked declaration: Stochastic.CLI.Privacy.usage
+Stochastic.CLI.Privacy.usage : String
+checked declaration: Stochastic.CLI.Privacy.validate
+Stochastic.CLI.Privacy.validate (config : Stochastic.CLI.Privacy.Config) : Except String Stochastic.CLI.Privacy.Config
+checked declaration: Stochastic.ChaCha20.BlockPRF.family._proof_1
+Stochastic.ChaCha20.BlockPRF.family._proof_1 : #[0, 0, 0].size = #[0, 0, 0].size
+checked declaration: Stochastic.ChaCha20.BlockPRF.flatten_family
+Stochastic.ChaCha20.BlockPRF.flatten_family (seed : Stochastic.EntropyVector.Words 4) :
+  Stochastic.ChaCha20.BlockPRF.flatten (Stochastic.ChaCha20.BlockPRF.family seed) =
+    Stochastic.ChaCha20.WordPRF.family seed
+checked declaration: Stochastic.ChaCha20.BlockPRF.flatten_law
+Stochastic.ChaCha20.BlockPRF.flatten_law :
+  MeasureTheory.Measure.map Stochastic.ChaCha20.BlockPRF.flatten Stochastic.ChaCha20.BlockPRF.ideal =
+    Stochastic.WordOracle.ideal
+checked declaration: Stochastic.ChaCha20.BlockPRF.ideal.eq_1
+Stochastic.ChaCha20.BlockPRF.ideal.eq_1 :
+  Stochastic.ChaCha20.BlockPRF.ideal =
+    MeasureTheory.Measure.infinitePi fun x => (Stochastic.EntropyVector.seedProgram 8).law.toMeasure
+checked declaration: Stochastic.ChaCha20.BlockPRF.ideal_probability
+Stochastic.ChaCha20.BlockPRF.ideal_probability : MeasureTheory.IsProbabilityMeasure Stochastic.ChaCha20.BlockPRF.ideal
+checked declaration: Stochastic.ChaCha20.BlockPRF.measurable_flatten
+Stochastic.ChaCha20.BlockPRF.measurable_flatten : Measurable Stochastic.ChaCha20.BlockPRF.flatten
+checked declaration: Stochastic.ChaCha20.BlockPRF.stream_secure
+Stochastic.ChaCha20.BlockPRF.stream_secure {W : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (fits : (W + 7) / 8 ≤ 2 ^ 32) (time : ℕ) (advantage : ℝ)
+  (secure : Stochastic.ChaCha20.BlockPRF.Secure (8 * time) time advantage) :
+  Stochastic.ChaCha20.Secure W fits time advantage
+checked declaration: Stochastic.ChaCha20.BlockPRF.word_secure
+Stochastic.ChaCha20.BlockPRF.word_secure (time queryBudget : ℕ) (advantage : ℝ)
+  (secure : Stochastic.ChaCha20.BlockPRF.Secure time queryBudget advantage) :
+  Stochastic.ChaCha20.WordPRF.Secure time queryBudget advantage
+checked declaration: Stochastic.ChaCha20.WordPRF.actual_acceptance
+Stochastic.ChaCha20.WordPRF.actual_acceptance {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (fits : (W + 7) / 8 ≤ 2 ^ 32) (code : Stochastic.WordCircuit.Code W R) :
+  ((PMF.map (fun seed => (Stochastic.WordOracle.compile horizon code).run (Stochastic.ChaCha20.WordPRF.family seed))
+          (Stochastic.EntropyVector.seedProgram 4).law)
+        true).toReal =
+    Stochastic.ComputationalSource.acceptance (Stochastic.ChaCha20.law W fits) code
+checked declaration: Stochastic.ChaCha20.WordPRF.algorithm_bound
+Stochastic.ChaCha20.WordPRF.algorithm_bound.{u_1} {W R : ℕ} {α : Type u_1} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (fits : (W + 7) / 8 ≤ 2 ^ 32) (algorithm : Stochastic.EntropyVector.Words W → α) (failure : α → Bool)
+  (code : Stochastic.WordCircuit.Code W R) (implementation : code.run = fun source => failure (algorithm source))
+  (time queryBudget : ℕ) (advantage bound : ℝ) (secure : Stochastic.ChaCha20.WordPRF.Secure time queryBudget advantage)
+  (cost : Stochastic.WordOracle.cost (Stochastic.WordOracle.compile horizon code) ≤ time)
+  (queries : Stochastic.WordOracle.queries (Stochastic.WordOracle.compile horizon code) ≤ queryBudget)
+  (ideal_bound :
+    ((PMF.map (fun source => failure (algorithm source)) (Stochastic.EntropyVector.seedProgram W).law) true).toReal ≤
+      bound) :
+  ((PMF.map (fun source => failure (algorithm source)) (Stochastic.ChaCha20.law W fits)) true).toReal ≤
+    bound + advantage
+checked declaration: Stochastic.ChaCha20.WordPRF.family._proof_2
+Stochastic.ChaCha20.WordPRF.family._proof_2 (address : Fin Stochastic.WordOracle.domain) : ↑address / 8 < 2 ^ 32
+checked declaration: Stochastic.ChaCha20.WordPRF.family._proof_3
+Stochastic.ChaCha20.WordPRF.family._proof_3 : 0 < 8
+checked declaration: Stochastic.ChaCha20.WordPRF.family._proof_4
+Stochastic.ChaCha20.WordPRF.family._proof_4 : #[0, 0, 0].size = #[0, 0, 0].size
+checked declaration: Stochastic.ChaCha20.WordPRF.family._proof_5
+Stochastic.ChaCha20.WordPRF.family._proof_5 (address : Fin Stochastic.WordOracle.domain) : ↑address % 8 < 8
+checked declaration: Stochastic.ChaCha20.WordPRF.family.eq_1
+Stochastic.ChaCha20.WordPRF.family.eq_1 (seed : Stochastic.EntropyVector.Words 4)
+  (address : Fin Stochastic.WordOracle.domain) :
+  Stochastic.ChaCha20.WordPRF.family seed address =
+    Stochastic.ChaCha20.word
+      (Stochastic.ChaCha20.block (Stochastic.ChaCha20.keyOfWords seed) #v[0, 0, 0] (UInt32.ofNat ↑⟨↑address / 8, ⋯⟩))
+      ⟨↑address % 8, ⋯⟩
+checked declaration: Stochastic.ChaCha20.WordPRF.prefix_eq
+Stochastic.ChaCha20.WordPRF.prefix_eq {W : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain) (fits : (W + 7) / 8 ≤ 2 ^ 32)
+  (seed : Stochastic.EntropyVector.Words 4) :
+  Stochastic.ChaCha20.WordPRF.family seed ∘ Fin.castLE horizon = Stochastic.ChaCha20.words seed W fits
+checked declaration: Stochastic.ChaCha20.WordPRF.stream_secure
+Stochastic.ChaCha20.WordPRF.stream_secure {W : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (fits : (W + 7) / 8 ≤ 2 ^ 32) (time : ℕ) (advantage : ℝ)
+  (secure : Stochastic.ChaCha20.WordPRF.Secure (8 * time) time advantage) :
+  Stochastic.ChaCha20.Secure W fits time advantage
+checked declaration: Stochastic.ChaCha20.WordPRF.test_bound
+Stochastic.ChaCha20.WordPRF.test_bound {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (fits : (W + 7) / 8 ≤ 2 ^ 32) (code : Stochastic.WordCircuit.Code W R) (time queryBudget : ℕ) (advantage bound : ℝ)
+  (secure : Stochastic.ChaCha20.WordPRF.Secure time queryBudget advantage)
+  (cost : Stochastic.WordOracle.cost (Stochastic.WordOracle.compile horizon code) ≤ time)
+  (queries : Stochastic.WordOracle.queries (Stochastic.WordOracle.compile horizon code) ≤ queryBudget)
+  (ideal_bound : Stochastic.ComputationalSource.acceptance (Stochastic.EntropyVector.seedProgram W).law code ≤ bound) :
+  Stochastic.ComputationalSource.acceptance (Stochastic.ChaCha20.law W fits) code ≤ bound + advantage
+checked declaration: Stochastic.ChaCha20.algorithm_bound
+Stochastic.ChaCha20.algorithm_bound.{u_1} {W R : ℕ} {α : Type u_1} (fits : (W + 7) / 8 ≤ 2 ^ 32)
+  (algorithm : Stochastic.EntropyVector.Words W → α) (failure : α → Bool) (code : Stochastic.WordCircuit.Code W R)
+  (implementation : code.run = fun source => failure (algorithm source)) (time : ℕ) (advantage bound : ℝ)
+  (secure : Stochastic.ChaCha20.Secure W fits time advantage) (cost : code.cost ≤ time)
+  (ideal_bound :
+    ((PMF.map (fun source => failure (algorithm source)) (Stochastic.EntropyVector.seedProgram W).law) true).toReal ≤
+      bound) :
+  ((PMF.map (fun source => failure (algorithm source)) (Stochastic.ChaCha20.law W fits)) true).toReal ≤
+    bound + advantage
+checked declaration: Stochastic.ChaCha20.block.eq_1
+Stochastic.ChaCha20.block.eq_1 (key : Stochastic.ChaCha20.Key) (nonce : Stochastic.ChaCha20.Nonce) (counter : UInt32) :
+  Stochastic.ChaCha20.block key nonce counter =
+    Vector.zipWith (fun x1 x2 => x1 + x2)
+      (Stochastic.ChaCha20.rounds 10 (Stochastic.ChaCha20.initial key nonce counter))
+      (Stochastic.ChaCha20.initial key nonce counter)
+checked declaration: Stochastic.ChaCha20.doubleRound._proof_1
+Stochastic.ChaCha20.doubleRound._proof_1 : NeZero (15 + 1)
+checked declaration: Stochastic.ChaCha20.expand._proof_2
+Stochastic.ChaCha20.expand._proof_2 (n : ℕ) (fits : (n + 7) / 8 ≤ 2 ^ 32) (i : Fin n) : ↑i / 8 < 2 ^ 32
+checked declaration: Stochastic.ChaCha20.expand._proof_3
+Stochastic.ChaCha20.expand._proof_3 (n : ℕ) (i : Fin n) : ↑i % 8 < 8
+checked declaration: Stochastic.ChaCha20.expand.eq_1
+Stochastic.ChaCha20.expand.eq_1 (key : Stochastic.ChaCha20.Key) (nonce : Stochastic.ChaCha20.Nonce) (n : ℕ)
+  (fits : (n + 7) / 8 ≤ 2 ^ 32) :
+  Stochastic.ChaCha20.expand key nonce n fits =
+    Vector.ofFn fun i =>
+      have counter := ⟨↑i / 8, ⋯⟩;
+      Stochastic.ChaCha20.word (Stochastic.ChaCha20.block key nonce (UInt32.ofNat ↑counter)) ⟨↑i % 8, ⋯⟩
+checked declaration: Stochastic.ChaCha20.expandCached._proof_2
+Stochastic.ChaCha20.expandCached._proof_2 (n : ℕ) (i : Fin n) : ↑i / 8 < (n + 7) / 8
+checked declaration: Stochastic.ChaCha20.expandCached._proof_3
+Stochastic.ChaCha20.expandCached._proof_3 : 0 < 8
+checked declaration: Stochastic.ChaCha20.expandCached._proof_4
+Stochastic.ChaCha20.expandCached._proof_4 (n : ℕ) (fits : (n + 7) / 8 ≤ 2 ^ 32) (i : Fin ((n + 7) / 8)) : ↑i < 2 ^ 32
+checked declaration: Stochastic.ChaCha20.expandCached._proof_5
+Stochastic.ChaCha20.expandCached._proof_5 (n : ℕ) (i : Fin n) : ↑i % 8 < 8
+checked declaration: Stochastic.ChaCha20.expandCached.congr_simp
+Stochastic.ChaCha20.expandCached.congr_simp (key key✝ : Stochastic.ChaCha20.Key) (e_key : key = key✝)
+  (nonce nonce✝ : Stochastic.ChaCha20.Nonce) (e_nonce : nonce = nonce✝) (n : ℕ) (fits : (n + 7) / 8 ≤ 2 ^ 32) :
+  Stochastic.ChaCha20.expandCached key nonce n fits = Stochastic.ChaCha20.expandCached key✝ nonce✝ n fits
+checked declaration: Stochastic.ChaCha20.expandCached.eq_1
+Stochastic.ChaCha20.expandCached.eq_1 (key : Stochastic.ChaCha20.Key) (nonce : Stochastic.ChaCha20.Nonce) (n : ℕ)
+  (fits : (n + 7) / 8 ≤ 2 ^ 32) :
+  Stochastic.ChaCha20.expandCached key nonce n fits =
+    Vector.ofFn fun i =>
+      Stochastic.ChaCha20.word
+        (Vector.ofFn fun i =>
+            have counter := ⟨↑i, ⋯⟩;
+            Stochastic.ChaCha20.block key nonce (UInt32.ofNat ↑counter))[↑i / 8]
+        ⟨↑i % 8, ⋯⟩
+checked declaration: Stochastic.ChaCha20.expandCached_eq
+Stochastic.ChaCha20.expandCached_eq (key : Stochastic.ChaCha20.Key) (nonce : Stochastic.ChaCha20.Nonce) (n : ℕ)
+  (fits : (n + 7) / 8 ≤ 2 ^ 32) :
+  Stochastic.ChaCha20.expandCached key nonce n fits = Stochastic.ChaCha20.expand key nonce n fits
+checked declaration: Stochastic.ChaCha20.fromReader._proof_2
+Stochastic.ChaCha20.fromReader._proof_2 (n : ℕ) (supported : n ≤ Stochastic.EntropyVector.maxWords) :
+  (n + 7) / 8 ≤ 2 ^ 32
+checked declaration: Stochastic.ChaCha20.fromReader.eq_1
+Stochastic.ChaCha20.fromReader.eq_1 {M : Type → Type} [Monad M] (n : ℕ) (readBytes : USize → M ByteArray)
+  (reject : {α : Type} → String → M α) :
+  Stochastic.ChaCha20.fromReader n readBytes reject =
+    if hzero : n = 0 then pure fun i => (Fin.cast hzero i).elim0
+    else
+      if supported : n ≤ Stochastic.EntropyVector.maxWords then do
+        let seed ← Stochastic.EntropyVector.fromReader 4 readBytes reject
+        pure (Stochastic.ChaCha20.words seed n ⋯)
+      else reject "ChaCha20 expansion exceeds 4096 words"
+checked declaration: Stochastic.ChaCha20.fromReader_encoded
+Stochastic.ChaCha20.fromReader_encoded (n : ℕ) (positive : n ≠ 0) (supported : n ≤ Stochastic.EntropyVector.maxWords)
+  (seed : Stochastic.EntropyVector.Words 4) :
+  (Stochastic.ChaCha20.fromReader n (fun x => Except.ok (Stochastic.EntropyVector.encode seed)) fun {α} reason =>
+      Except.error reason) =
+    Except.ok (Stochastic.ChaCha20.words seed n ⋯)
+checked declaration: Stochastic.ChaCha20.fromReader_encoded._proof_2
+Stochastic.ChaCha20.fromReader_encoded._proof_2 (n : ℕ) (supported : n ≤ Stochastic.EntropyVector.maxWords) :
+  (n + 7) / 8 ≤ 2 ^ 32
+checked declaration: Stochastic.ChaCha20.fromReader_zero
+Stochastic.ChaCha20.fromReader_zero {M : Type → Type} [Monad M] (reader : USize → M ByteArray)
+  (reject : {α : Type} → String → M α) :
+  (Stochastic.ChaCha20.fromReader 0 reader fun {α} => reject) = pure fun i => i.elim0
+checked declaration: Stochastic.ChaCha20.initial._proof_10
+Stochastic.ChaCha20.initial._proof_10 : 4 < 8
+checked declaration: Stochastic.ChaCha20.initial._proof_12
+Stochastic.ChaCha20.initial._proof_12 : 5 < 8
+checked declaration: Stochastic.ChaCha20.initial._proof_14
+Stochastic.ChaCha20.initial._proof_14 : 6 < 8
+checked declaration: Stochastic.ChaCha20.initial._proof_16
+Stochastic.ChaCha20.initial._proof_16 : 7 < 8
+checked declaration: Stochastic.ChaCha20.initial._proof_18
+Stochastic.ChaCha20.initial._proof_18 : 0 < 3
+checked declaration: Stochastic.ChaCha20.initial._proof_2
+Stochastic.ChaCha20.initial._proof_2 : 0 < 8
+checked declaration: Stochastic.ChaCha20.initial._proof_20
+Stochastic.ChaCha20.initial._proof_20 : 1 < 3
+checked declaration: Stochastic.ChaCha20.initial._proof_22
+Stochastic.ChaCha20.initial._proof_22 : 2 < 3
+checked declaration: Stochastic.ChaCha20.initial._proof_23
+Stochastic.ChaCha20.initial._proof_23 (key : Stochastic.ChaCha20.Key) (nonce : Stochastic.ChaCha20.Nonce)
+  (counter : UInt32) :
+  #[1634760805, 857760878, 2036477234, 1797285236, key[0], key[1], key[2], key[3], key[4], key[5], key[6], key[7],
+        counter, nonce[0], nonce[1], nonce[2]].size =
+    #[1634760805, 857760878, 2036477234, 1797285236, key[0], key[1], key[2], key[3], key[4], key[5], key[6], key[7],
+        counter, nonce[0], nonce[1], nonce[2]].size
+checked declaration: Stochastic.ChaCha20.initial._proof_4
+Stochastic.ChaCha20.initial._proof_4 : 1 < 8
+checked declaration: Stochastic.ChaCha20.initial._proof_6
+Stochastic.ChaCha20.initial._proof_6 : 2 < 8
+checked declaration: Stochastic.ChaCha20.initial._proof_8
+Stochastic.ChaCha20.initial._proof_8 : 3 < 8
+checked declaration: Stochastic.ChaCha20.keyOfWords._proof_2
+Stochastic.ChaCha20.keyOfWords._proof_2 (i : Fin 8) : ↑i / 2 < 4
+checked declaration: Stochastic.ChaCha20.law.congr_simp
+Stochastic.ChaCha20.law.congr_simp (n : ℕ) (fits : (n + 7) / 8 ≤ 2 ^ 32) :
+  Stochastic.ChaCha20.law n fits = Stochastic.ChaCha20.law n fits
+checked declaration: Stochastic.ChaCha20.law.eq_1
+Stochastic.ChaCha20.law.eq_1 (n : ℕ) (fits : (n + 7) / 8 ≤ 2 ^ 32) :
+  Stochastic.ChaCha20.law n fits =
+    PMF.map (fun seed => Stochastic.ChaCha20.words seed n fits) (Stochastic.EntropyVector.seedProgram 4).law
+checked declaration: Stochastic.ChaCha20.quarterAt._proof_2
+Stochastic.ChaCha20.quarterAt._proof_2 (a : Fin 16) : ↑a < 16
+checked declaration: Stochastic.ChaCha20.rfc_block_vector
+Stochastic.ChaCha20.rfc_block_vector :
+  Stochastic.ChaCha20.block #v[50462976, 117835012, 185207048, 252579084, 319951120, 387323156, 454695192, 522067228]
+      #v[150994944, 1241513984, 0] 1 =
+    #v[3840405776, 358169553, 534581072, 3295748259, 3354710471, 57196595, 2594841092, 1315755203, 1180992210,
+      162176775, 98026004, 2718075865, 3516666549, 3108902622, 3900952779, 1312575650]
+checked declaration: Stochastic.ChaCha20.rfc_quarter_vector
+Stochastic.ChaCha20.rfc_quarter_vector :
+  Stochastic.ChaCha20.quarter 286331153 16909060 2609737539 19088743 = (3928658676, 3407673550, 1166100270, 1484899515)
+checked declaration: Stochastic.ChaCha20.rounds_succ
+Stochastic.ChaCha20.rounds_succ (n : ℕ) (s : Stochastic.ChaCha20.State) :
+  Stochastic.ChaCha20.rounds (n + 1) s = Stochastic.ChaCha20.rounds n (Stochastic.ChaCha20.doubleRound s)
+checked declaration: Stochastic.ChaCha20.rounds_zero
+Stochastic.ChaCha20.rounds_zero (s : Stochastic.ChaCha20.State) : Stochastic.ChaCha20.rounds 0 s = s
+checked declaration: Stochastic.ChaCha20.word._proof_2
+Stochastic.ChaCha20.word._proof_2 (i : Fin 8) : 2 * ↑i < 16
+checked declaration: Stochastic.ChaCha20.word._proof_4
+Stochastic.ChaCha20.word._proof_4 (i : Fin 8) : 2 * ↑i + 1 < 16
+checked declaration: Stochastic.ChaCha20.words._proof_2
+Stochastic.ChaCha20.words._proof_2 (n : ℕ) (i : Fin n) : ↑i < n
+checked declaration: Stochastic.ChaCha20.words._proof_3
+Stochastic.ChaCha20.words._proof_3 : #[0, 0, 0].size = #[0, 0, 0].size
+checked declaration: Stochastic.ChaCha20.words.congr_simp
+Stochastic.ChaCha20.words.congr_simp (seed seed✝ : Stochastic.EntropyVector.Words 4) (e_seed : seed = seed✝) (n : ℕ)
+  (fits : (n + 7) / 8 ≤ 2 ^ 32) (a✝ a✝¹ : Fin n) :
+  a✝ = a✝¹ → Stochastic.ChaCha20.words seed n fits a✝ = Stochastic.ChaCha20.words seed✝ n fits a✝¹
+checked declaration: Stochastic.ChaCha20.words.eq_1
+Stochastic.ChaCha20.words.eq_1 (seed : Stochastic.EntropyVector.Words 4) (n : ℕ) (fits : (n + 7) / 8 ≤ 2 ^ 32)
+  (i : Fin n) :
+  Stochastic.ChaCha20.words seed n fits i =
+    (Stochastic.ChaCha20.expandCached (Stochastic.ChaCha20.keyOfWords seed) #v[0, 0, 0] n fits)[i]
+checked declaration: Stochastic.ComputationalSource.acceptance.eq_1
+Stochastic.ComputationalSource.acceptance.eq_1 {W R : ℕ} (source : PMF (Stochastic.EntropyVector.Words W))
+  (code : Stochastic.WordCircuit.Code W R) :
+  Stochastic.ComputationalSource.acceptance source code = ((PMF.map code.run source) true).toReal
+checked declaration: Stochastic.ComputationalSource.reference_transfer
+Stochastic.ComputationalSource.reference_transfer.{u_1} {W R : ℕ} {α : Type u_1}
+  (source : PMF (Stochastic.EntropyVector.Words W)) (algorithm : Stochastic.EntropyVector.Words W → α)
+  (failure : α → Bool) (code : Stochastic.WordCircuit.Code W R)
+  (implementation : code.run = fun words => failure (algorithm words)) (time : ℕ) (advantage bound : ℝ)
+  (secure : Stochastic.ComputationalSource.Close source (Stochastic.EntropyVector.seedProgram W).law time advantage)
+  (cost : code.cost ≤ time)
+  (ideal_bound :
+    ((PMF.map (fun words => failure (algorithm words)) (Stochastic.EntropyVector.seedProgram W).law) true).toReal ≤
+      bound) :
+  ((PMF.map (fun words => failure (algorithm words)) source) true).toReal ≤ bound + advantage
+checked declaration: Stochastic.ComputationalSource.transfer
+Stochastic.ComputationalSource.transfer {W R : ℕ} (actual ideal : PMF (Stochastic.EntropyVector.Words W)) (time : ℕ)
+  (advantage bound : ℝ) (secure : Stochastic.ComputationalSource.Close actual ideal time advantage)
+  (code : Stochastic.WordCircuit.Code W R) (cost : code.cost ≤ time)
+  (ideal_bound : Stochastic.ComputationalSource.acceptance ideal code ≤ bound) :
+  Stochastic.ComputationalSource.acceptance actual code ≤ bound + advantage
+checked declaration: Stochastic.ComputationalSource.transfer_algorithm
+Stochastic.ComputationalSource.transfer_algorithm.{u_1} {W R : ℕ} {α : Type u_1}
+  (actual ideal : PMF (Stochastic.EntropyVector.Words W)) (algorithm : Stochastic.EntropyVector.Words W → α)
+  (failure : α → Bool) (code : Stochastic.WordCircuit.Code W R)
+  (implementation : code.run = fun words => failure (algorithm words)) (time : ℕ) (advantage bound : ℝ)
+  (secure : Stochastic.ComputationalSource.Close actual ideal time advantage) (cost : code.cost ≤ time)
+  (ideal_bound : ((PMF.map (fun words => failure (algorithm words)) ideal) true).toReal ≤ bound) :
+  ((PMF.map (fun words => failure (algorithm words)) actual) true).toReal ≤ bound + advantage
+checked declaration: Stochastic.Concatenation.decode._proof_2
+Stochastic.Concatenation.decode._proof_2 (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (n : ℕ) :
+  n - Stochastic.Concatenation.start length (Stochastic.Concatenation.level length positive n) <
+    length (Stochastic.Concatenation.level length positive n)
+checked declaration: Stochastic.Concatenation.decode.congr_simp
+Stochastic.Concatenation.decode.congr_simp (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (n n✝ : ℕ)
+  (e_n : n = n✝) :
+  Stochastic.Concatenation.decode length positive n = Stochastic.Concatenation.decode length positive n✝
+checked declaration: Stochastic.Concatenation.decode_block
+Stochastic.Concatenation.decode_block (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (k : ℕ)
+  (i : Fin (length k)) :
+  Stochastic.Concatenation.decode length positive (Stochastic.Concatenation.start length k + ↑i) = ⟨k, i⟩
+checked declaration: Stochastic.Concatenation.decode_encode
+Stochastic.Concatenation.decode_encode (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k)
+  (site : (k : ℕ) × Fin (length k)) :
+  Stochastic.Concatenation.decode length positive (Stochastic.Concatenation.encode length site) = site
+checked declaration: Stochastic.Concatenation.encode_decode
+Stochastic.Concatenation.encode_decode (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (n : ℕ) :
+  Stochastic.Concatenation.encode length (Stochastic.Concatenation.decode length positive n) = n
+checked declaration: Stochastic.Concatenation.encode_injective
+Stochastic.Concatenation.encode_injective (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) :
+  Function.Injective (Stochastic.Concatenation.encode length)
+checked declaration: Stochastic.Concatenation.exists_level
+Stochastic.Concatenation.exists_level (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (n : ℕ) :
+  ∃ k, n < Stochastic.Concatenation.start length (k + 1)
+checked declaration: Stochastic.Concatenation.level.congr_simp
+Stochastic.Concatenation.level.congr_simp (length length✝ : ℕ → ℕ) (e_length : length = length✝)
+  (positive : ∀ (k : ℕ), 0 < length k) (n n✝ : ℕ) (e_n : n = n✝) :
+  Stochastic.Concatenation.level length positive n = Stochastic.Concatenation.level length✝ ⋯ n✝
+checked declaration: Stochastic.Concatenation.level_lower
+Stochastic.Concatenation.level_lower (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (n : ℕ) :
+  Stochastic.Concatenation.start length (Stochastic.Concatenation.level length positive n) ≤ n
+checked declaration: Stochastic.Concatenation.level_upper
+Stochastic.Concatenation.level_upper (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (n : ℕ) :
+  n < Stochastic.Concatenation.start length (Stochastic.Concatenation.level length positive n + 1)
+checked declaration: Stochastic.Concatenation.partial_at_start
+Stochastic.Concatenation.partial_at_start.{u_1} {M : Type u_1} [AddCommMonoid M] (length : ℕ → ℕ)
+  (positive : ∀ (k : ℕ), 0 < length k) (f : (k : ℕ) × Fin (length k) → M) (k : ℕ) :
+  Stochastic.Concatenation.prefixSum length positive f (Stochastic.Concatenation.start length k) =
+    ∑ j ∈ Finset.range k, ∑ i, f ⟨j, i⟩
+checked declaration: Stochastic.Concatenation.prefixSum.eq_1
+Stochastic.Concatenation.prefixSum.eq_1.{u_1} {M : Type u_1} [AddCommMonoid M] (length : ℕ → ℕ)
+  (positive : ∀ (k : ℕ), 0 < length k) (f : (k : ℕ) × Fin (length k) → M) (n : ℕ) :
+  Stochastic.Concatenation.prefixSum length positive f n =
+    ∑ i ∈ Finset.range n, f (Stochastic.Concatenation.decode length positive i)
+checked declaration: Stochastic.Concatenation.start.eq_1
+Stochastic.Concatenation.start.eq_1 (length : ℕ → ℕ) (k : ℕ) :
+  Stochastic.Concatenation.start length k = ∑ i ∈ Finset.range k, length i
+checked declaration: Stochastic.Concatenation.start_lower
+Stochastic.Concatenation.start_lower (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) (k : ℕ) :
+  k ≤ Stochastic.Concatenation.start length k
+checked declaration: Stochastic.Concatenation.start_strict
+Stochastic.Concatenation.start_strict (length : ℕ → ℕ) (positive : ∀ (k : ℕ), 0 < length k) :
+  StrictMono (Stochastic.Concatenation.start length)
+checked declaration: Stochastic.Concatenation.start_succ
+Stochastic.Concatenation.start_succ (length : ℕ → ℕ) (k : ℕ) :
+  Stochastic.Concatenation.start length (k + 1) = Stochastic.Concatenation.start length k + length k
+checked declaration: Stochastic.CyclicMax.prefixPeak._proof_1
+Stochastic.CyclicMax.prefixPeak._proof_1 (p : ℕ) : (Finset.range (p + 1)).Nonempty
+checked declaration: Stochastic.CyclicMax.prefixPeak_nonnegative
+Stochastic.CyclicMax.prefixPeak_nonnegative (x : ℕ → ℝ) (p : ℕ) : 0 ≤ Stochastic.CyclicMax.prefixPeak x p
+checked declaration: Stochastic.CyclicMax.prefix_square_le_peak
+Stochastic.CyclicMax.prefix_square_le_peak (x : ℕ → ℝ) (p k : ℕ) (bound : k ≤ p) :
+  Stochastic.CyclicMax.prefixSum x k ^ 2 ≤ Stochastic.CyclicMax.prefixPeak x p
+checked declaration: Stochastic.CyclicMax.prefix_square_two_periods
+Stochastic.CyclicMax.prefix_square_two_periods (x : ℕ → ℝ) (p : ℕ) (periodic : ∀ (i : ℕ), x (i + p) = x i)
+  (zero : Stochastic.CyclicMax.prefixSum x p = 0) (k : ℕ) (bound : k ≤ 2 * p) :
+  Stochastic.CyclicMax.prefixSum x k ^ 2 ≤ Stochastic.CyclicMax.prefixPeak x p
+checked declaration: Stochastic.CyclicMax.rotatedPeak_nonnegative
+Stochastic.CyclicMax.rotatedPeak_nonnegative (x : ℕ → ℝ) (p offset : ℕ) :
+  0 ≤ Stochastic.CyclicMax.rotatedPeak x p offset
+checked declaration: Stochastic.CyclicMax.rotated_square_le_peak
+Stochastic.CyclicMax.rotated_square_le_peak (x : ℕ → ℝ) (p offset k : ℕ) (bound : k ≤ p) :
+  Stochastic.RademacherMenshov.blockSum x offset k ^ 2 ≤ Stochastic.CyclicMax.rotatedPeak x p offset
+checked declaration: Stochastic.CyclicMax.rotation_peak_comparison
+Stochastic.CyclicMax.rotation_peak_comparison (x : ℕ → ℝ) (p : ℕ) (periodic : ∀ (i : ℕ), x (i + p) = x i)
+  (zero : Stochastic.CyclicMax.prefixSum x p = 0) (offset : ℕ) (bound : offset < p) :
+  Stochastic.CyclicMax.prefixPeak x p / 4 ≤ Stochastic.CyclicMax.rotatedPeak x p offset ∧
+    Stochastic.CyclicMax.rotatedPeak x p offset ≤ 4 * Stochastic.CyclicMax.prefixPeak x p
+checked declaration: Stochastic.CyclicMax.rotation_peak_lower
+Stochastic.CyclicMax.rotation_peak_lower (x : ℕ → ℝ) (p : ℕ) (periodic : ∀ (i : ℕ), x (i + p) = x i)
+  (zero : Stochastic.CyclicMax.prefixSum x p = 0) (offset : ℕ) (bound : offset < p) :
+  Stochastic.CyclicMax.prefixPeak x p ≤ 4 * Stochastic.CyclicMax.rotatedPeak x p offset
+checked declaration: Stochastic.CyclicMax.rotation_peak_upper
+Stochastic.CyclicMax.rotation_peak_upper (x : ℕ → ℝ) (p : ℕ) (periodic : ∀ (i : ℕ), x (i + p) = x i)
+  (zero : Stochastic.CyclicMax.prefixSum x p = 0) (offset : ℕ) (bound : offset < p) :
+  Stochastic.CyclicMax.rotatedPeak x p offset ≤ 4 * Stochastic.CyclicMax.prefixPeak x p
+checked declaration: Stochastic.FiniteBernoulli.centeredCount.eq_1
+Stochastic.FiniteBernoulli.centeredCount.eq_1.{u_1} {Ω : Type u_1} {N : ℕ} (bits : Fin N → Ω → Bool) (p : ℝ)
+  (sample : Ω) :
+  Stochastic.FiniteBernoulli.centeredCount bits p sample =
+    ∑ i, (Stochastic.FiniteBernoulli.realValue (bits i sample) - p)
+checked declaration: Stochastic.FiniteBernoulli.centeredCount_eq
+Stochastic.FiniteBernoulli.centeredCount_eq.{u_1} {Ω : Type u_1} {N : ℕ} (bits : Fin N → Ω → Bool) (p : ℝ)
+  (sample : Ω) :
+  Stochastic.FiniteBernoulli.centeredCount bits p sample =
+    ↑(Stochastic.FiniteBernoulli.count fun i => bits i sample) - ↑N * p
+checked declaration: Stochastic.FiniteBernoulli.centered_square
+Stochastic.FiniteBernoulli.centered_square (bit : Bool) (p : ℝ) :
+  (Stochastic.FiniteBernoulli.realValue bit - p) ^ 2 = (1 - 2 * p) * Stochastic.FiniteBernoulli.realValue bit + p ^ 2
+checked declaration: Stochastic.FiniteBernoulli.count.eq_1
+Stochastic.FiniteBernoulli.count.eq_1 {N : ℕ} (bits : Fin N → Bool) :
+  Stochastic.FiniteBernoulli.count bits = ∑ i, Stochastic.FiniteBernoulli.value (bits i)
+checked declaration: Stochastic.FiniteBernoulli.measurable_centeredCount
+Stochastic.FiniteBernoulli.measurable_centeredCount.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {N : ℕ}
+  (bits : Fin N → Ω → Bool) (measurable : ∀ (i : Fin N), Measurable (bits i)) (p : ℝ) :
+  Measurable (Stochastic.FiniteBernoulli.centeredCount bits p)
+checked declaration: Stochastic.FiniteBernoulli.realValue.eq_1
+Stochastic.FiniteBernoulli.realValue.eq_1 (bit : Bool) :
+  Stochastic.FiniteBernoulli.realValue bit = if bit = true then 1 else 0
+checked declaration: Stochastic.FiniteBernoulli.realValue_bounds
+Stochastic.FiniteBernoulli.realValue_bounds (bit : Bool) :
+  0 ≤ Stochastic.FiniteBernoulli.realValue bit ∧ Stochastic.FiniteBernoulli.realValue bit ≤ 1
+checked declaration: Stochastic.FiniteBernoulli.second_moment
+Stochastic.FiniteBernoulli.second_moment.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] [MeasurableSingletonClass Ω] {N : ℕ}
+  (program : Stochastic.Program Ω) (bits : Fin N → Ω → Bool) (measurable : ∀ (i : Fin N), Measurable (bits i)) (p : ℝ)
+  (mean : ∀ (i : Fin N), (program.expect fun sample => Stochastic.FiniteBernoulli.realValue (bits i sample)) = p)
+  (independent : Pairwise fun i j => ProbabilityTheory.IndepFun (bits i) (bits j) program.law.toMeasure) :
+  (program.expect fun sample => Stochastic.FiniteBernoulli.centeredCount bits p sample ^ 2) = ↑N * p * (1 - p)
+checked declaration: Stochastic.FiniteBernoulli.value.eq_1
+Stochastic.FiniteBernoulli.value.eq_1 (bit : Bool) : Stochastic.FiniteBernoulli.value bit = if bit = true then 1 else 0
+checked declaration: Stochastic.FiniteBernoulli.value_cast
+Stochastic.FiniteBernoulli.value_cast (bit : Bool) :
+  ↑(Stochastic.FiniteBernoulli.value bit) = Stochastic.FiniteBernoulli.realValue bit
+checked declaration: Stochastic.FiniteBernoulli.value_le_one
+Stochastic.FiniteBernoulli.value_le_one (bit : Bool) : Stochastic.FiniteBernoulli.value bit ≤ 1
+checked declaration: Stochastic.FiniteBernoulli.value_nonnegative
+Stochastic.FiniteBernoulli.value_nonnegative (bit : Bool) : 0 ≤ Stochastic.FiniteBernoulli.value bit
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.accumulator_coefficient
+Stochastic.Freivalds.Circuit.DotLayout.accumulator_coefficient {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.DotLayout N R) : self.accumulator ≠ self.coefficient
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.accumulator_product
+Stochastic.Freivalds.Circuit.DotLayout.accumulator_product {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.DotLayout N R) : self.accumulator ≠ self.product
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.coefficient_product
+Stochastic.Freivalds.Circuit.DotLayout.coefficient_product {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.DotLayout N R) : self.coefficient ≠ self.product
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.input_scratch
+Stochastic.Freivalds.Circuit.DotLayout.input_scratch {N R : ℕ} (self : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (j : Fin N) : self.input j ≠ self.accumulator ∧ self.input j ≠ self.coefficient ∧ self.input j ≠ self.product
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.mk.inj
+Stochastic.Freivalds.Circuit.DotLayout.mk.inj {N R : ℕ} {input : Fin N → Fin R}
+  {accumulator coefficient product modulus : Fin R} {accumulator_coefficient : accumulator ≠ coefficient}
+  {accumulator_product : accumulator ≠ product} {coefficient_product : coefficient ≠ product}
+  {modulus_accumulator : modulus ≠ accumulator} {modulus_coefficient : modulus ≠ coefficient}
+  {modulus_product : modulus ≠ product}
+  {input_scratch : ∀ (j : Fin N), input j ≠ accumulator ∧ input j ≠ coefficient ∧ input j ≠ product}
+  {input✝ : Fin N → Fin R} {accumulator✝ coefficient✝ product✝ modulus✝ : Fin R}
+  {accumulator_coefficient✝ : accumulator✝ ≠ coefficient✝} {accumulator_product✝ : accumulator✝ ≠ product✝}
+  {coefficient_product✝ : coefficient✝ ≠ product✝} {modulus_accumulator✝ : modulus✝ ≠ accumulator✝}
+  {modulus_coefficient✝ : modulus✝ ≠ coefficient✝} {modulus_product✝ : modulus✝ ≠ product✝}
+  {input_scratch✝ : ∀ (j : Fin N), input✝ j ≠ accumulator✝ ∧ input✝ j ≠ coefficient✝ ∧ input✝ j ≠ product✝} :
+  { input := input, accumulator := accumulator, coefficient := coefficient, product := product, modulus := modulus,
+        accumulator_coefficient := accumulator_coefficient, accumulator_product := accumulator_product,
+        coefficient_product := coefficient_product, modulus_accumulator := modulus_accumulator,
+        modulus_coefficient := modulus_coefficient, modulus_product := modulus_product,
+        input_scratch := input_scratch } =
+      { input := input✝, accumulator := accumulator✝, coefficient := coefficient✝, product := product✝,
+        modulus := modulus✝, accumulator_coefficient := accumulator_coefficient✝,
+        accumulator_product := accumulator_product✝, coefficient_product := coefficient_product✝,
+        modulus_accumulator := modulus_accumulator✝, modulus_coefficient := modulus_coefficient✝,
+        modulus_product := modulus_product✝, input_scratch := input_scratch✝ } →
+    input = input✝ ∧ accumulator = accumulator✝ ∧ coefficient = coefficient✝ ∧ product = product✝ ∧ modulus = modulus✝
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.mk.injEq
+Stochastic.Freivalds.Circuit.DotLayout.mk.injEq {N R : ℕ} (input : Fin N → Fin R)
+  (accumulator coefficient product modulus : Fin R) (accumulator_coefficient : accumulator ≠ coefficient)
+  (accumulator_product : accumulator ≠ product) (coefficient_product : coefficient ≠ product)
+  (modulus_accumulator : modulus ≠ accumulator) (modulus_coefficient : modulus ≠ coefficient)
+  (modulus_product : modulus ≠ product)
+  (input_scratch : ∀ (j : Fin N), input j ≠ accumulator ∧ input j ≠ coefficient ∧ input j ≠ product)
+  (input✝ : Fin N → Fin R) (accumulator✝ coefficient✝ product✝ modulus✝ : Fin R)
+  (accumulator_coefficient✝ : accumulator✝ ≠ coefficient✝) (accumulator_product✝ : accumulator✝ ≠ product✝)
+  (coefficient_product✝ : coefficient✝ ≠ product✝) (modulus_accumulator✝ : modulus✝ ≠ accumulator✝)
+  (modulus_coefficient✝ : modulus✝ ≠ coefficient✝) (modulus_product✝ : modulus✝ ≠ product✝)
+  (input_scratch✝ : ∀ (j : Fin N), input✝ j ≠ accumulator✝ ∧ input✝ j ≠ coefficient✝ ∧ input✝ j ≠ product✝) :
+  ({ input := input, accumulator := accumulator, coefficient := coefficient, product := product, modulus := modulus,
+        accumulator_coefficient := accumulator_coefficient, accumulator_product := accumulator_product,
+        coefficient_product := coefficient_product, modulus_accumulator := modulus_accumulator,
+        modulus_coefficient := modulus_coefficient, modulus_product := modulus_product,
+        input_scratch := input_scratch } =
+      { input := input✝, accumulator := accumulator✝, coefficient := coefficient✝, product := product✝,
+        modulus := modulus✝, accumulator_coefficient := accumulator_coefficient✝,
+        accumulator_product := accumulator_product✝, coefficient_product := coefficient_product✝,
+        modulus_accumulator := modulus_accumulator✝, modulus_coefficient := modulus_coefficient✝,
+        modulus_product := modulus_product✝, input_scratch := input_scratch✝ }) =
+    (input = input✝ ∧ accumulator = accumulator✝ ∧ coefficient = coefficient✝ ∧ product = product✝ ∧ modulus = modulus✝)
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.mk.sizeOf_spec
+Stochastic.Freivalds.Circuit.DotLayout.mk.sizeOf_spec {N R : ℕ} (input : Fin N → Fin R)
+  (accumulator coefficient product modulus : Fin R) (accumulator_coefficient : accumulator ≠ coefficient)
+  (accumulator_product : accumulator ≠ product) (coefficient_product : coefficient ≠ product)
+  (modulus_accumulator : modulus ≠ accumulator) (modulus_coefficient : modulus ≠ coefficient)
+  (modulus_product : modulus ≠ product)
+  (input_scratch : ∀ (j : Fin N), input j ≠ accumulator ∧ input j ≠ coefficient ∧ input j ≠ product) :
+  sizeOf
+      { input := input, accumulator := accumulator, coefficient := coefficient, product := product, modulus := modulus,
+        accumulator_coefficient := accumulator_coefficient, accumulator_product := accumulator_product,
+        coefficient_product := coefficient_product, modulus_accumulator := modulus_accumulator,
+        modulus_coefficient := modulus_coefficient, modulus_product := modulus_product,
+        input_scratch := input_scratch } =
+    1 + sizeOf accumulator + sizeOf coefficient + sizeOf product + sizeOf modulus
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.modulus_accumulator
+Stochastic.Freivalds.Circuit.DotLayout.modulus_accumulator {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.DotLayout N R) : self.modulus ≠ self.accumulator
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.modulus_coefficient
+Stochastic.Freivalds.Circuit.DotLayout.modulus_coefficient {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.DotLayout N R) : self.modulus ≠ self.coefficient
+checked declaration: Stochastic.Freivalds.Circuit.DotLayout.modulus_product
+Stochastic.Freivalds.Circuit.DotLayout.modulus_product {N R : ℕ} (self : Stochastic.Freivalds.Circuit.DotLayout N R) :
+  self.modulus ≠ self.product
+checked declaration: Stochastic.Freivalds.Circuit.MatrixLayout.mk.inj
+Stochastic.Freivalds.Circuit.MatrixLayout.mk.inj {N R : ℕ} {toDotLayout : Stochastic.Freivalds.Circuit.DotLayout N R}
+  {output : Fin N → Fin R} {output_injective : Function.Injective output}
+  {output_scratch :
+    ∀ (i : Fin N),
+      output i ≠ toDotLayout.accumulator ∧ output i ≠ toDotLayout.coefficient ∧ output i ≠ toDotLayout.product}
+  {output_input : ∀ (i j : Fin N), output i ≠ toDotLayout.input j}
+  {output_modulus : ∀ (i : Fin N), output i ≠ toDotLayout.modulus}
+  {toDotLayout✝ : Stochastic.Freivalds.Circuit.DotLayout N R} {output✝ : Fin N → Fin R}
+  {output_injective✝ : Function.Injective output✝}
+  {output_scratch✝ :
+    ∀ (i : Fin N),
+      output✝ i ≠ toDotLayout✝.accumulator ∧ output✝ i ≠ toDotLayout✝.coefficient ∧ output✝ i ≠ toDotLayout✝.product}
+  {output_input✝ : ∀ (i j : Fin N), output✝ i ≠ toDotLayout✝.input j}
+  {output_modulus✝ : ∀ (i : Fin N), output✝ i ≠ toDotLayout✝.modulus} :
+  { toDotLayout := toDotLayout, output := output, output_injective := output_injective,
+        output_scratch := output_scratch, output_input := output_input, output_modulus := output_modulus } =
+      { toDotLayout := toDotLayout✝, output := output✝, output_injective := output_injective✝,
+        output_scratch := output_scratch✝, output_input := output_input✝, output_modulus := output_modulus✝ } →
+    toDotLayout = toDotLayout✝ ∧ output = output✝
+checked declaration: Stochastic.Freivalds.Circuit.MatrixLayout.mk.injEq
+Stochastic.Freivalds.Circuit.MatrixLayout.mk.injEq {N R : ℕ} (toDotLayout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (output : Fin N → Fin R) (output_injective : Function.Injective output)
+  (output_scratch :
+    ∀ (i : Fin N),
+      output i ≠ toDotLayout.accumulator ∧ output i ≠ toDotLayout.coefficient ∧ output i ≠ toDotLayout.product)
+  (output_input : ∀ (i j : Fin N), output i ≠ toDotLayout.input j)
+  (output_modulus : ∀ (i : Fin N), output i ≠ toDotLayout.modulus)
+  (toDotLayout✝ : Stochastic.Freivalds.Circuit.DotLayout N R) (output✝ : Fin N → Fin R)
+  (output_injective✝ : Function.Injective output✝)
+  (output_scratch✝ :
+    ∀ (i : Fin N),
+      output✝ i ≠ toDotLayout✝.accumulator ∧ output✝ i ≠ toDotLayout✝.coefficient ∧ output✝ i ≠ toDotLayout✝.product)
+  (output_input✝ : ∀ (i j : Fin N), output✝ i ≠ toDotLayout✝.input j)
+  (output_modulus✝ : ∀ (i : Fin N), output✝ i ≠ toDotLayout✝.modulus) :
+  ({ toDotLayout := toDotLayout, output := output, output_injective := output_injective,
+        output_scratch := output_scratch, output_input := output_input, output_modulus := output_modulus } =
+      { toDotLayout := toDotLayout✝, output := output✝, output_injective := output_injective✝,
+        output_scratch := output_scratch✝, output_input := output_input✝, output_modulus := output_modulus✝ }) =
+    (toDotLayout = toDotLayout✝ ∧ output = output✝)
+checked declaration: Stochastic.Freivalds.Circuit.MatrixLayout.mk.sizeOf_spec
+Stochastic.Freivalds.Circuit.MatrixLayout.mk.sizeOf_spec {N R : ℕ}
+  (toDotLayout : Stochastic.Freivalds.Circuit.DotLayout N R) (output : Fin N → Fin R)
+  (output_injective : Function.Injective output)
+  (output_scratch :
+    ∀ (i : Fin N),
+      output i ≠ toDotLayout.accumulator ∧ output i ≠ toDotLayout.coefficient ∧ output i ≠ toDotLayout.product)
+  (output_input : ∀ (i j : Fin N), output i ≠ toDotLayout.input j)
+  (output_modulus : ∀ (i : Fin N), output i ≠ toDotLayout.modulus) :
+  sizeOf
+      { toDotLayout := toDotLayout, output := output, output_injective := output_injective,
+        output_scratch := output_scratch, output_input := output_input, output_modulus := output_modulus } =
+    1 + sizeOf toDotLayout
+checked declaration: Stochastic.Freivalds.Circuit.MatrixLayout.output_injective
+Stochastic.Freivalds.Circuit.MatrixLayout.output_injective {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.MatrixLayout N R) : Function.Injective self.output
+checked declaration: Stochastic.Freivalds.Circuit.MatrixLayout.output_input
+Stochastic.Freivalds.Circuit.MatrixLayout.output_input {N R : ℕ} (self : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (i j : Fin N) : self.output i ≠ self.input j
+checked declaration: Stochastic.Freivalds.Circuit.MatrixLayout.output_modulus
+Stochastic.Freivalds.Circuit.MatrixLayout.output_modulus {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.MatrixLayout N R) (i : Fin N) : self.output i ≠ self.modulus
+checked declaration: Stochastic.Freivalds.Circuit.MatrixLayout.output_scratch
+Stochastic.Freivalds.Circuit.MatrixLayout.output_scratch {N R : ℕ}
+  (self : Stochastic.Freivalds.Circuit.MatrixLayout N R) (i : Fin N) :
+  self.output i ≠ self.accumulator ∧ self.output i ≠ self.coefficient ∧ self.output i ≠ self.product
+checked declaration: Stochastic.Freivalds.Circuit.admissible.eq_1
+Stochastic.Freivalds.Circuit.admissible.eq_1 (word : UInt64) :
+  Stochastic.Freivalds.Circuit.admissible word =
+    (↑(Stochastic.Seed64.digitsEquiv word).1 < Stochastic.Seed64.prime ∧
+      ↑(Stochastic.Seed64.digitsEquiv word).2 < Stochastic.Seed64.prime)
+checked declaration: Stochastic.Freivalds.Circuit.admissible_mixed_iff
+Stochastic.Freivalds.Circuit.admissible_mixed_iff (word : UInt64) :
+  Stochastic.Freivalds.Circuit.admissible word ↔
+    Stochastic.Freivalds.Circuit.mixedWord word / UInt64.ofNat Stochastic.Seed64.digitSize <
+        UInt64.ofNat Stochastic.Seed64.prime ∧
+      Stochastic.Freivalds.Circuit.mixedWord word % UInt64.ofNat Stochastic.Seed64.digitSize <
+        UInt64.ofNat Stochastic.Seed64.prime
+checked declaration: Stochastic.Freivalds.Circuit.admitCode._proof_1
+Stochastic.Freivalds.Circuit.admitCode._proof_1 : NeZero (3 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.admitCode._proof_2
+Stochastic.Freivalds.Circuit.admitCode._proof_2 : NeZero (10 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.admitCode.eq_1
+Stochastic.Freivalds.Circuit.admitCode.eq_1 {N : ℕ} (i : Fin N) :
+  Stochastic.Freivalds.Circuit.admitCode i =
+    [(Stochastic.Freivalds.Circuit.scratch 5,
+        Stochastic.WordCircuit.Operation.mod (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 9)),
+      (Stochastic.Freivalds.Circuit.scratch 7,
+        Stochastic.WordCircuit.Operation.less (Stochastic.Freivalds.Circuit.scratch 5)
+          (Stochastic.Freivalds.Circuit.scratch 8)),
+      (Stochastic.Freivalds.Circuit.scratch 6,
+        Stochastic.WordCircuit.Operation.mul (Stochastic.Freivalds.Circuit.scratch 6)
+          (Stochastic.Freivalds.Circuit.scratch 7)),
+      (Stochastic.Freivalds.Circuit.bank 0 i,
+        Stochastic.WordCircuit.Operation.div (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 9)),
+      (Stochastic.Freivalds.Circuit.scratch 7,
+        Stochastic.WordCircuit.Operation.less (Stochastic.Freivalds.Circuit.bank 0 i)
+          (Stochastic.Freivalds.Circuit.scratch 8)),
+      (Stochastic.Freivalds.Circuit.scratch 6,
+        Stochastic.WordCircuit.Operation.mul (Stochastic.Freivalds.Circuit.scratch 6)
+          (Stochastic.Freivalds.Circuit.scratch 7)),
+      (Stochastic.Freivalds.Circuit.bank 0 i,
+        Stochastic.WordCircuit.Operation.mod (Stochastic.Freivalds.Circuit.bank 0 i)
+          (Stochastic.Freivalds.Circuit.scratch 8))]
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_digit
+Stochastic.Freivalds.Circuit.admitCode_digit {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (word : UInt64)
+  (stored : registers[Stochastic.Freivalds.Circuit.scratch 4] = word)
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.admitCode i)
+        registers)[Stochastic.Freivalds.Circuit.bank 0 i] =
+    word / UInt64.ofNat Stochastic.Seed64.digitSize % UInt64.ofNat Stochastic.Seed64.prime
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_digit._proof_2
+Stochastic.Freivalds.Circuit.admitCode_digit._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 4) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_digit._proof_4
+Stochastic.Freivalds.Circuit.admitCode_digit._proof_4 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 8) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_digit._proof_6
+Stochastic.Freivalds.Circuit.admitCode_digit._proof_6 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 9) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_digit._proof_8
+Stochastic.Freivalds.Circuit.admitCode_digit._proof_8 {N : ℕ} (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 0 i) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_flag
+Stochastic.Freivalds.Circuit.admitCode_flag {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (word flag : UInt64)
+  (stored : registers[Stochastic.Freivalds.Circuit.scratch 4] = word)
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize)
+  (previous : registers[Stochastic.Freivalds.Circuit.scratch 6] = flag) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.admitCode i)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    (flag * if word % UInt64.ofNat Stochastic.Seed64.digitSize < UInt64.ofNat Stochastic.Seed64.prime then 1 else 0) *
+      if word / UInt64.ofNat Stochastic.Seed64.digitSize < UInt64.ofNat Stochastic.Seed64.prime then 1 else 0
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_flag._proof_2
+Stochastic.Freivalds.Circuit.admitCode_flag._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 6) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_preserves
+Stochastic.Freivalds.Circuit.admitCode_preserves {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) (digit : j ≠ Stochastic.Freivalds.Circuit.bank 0 i)
+  (low : j ≠ Stochastic.Freivalds.Circuit.scratch 5) (comparison : j ≠ Stochastic.Freivalds.Circuit.scratch 7)
+  (flag : j ≠ Stochastic.Freivalds.Circuit.scratch 6) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.admitCode i) registers)[j] =
+    registers[j]
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_preserves._proof_2
+Stochastic.Freivalds.Circuit.admitCode_preserves._proof_2 {N : ℕ}
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) : ↑j < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_queries
+Stochastic.Freivalds.Circuit.admitCode_queries {N : ℕ} (i : Fin N) :
+  (Stochastic.Freivalds.Circuit.admitCode i).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.admitCode_work
+Stochastic.Freivalds.Circuit.admitCode_work {N : ℕ} (i : Fin N) :
+  (Stochastic.Freivalds.Circuit.admitCode i).work = 7 * Stochastic.Freivalds.Circuit.registerCount N + 28
+checked declaration: Stochastic.Freivalds.Circuit.bank._proof_2
+Stochastic.Freivalds.Circuit.bank._proof_2 {N : ℕ} (b : Fin 4) (i : Fin N) :
+  ↑b * N + ↑i < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.bankPosition_lt
+Stochastic.Freivalds.Circuit.bankPosition_lt {N : ℕ} (b : Fin 4) (i : Fin N) : ↑b * N + ↑i < 4 * N
+checked declaration: Stochastic.Freivalds.Circuit.bank_eq_same
+Stochastic.Freivalds.Circuit.bank_eq_same {N : ℕ} (b : Fin 4) (i j : Fin N) :
+  Stochastic.Freivalds.Circuit.bank b i = Stochastic.Freivalds.Circuit.bank b j ↔ i = j
+checked declaration: Stochastic.Freivalds.Circuit.bank_eq_same._simp_1
+Stochastic.Freivalds.Circuit.bank_eq_same._simp_1 {N : ℕ} (b : Fin 4) (i j : Fin N) :
+  (Stochastic.Freivalds.Circuit.bank b i = Stochastic.Freivalds.Circuit.bank b j) = (i = j)
+checked declaration: Stochastic.Freivalds.Circuit.bank_lt_bank
+Stochastic.Freivalds.Circuit.bank_lt_bank {N : ℕ} {a b : Fin 4} (before : ↑a < ↑b) (i j : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank a i) < ↑(Stochastic.Freivalds.Circuit.bank b j)
+checked declaration: Stochastic.Freivalds.Circuit.bank_ne_bank
+Stochastic.Freivalds.Circuit.bank_ne_bank {N : ℕ} {a b : Fin 4} (different : a ≠ b) (i j : Fin N) :
+  Stochastic.Freivalds.Circuit.bank a i ≠ Stochastic.Freivalds.Circuit.bank b j
+checked declaration: Stochastic.Freivalds.Circuit.bank_ne_scratch
+Stochastic.Freivalds.Circuit.bank_ne_scratch {N : ℕ} (b : Fin 4) (i : Fin N) (k : Fin 11) :
+  Stochastic.Freivalds.Circuit.bank b i ≠ Stochastic.Freivalds.Circuit.scratch k
+checked declaration: Stochastic.Freivalds.Circuit.bank_ne_scratch._simp_1
+Stochastic.Freivalds.Circuit.bank_ne_scratch._simp_1 {N : ℕ} (b : Fin 4) (i : Fin N) (k : Fin 11) :
+  (Stochastic.Freivalds.Circuit.bank b i = Stochastic.Freivalds.Circuit.scratch k) = False
+checked declaration: Stochastic.Freivalds.Circuit.bank_val
+Stochastic.Freivalds.Circuit.bank_val {N : ℕ} (b : Fin 4) (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank b i) = ↑b * N + ↑i
+checked declaration: Stochastic.Freivalds.Circuit.bodyCode.eq_1
+Stochastic.Freivalds.Circuit.bodyCode.eq_1 {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  Stochastic.Freivalds.Circuit.bodyCode A B C =
+    Stochastic.Freivalds.Circuit.initializeCode N ++ Stochastic.Freivalds.Circuit.decodeAll N ++
+        Stochastic.Freivalds.Circuit.productsCode A B C ++
+      Stochastic.Freivalds.Circuit.compareAll N
+checked declaration: Stochastic.Freivalds.Circuit.bodyCode_flag
+Stochastic.Freivalds.Circuit.bodyCode_flag {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (source : Fin N → UInt64) (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.bodyCode A B C)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    if
+        (∀ (i : Fin N), Stochastic.Freivalds.Circuit.admissible (source i)) ∧
+          Matrix.mulVec A (Matrix.mulVec B (Stochastic.Freivalds.Circuit.decodedVector source)) =
+            Matrix.mulVec C (Stochastic.Freivalds.Circuit.decodedVector source) then
+      1
+    else 0
+checked declaration: Stochastic.Freivalds.Circuit.bodyCode_queries
+Stochastic.Freivalds.Circuit.bodyCode_queries {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  (Stochastic.Freivalds.Circuit.bodyCode A B C).queries = N
+checked declaration: Stochastic.Freivalds.Circuit.bodyCode_work
+Stochastic.Freivalds.Circuit.bodyCode_work {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  (Stochastic.Freivalds.Circuit.bodyCode A B C).work =
+    (15 * Stochastic.Freivalds.Circuit.registerCount N + 54) * N ^ 2 +
+          (31 * Stochastic.Freivalds.Circuit.registerCount N + 102) * N +
+        3 * Stochastic.Freivalds.Circuit.registerCount N +
+      6
+checked declaration: Stochastic.Freivalds.Circuit.compareAll.eq_1
+Stochastic.Freivalds.Circuit.compareAll.eq_1 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.compareAll N = Stochastic.Freivalds.Circuit.compareFold (List.finRange N)
+checked declaration: Stochastic.Freivalds.Circuit.compareAll_flag
+Stochastic.Freivalds.Circuit.compareAll_flag {N : ℕ} (left right : Fin N → Stochastic.Freivalds.FieldWord.Field)
+  (source : Fin N → UInt64) (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (flag : UInt64)
+  (stored : registers[Stochastic.Freivalds.Circuit.scratch 6] = flag)
+  (readsLeft :
+    ∀ (j : Fin N), registers[Stochastic.Freivalds.Circuit.bank 2 j] = Stochastic.Freivalds.FieldWord.encode (left j))
+  (readsRight :
+    ∀ (j : Fin N), registers[Stochastic.Freivalds.Circuit.bank 3 j] = Stochastic.Freivalds.FieldWord.encode (right j)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.compareAll N)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    if left = right then flag else 0
+checked declaration: Stochastic.Freivalds.Circuit.compareAll_queries
+Stochastic.Freivalds.Circuit.compareAll_queries (N : ℕ) : (Stochastic.Freivalds.Circuit.compareAll N).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.compareAll_work
+Stochastic.Freivalds.Circuit.compareAll_work (N : ℕ) :
+  (Stochastic.Freivalds.Circuit.compareAll N).work = (2 * Stochastic.Freivalds.Circuit.registerCount N + 8) * N
+checked declaration: Stochastic.Freivalds.Circuit.compareFold.eq_1
+Stochastic.Freivalds.Circuit.compareFold.eq_1 {N : ℕ} : Stochastic.Freivalds.Circuit.compareFold [] = []
+checked declaration: Stochastic.Freivalds.Circuit.compareFold.eq_2
+Stochastic.Freivalds.Circuit.compareFold.eq_2 {N : ℕ} (i : Fin N) (tail : List (Fin N)) :
+  Stochastic.Freivalds.Circuit.compareFold (i :: tail) =
+    Stochastic.Freivalds.Circuit.compareStep i ++ Stochastic.Freivalds.Circuit.compareFold tail
+checked declaration: Stochastic.Freivalds.Circuit.compareFold_flag
+Stochastic.Freivalds.Circuit.compareFold_flag {N : ℕ} (indices : List (Fin N))
+  (left right : Fin N → Stochastic.Freivalds.FieldWord.Field) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (flag : UInt64)
+  (stored : registers[Stochastic.Freivalds.Circuit.scratch 6] = flag)
+  (readsLeft :
+    ∀ (j : Fin N), registers[Stochastic.Freivalds.Circuit.bank 2 j] = Stochastic.Freivalds.FieldWord.encode (left j))
+  (readsRight :
+    ∀ (j : Fin N), registers[Stochastic.Freivalds.Circuit.bank 3 j] = Stochastic.Freivalds.FieldWord.encode (right j)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.compareFold indices)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    if ∀ i ∈ indices, left i = right i then flag else 0
+checked declaration: Stochastic.Freivalds.Circuit.compareFold_queries
+Stochastic.Freivalds.Circuit.compareFold_queries {N : ℕ} (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.compareFold indices).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.compareFold_work
+Stochastic.Freivalds.Circuit.compareFold_work {N : ℕ} (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.compareFold indices).work =
+    (2 * Stochastic.Freivalds.Circuit.registerCount N + 8) * indices.length
+checked declaration: Stochastic.Freivalds.Circuit.compareStep._proof_1
+Stochastic.Freivalds.Circuit.compareStep._proof_1 : NeZero (10 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.compareStep._proof_2
+Stochastic.Freivalds.Circuit.compareStep._proof_2 : NeZero (3 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.compareStep.eq_1
+Stochastic.Freivalds.Circuit.compareStep.eq_1 {N : ℕ} (i : Fin N) :
+  Stochastic.Freivalds.Circuit.compareStep i =
+    [(Stochastic.Freivalds.Circuit.scratch 7,
+        Stochastic.WordCircuit.Operation.equal (Stochastic.Freivalds.Circuit.bank 2 i)
+          (Stochastic.Freivalds.Circuit.bank 3 i)),
+      (Stochastic.Freivalds.Circuit.scratch 6,
+        Stochastic.WordCircuit.Operation.mul (Stochastic.Freivalds.Circuit.scratch 6)
+          (Stochastic.Freivalds.Circuit.scratch 7))]
+checked declaration: Stochastic.Freivalds.Circuit.compareStep_flag
+Stochastic.Freivalds.Circuit.compareStep_flag {N : ℕ} (i : Fin N)
+  (left right : Fin N → Stochastic.Freivalds.FieldWord.Field) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (flag : UInt64)
+  (stored : registers[Stochastic.Freivalds.Circuit.scratch 6] = flag)
+  (readsLeft :
+    ∀ (j : Fin N), registers[Stochastic.Freivalds.Circuit.bank 2 j] = Stochastic.Freivalds.FieldWord.encode (left j))
+  (readsRight :
+    ∀ (j : Fin N), registers[Stochastic.Freivalds.Circuit.bank 3 j] = Stochastic.Freivalds.FieldWord.encode (right j)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.compareStep i)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    if left i = right i then flag else 0
+checked declaration: Stochastic.Freivalds.Circuit.compareStep_flag._proof_2
+Stochastic.Freivalds.Circuit.compareStep_flag._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 6) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.compareStep_flag._proof_4
+Stochastic.Freivalds.Circuit.compareStep_flag._proof_4 {N : ℕ} (j : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 2 j) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.compareStep_flag._proof_6
+Stochastic.Freivalds.Circuit.compareStep_flag._proof_6 {N : ℕ} (j : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 3 j) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.compareStep_preserves
+Stochastic.Freivalds.Circuit.compareStep_preserves {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) (flag : j ≠ Stochastic.Freivalds.Circuit.scratch 6)
+  (comparison : j ≠ Stochastic.Freivalds.Circuit.scratch 7) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.compareStep i) registers)[j] =
+    registers[j]
+checked declaration: Stochastic.Freivalds.Circuit.compareStep_preserves._proof_2
+Stochastic.Freivalds.Circuit.compareStep_preserves._proof_2 {N : ℕ}
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) : ↑j < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.compile.eq_1
+Stochastic.Freivalds.Circuit.compile.eq_1 {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  Stochastic.Freivalds.Circuit.compile A B C =
+    (Stochastic.Freivalds.Circuit.bodyCode A B C).compile
+      (Stochastic.WordCircuit.Code.halt (Stochastic.Freivalds.Circuit.scratch 6))
+checked declaration: Stochastic.Freivalds.Circuit.compile_cost
+Stochastic.Freivalds.Circuit.compile_cost {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  (Stochastic.Freivalds.Circuit.compile A B C).cost = 60 * N ^ 3 + 343 * N ^ 2 + 460 * N + 52
+checked declaration: Stochastic.Freivalds.Circuit.compile_queries
+Stochastic.Freivalds.Circuit.compile_queries {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  Stochastic.WordOracle.queries (Stochastic.Freivalds.Circuit.compile A B C) = N
+checked declaration: Stochastic.Freivalds.Circuit.compile_run
+Stochastic.Freivalds.Circuit.compile_run {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (source : Fin N → UInt64) :
+  (Stochastic.Freivalds.Circuit.compile A B C).run source =
+    Stochastic.Freivalds.Circuit.failure (Stochastic.Freivalds.seededCheck A B C source)
+checked declaration: Stochastic.Freivalds.Circuit.compile_work
+Stochastic.Freivalds.Circuit.compile_work {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  (Stochastic.Freivalds.Circuit.compile A B C).work =
+    (15 * Stochastic.Freivalds.Circuit.registerCount N + 54) * N ^ 2 +
+          (31 * Stochastic.Freivalds.Circuit.registerCount N + 102) * N +
+        3 * Stochastic.Freivalds.Circuit.registerCount N +
+      8
+checked declaration: Stochastic.Freivalds.Circuit.decodeAll.eq_1
+Stochastic.Freivalds.Circuit.decodeAll.eq_1 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.decodeAll N = Stochastic.Freivalds.Circuit.decodeFold (List.finRange N)
+checked declaration: Stochastic.Freivalds.Circuit.decodeAll_digits
+Stochastic.Freivalds.Circuit.decodeAll_digits {N : ℕ} (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize) (i : Fin N) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeAll N)
+        registers)[Stochastic.Freivalds.Circuit.bank 0 i] =
+    Stochastic.Freivalds.FieldWord.encode (Stochastic.Freivalds.Circuit.decodedVector source i)
+checked declaration: Stochastic.Freivalds.Circuit.decodeAll_flag
+Stochastic.Freivalds.Circuit.decodeAll_flag {N : ℕ} (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (flag : UInt64)
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize)
+  (previous : registers[Stochastic.Freivalds.Circuit.scratch 6] = flag) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeAll N)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    if ∀ (i : Fin N), Stochastic.Freivalds.Circuit.admissible (source i) then flag else 0
+checked declaration: Stochastic.Freivalds.Circuit.decodeAll_queries
+Stochastic.Freivalds.Circuit.decodeAll_queries (N : ℕ) : (Stochastic.Freivalds.Circuit.decodeAll N).queries = N
+checked declaration: Stochastic.Freivalds.Circuit.decodeAll_work
+Stochastic.Freivalds.Circuit.decodeAll_work (N : ℕ) :
+  (Stochastic.Freivalds.Circuit.decodeAll N).work = (23 * Stochastic.Freivalds.Circuit.registerCount N + 79) * N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode.eq_1
+Stochastic.Freivalds.Circuit.decodeCode.eq_1 {N : ℕ} (i : Fin N) :
+  Stochastic.Freivalds.Circuit.decodeCode i =
+    Stochastic.Freivalds.Circuit.mixCode i ++ Stochastic.Freivalds.Circuit.admitCode i
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_digit
+Stochastic.Freivalds.Circuit.decodeCode_digit {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeCode i)
+        registers)[Stochastic.Freivalds.Circuit.bank 0 i] =
+    Stochastic.Freivalds.FieldWord.encode (Stochastic.Freivalds.Circuit.decodedVector source i)
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_digit._proof_2
+Stochastic.Freivalds.Circuit.decodeCode_digit._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 8) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_digit._proof_4
+Stochastic.Freivalds.Circuit.decodeCode_digit._proof_4 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 9) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_digit._proof_6
+Stochastic.Freivalds.Circuit.decodeCode_digit._proof_6 {N : ℕ} (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 0 i) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_flag
+Stochastic.Freivalds.Circuit.decodeCode_flag {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (flag : UInt64)
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize)
+  (previous : registers[Stochastic.Freivalds.Circuit.scratch 6] = flag) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeCode i)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    if Stochastic.Freivalds.Circuit.admissible (source i) then flag else 0
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_flag._proof_2
+Stochastic.Freivalds.Circuit.decodeCode_flag._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 6) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_modulus
+Stochastic.Freivalds.Circuit.decodeCode_modulus {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeCode i)
+        registers)[Stochastic.Freivalds.Circuit.scratch 8] =
+    registers[Stochastic.Freivalds.Circuit.scratch 8]
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_modulus._proof_2
+Stochastic.Freivalds.Circuit.decodeCode_modulus._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 8) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_preserves
+Stochastic.Freivalds.Circuit.decodeCode_preserves {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) (digit : j ≠ Stochastic.Freivalds.Circuit.bank 0 i)
+  (coefficient : j ≠ Stochastic.Freivalds.Circuit.scratch 1) (mixed : j ≠ Stochastic.Freivalds.Circuit.scratch 4)
+  (temporary : j ≠ Stochastic.Freivalds.Circuit.scratch 5) (flag : j ≠ Stochastic.Freivalds.Circuit.scratch 6)
+  (comparison : j ≠ Stochastic.Freivalds.Circuit.scratch 7) (shift : j ≠ Stochastic.Freivalds.Circuit.scratch 10) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeCode i) registers)[j] =
+    registers[j]
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_preserves._proof_2
+Stochastic.Freivalds.Circuit.decodeCode_preserves._proof_2 {N : ℕ}
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) : ↑j < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_queries
+Stochastic.Freivalds.Circuit.decodeCode_queries {N : ℕ} (i : Fin N) :
+  (Stochastic.Freivalds.Circuit.decodeCode i).queries = 1
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_radix
+Stochastic.Freivalds.Circuit.decodeCode_radix {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeCode i)
+        registers)[Stochastic.Freivalds.Circuit.scratch 9] =
+    registers[Stochastic.Freivalds.Circuit.scratch 9]
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_radix._proof_2
+Stochastic.Freivalds.Circuit.decodeCode_radix._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 9) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeCode_work
+Stochastic.Freivalds.Circuit.decodeCode_work {N : ℕ} (i : Fin N) :
+  (Stochastic.Freivalds.Circuit.decodeCode i).work = 23 * Stochastic.Freivalds.Circuit.registerCount N + 79
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold.eq_1
+Stochastic.Freivalds.Circuit.decodeFold.eq_1 {N : ℕ} : Stochastic.Freivalds.Circuit.decodeFold [] = []
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold.eq_2
+Stochastic.Freivalds.Circuit.decodeFold.eq_2 {N : ℕ} (i : Fin N) (tail : List (Fin N)) :
+  Stochastic.Freivalds.Circuit.decodeFold (i :: tail) =
+    Stochastic.Freivalds.Circuit.decodeCode i ++ Stochastic.Freivalds.Circuit.decodeFold tail
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_digits
+Stochastic.Freivalds.Circuit.decodeFold_digits {N : ℕ} (indices : List (Fin N)) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize)
+  (nodup : indices.Nodup) (i : Fin N) :
+  i ∈ indices →
+    (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeFold indices)
+          registers)[Stochastic.Freivalds.Circuit.bank 0 i] =
+      Stochastic.Freivalds.FieldWord.encode (Stochastic.Freivalds.Circuit.decodedVector source i)
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_digits._proof_2
+Stochastic.Freivalds.Circuit.decodeFold_digits._proof_2 {N : ℕ} (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 0 i) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_flag
+Stochastic.Freivalds.Circuit.decodeFold_flag {N : ℕ} (indices : List (Fin N)) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (flag : UInt64)
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime)
+  (radix : registers[Stochastic.Freivalds.Circuit.scratch 9] = UInt64.ofNat Stochastic.Seed64.digitSize)
+  (previous : registers[Stochastic.Freivalds.Circuit.scratch 6] = flag) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeFold indices)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    if ∀ i ∈ indices, Stochastic.Freivalds.Circuit.admissible (source i) then flag else 0
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_flag._proof_2
+Stochastic.Freivalds.Circuit.decodeFold_flag._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 6) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_preserves
+Stochastic.Freivalds.Circuit.decodeFold_preserves {N : ℕ} (indices : List (Fin N)) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N))
+  (digits : ∀ i ∈ indices, j ≠ Stochastic.Freivalds.Circuit.bank 0 i)
+  (coefficient : j ≠ Stochastic.Freivalds.Circuit.scratch 1) (mixed : j ≠ Stochastic.Freivalds.Circuit.scratch 4)
+  (temporary : j ≠ Stochastic.Freivalds.Circuit.scratch 5) (flag : j ≠ Stochastic.Freivalds.Circuit.scratch 6)
+  (comparison : j ≠ Stochastic.Freivalds.Circuit.scratch 7) (shift : j ≠ Stochastic.Freivalds.Circuit.scratch 10) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.decodeFold indices) registers)[j] =
+    registers[j]
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_preserves._proof_2
+Stochastic.Freivalds.Circuit.decodeFold_preserves._proof_2 {N : ℕ}
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) : ↑j < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_queries
+Stochastic.Freivalds.Circuit.decodeFold_queries {N : ℕ} (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.decodeFold indices).queries = indices.length
+checked declaration: Stochastic.Freivalds.Circuit.decodeFold_work
+Stochastic.Freivalds.Circuit.decodeFold_work {N : ℕ} (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.decodeFold indices).work =
+    (23 * Stochastic.Freivalds.Circuit.registerCount N + 79) * indices.length
+checked declaration: Stochastic.Freivalds.Circuit.decode_admissible
+Stochastic.Freivalds.Circuit.decode_admissible {N : ℕ} (words : Stochastic.EntropyVector.Words N)
+  (seeds : Stochastic.FieldSeeds.Seeds N) (decoded : Stochastic.FieldSeeds.decode words = some seeds) (i : Fin N) :
+  Stochastic.Freivalds.Circuit.admissible (words i)
+checked declaration: Stochastic.Freivalds.Circuit.decode_exists
+Stochastic.Freivalds.Circuit.decode_exists {N : ℕ} (words : Stochastic.EntropyVector.Words N)
+  (accepted : ∀ (i : Fin N), Stochastic.Freivalds.Circuit.admissible (words i)) :
+  ∃ seeds, Stochastic.FieldSeeds.decode words = some seeds
+checked declaration: Stochastic.Freivalds.Circuit.decodedVector.eq_1
+Stochastic.Freivalds.Circuit.decodedVector.eq_1 {N : ℕ} (words : Stochastic.EntropyVector.Words N) (i : Fin N) :
+  Stochastic.Freivalds.Circuit.decodedVector words i = ↑↑(Stochastic.Seed64.digitsEquiv (words i)).1
+checked declaration: Stochastic.Freivalds.Circuit.decoded_vector
+Stochastic.Freivalds.Circuit.decoded_vector {N : ℕ} (words : Stochastic.EntropyVector.Words N)
+  (seeds : Stochastic.FieldSeeds.Seeds N) (decoded : Stochastic.FieldSeeds.decode words = some seeds) :
+  Stochastic.Freivalds.seedVector seeds = Stochastic.Freivalds.Circuit.decodedVector words
+checked declaration: Stochastic.Freivalds.Circuit.digit_first
+Stochastic.Freivalds.Circuit.digit_first (word : UInt64) :
+  ↑(Stochastic.Seed64.digitsEquiv word).1 =
+    (Stochastic.Freivalds.Circuit.mixedWord word).toNat / Stochastic.Seed64.digitSize
+checked declaration: Stochastic.Freivalds.Circuit.digit_second
+Stochastic.Freivalds.Circuit.digit_second (word : UInt64) :
+  ↑(Stochastic.Seed64.digitsEquiv word).2 =
+    (Stochastic.Freivalds.Circuit.mixedWord word).toNat % Stochastic.Seed64.digitSize
+checked declaration: Stochastic.Freivalds.Circuit.dot.eq_1
+Stochastic.Freivalds.Circuit.dot.eq_1 {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (output : Fin R) :
+  Stochastic.Freivalds.Circuit.dot layout row output =
+    [(layout.accumulator, Stochastic.WordCircuit.Operation.constant 0)] ++
+        Stochastic.Freivalds.Circuit.dotFold layout row (List.finRange N) ++
+      [(output, Stochastic.WordCircuit.Operation.copy layout.accumulator)]
+checked declaration: Stochastic.Freivalds.Circuit.dotFold.eq_1
+Stochastic.Freivalds.Circuit.dotFold.eq_1 {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) : Stochastic.Freivalds.Circuit.dotFold layout row [] = []
+checked declaration: Stochastic.Freivalds.Circuit.dotFold.eq_2
+Stochastic.Freivalds.Circuit.dotFold.eq_2 {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (j : Fin N) (tail : List (Fin N)) :
+  Stochastic.Freivalds.Circuit.dotFold layout row (j :: tail) =
+    Stochastic.Freivalds.Circuit.dotStep layout row j ++ Stochastic.Freivalds.Circuit.dotFold layout row tail
+checked declaration: Stochastic.Freivalds.Circuit.dotFold_accumulator
+Stochastic.Freivalds.Circuit.dotFold_accumulator {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row vector : Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R) (prefixSum : Stochastic.Freivalds.FieldWord.Field)
+  (stored : registers[layout.accumulator] = Stochastic.Freivalds.FieldWord.encode prefixSum)
+  (reads : ∀ (i : Fin N), registers[layout.input i] = Stochastic.Freivalds.FieldWord.encode (vector i))
+  (modulus : registers[layout.modulus] = UInt64.ofNat Stochastic.Seed64.prime) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.dotFold layout row indices)
+        registers)[layout.accumulator] =
+    Stochastic.Freivalds.FieldWord.encode (prefixSum + (List.map (fun j => row j * vector j) indices).sum)
+checked declaration: Stochastic.Freivalds.Circuit.dotFold_preserves
+Stochastic.Freivalds.Circuit.dotFold_preserves {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R) (i : Fin R) (ha : i ≠ layout.accumulator) (hc : i ≠ layout.coefficient)
+  (hp : i ≠ layout.product) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.dotFold layout row indices)
+        registers)[i] =
+    registers[i]
+checked declaration: Stochastic.Freivalds.Circuit.dotFold_queries
+Stochastic.Freivalds.Circuit.dotFold_queries {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.dotFold layout row indices).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.dotFold_work
+Stochastic.Freivalds.Circuit.dotFold_work {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.dotFold layout row indices).work = (5 * R + 18) * indices.length
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_1
+Stochastic.Freivalds.Circuit.dotLayout._proof_1 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.scratch 0 ≠ Stochastic.Freivalds.Circuit.scratch 1
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_2
+Stochastic.Freivalds.Circuit.dotLayout._proof_2 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.scratch 0 ≠ Stochastic.Freivalds.Circuit.scratch 2
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_3
+Stochastic.Freivalds.Circuit.dotLayout._proof_3 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.scratch 1 ≠ Stochastic.Freivalds.Circuit.scratch 2
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_4
+Stochastic.Freivalds.Circuit.dotLayout._proof_4 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.scratch 8 ≠ Stochastic.Freivalds.Circuit.scratch 0
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_5
+Stochastic.Freivalds.Circuit.dotLayout._proof_5 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.scratch 8 ≠ Stochastic.Freivalds.Circuit.scratch 1
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_6
+Stochastic.Freivalds.Circuit.dotLayout._proof_6 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.scratch 8 ≠ Stochastic.Freivalds.Circuit.scratch 2
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_7
+Stochastic.Freivalds.Circuit.dotLayout._proof_7 : NeZero (10 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.dotLayout._proof_8
+Stochastic.Freivalds.Circuit.dotLayout._proof_8 (N : ℕ) (inputBank : Fin 4) (i : Fin N) :
+  Stochastic.Freivalds.Circuit.bank inputBank i ≠ Stochastic.Freivalds.Circuit.scratch 0 ∧
+    Stochastic.Freivalds.Circuit.bank inputBank i ≠ Stochastic.Freivalds.Circuit.scratch 1 ∧
+      Stochastic.Freivalds.Circuit.bank inputBank i ≠ Stochastic.Freivalds.Circuit.scratch 2
+checked declaration: Stochastic.Freivalds.Circuit.dotStep.eq_1
+Stochastic.Freivalds.Circuit.dotStep.eq_1 {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (j : Fin N) :
+  Stochastic.Freivalds.Circuit.dotStep layout row j =
+    [(layout.coefficient, Stochastic.WordCircuit.Operation.constant (Stochastic.Freivalds.FieldWord.encode (row j))),
+      (layout.product, Stochastic.WordCircuit.Operation.mul layout.coefficient (layout.input j)),
+      (layout.product, Stochastic.WordCircuit.Operation.mod layout.product layout.modulus),
+      (layout.accumulator, Stochastic.WordCircuit.Operation.add layout.accumulator layout.product),
+      (layout.accumulator, Stochastic.WordCircuit.Operation.mod layout.accumulator layout.modulus)]
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_accumulator
+Stochastic.Freivalds.Circuit.dotStep_accumulator {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row vector : Fin N → Stochastic.Freivalds.FieldWord.Field) (j : Fin N) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R) (prefixSum : Stochastic.Freivalds.FieldWord.Field)
+  (stored : registers[layout.accumulator] = Stochastic.Freivalds.FieldWord.encode prefixSum)
+  (reads : ∀ (i : Fin N), registers[layout.input i] = Stochastic.Freivalds.FieldWord.encode (vector i))
+  (modulus : registers[layout.modulus] = UInt64.ofNat Stochastic.Seed64.prime) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.dotStep layout row j)
+        registers)[layout.accumulator] =
+    Stochastic.Freivalds.FieldWord.encode (prefixSum + row j * vector j)
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_2
+Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_2 {N R : ℕ}
+  (layout : Stochastic.Freivalds.Circuit.DotLayout N R) : ↑layout.accumulator < R
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_4
+Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_4 {N R : ℕ}
+  (layout : Stochastic.Freivalds.Circuit.DotLayout N R) (i : Fin N) : ↑(layout.input i) < R
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_6
+Stochastic.Freivalds.Circuit.dotStep_accumulator._proof_6 {N R : ℕ}
+  (layout : Stochastic.Freivalds.Circuit.DotLayout N R) : ↑layout.modulus < R
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_preserves
+Stochastic.Freivalds.Circuit.dotStep_preserves {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (j : Fin N) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R) (i : Fin R) (ha : i ≠ layout.accumulator) (hc : i ≠ layout.coefficient)
+  (hp : i ≠ layout.product) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.dotStep layout row j) registers)[i] =
+    registers[i]
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_preserves._proof_2
+Stochastic.Freivalds.Circuit.dotStep_preserves._proof_2 {R : ℕ} (i : Fin R) : ↑i < R
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_queries
+Stochastic.Freivalds.Circuit.dotStep_queries {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (j : Fin N) :
+  (Stochastic.Freivalds.Circuit.dotStep layout row j).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.dotStep_work
+Stochastic.Freivalds.Circuit.dotStep_work {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (j : Fin N) :
+  (Stochastic.Freivalds.Circuit.dotStep layout row j).work = 5 * R + 18
+checked declaration: Stochastic.Freivalds.Circuit.dot_output
+Stochastic.Freivalds.Circuit.dot_output {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row vector : Fin N → Stochastic.Freivalds.FieldWord.Field) (output : Fin R) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R)
+  (reads : ∀ (i : Fin N), registers[layout.input i] = Stochastic.Freivalds.FieldWord.encode (vector i))
+  (modulus : registers[layout.modulus] = UInt64.ofNat Stochastic.Seed64.prime) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.dot layout row output)
+        registers)[output] =
+    Stochastic.Freivalds.FieldWord.encode (∑ j, row j * vector j)
+checked declaration: Stochastic.Freivalds.Circuit.dot_preserves
+Stochastic.Freivalds.Circuit.dot_preserves {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (output : Fin R) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R) (i : Fin R) (ha : i ≠ layout.accumulator) (hc : i ≠ layout.coefficient)
+  (hp : i ≠ layout.product) (ho : i ≠ output) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.dot layout row output) registers)[i] =
+    registers[i]
+checked declaration: Stochastic.Freivalds.Circuit.dot_preserves._proof_2
+Stochastic.Freivalds.Circuit.dot_preserves._proof_2 {R : ℕ} (i : Fin R) : ↑i < R
+checked declaration: Stochastic.Freivalds.Circuit.dot_queries
+Stochastic.Freivalds.Circuit.dot_queries {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (output : Fin R) :
+  (Stochastic.Freivalds.Circuit.dot layout row output).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.dot_work
+Stochastic.Freivalds.Circuit.dot_work {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.DotLayout N R)
+  (row : Fin N → Stochastic.Freivalds.FieldWord.Field) (output : Fin R) :
+  (Stochastic.Freivalds.Circuit.dot layout row output).work = (5 * R + 18) * N + 2 * R + 5
+checked declaration: Stochastic.Freivalds.Circuit.extract_admissible
+Stochastic.Freivalds.Circuit.extract_admissible (word : UInt64)
+  (pair : Fin Stochastic.Seed64.prime × Fin Stochastic.Seed64.prime)
+  (extracted : Stochastic.Seed64.extract word = some pair) : Stochastic.Freivalds.Circuit.admissible word
+checked declaration: Stochastic.Freivalds.Circuit.failure.eq_1
+Stochastic.Freivalds.Circuit.failure.eq_1 (output : Option Bool) :
+  Stochastic.Freivalds.Circuit.failure output = decide (output = some true)
+checked declaration: Stochastic.Freivalds.Circuit.finEquiv_toNat
+Stochastic.Freivalds.Circuit.finEquiv_toNat (word : UInt64) : ↑(Stochastic.SplitMix.finEquiv word) = word.toNat
+checked declaration: Stochastic.Freivalds.Circuit.finEquiv_value
+Stochastic.Freivalds.Circuit.finEquiv_value {p : ℕ} [NeZero p] (a : Fin p) : (ZMod.finEquiv p) a = ↑↑a
+checked declaration: Stochastic.Freivalds.Circuit.ideal_failure_bound
+Stochastic.Freivalds.Circuit.ideal_failure_bound {N : ℕ}
+  (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) (wrong : A * B ≠ C) :
+  ((PMF.map (fun source => Stochastic.Freivalds.Circuit.failure (Stochastic.Freivalds.seededCheck A B C source))
+          (Stochastic.EntropyVector.seedProgram N).law)
+        true).toReal ≤
+    (↑Stochastic.Seed64.prime)⁻¹
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode._proof_1
+Stochastic.Freivalds.Circuit.initializeCode._proof_1 : NeZero (10 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode.eq_1
+Stochastic.Freivalds.Circuit.initializeCode.eq_1 (N : ℕ) :
+  Stochastic.Freivalds.Circuit.initializeCode N =
+    [(Stochastic.Freivalds.Circuit.scratch 8,
+        Stochastic.WordCircuit.Operation.constant (UInt64.ofNat Stochastic.Seed64.prime)),
+      (Stochastic.Freivalds.Circuit.scratch 9,
+        Stochastic.WordCircuit.Operation.constant (UInt64.ofNat Stochastic.Seed64.digitSize)),
+      (Stochastic.Freivalds.Circuit.scratch 6, Stochastic.WordCircuit.Operation.constant 1)]
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode_queries
+Stochastic.Freivalds.Circuit.initializeCode_queries (N : ℕ) :
+  (Stochastic.Freivalds.Circuit.initializeCode N).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode_values
+Stochastic.Freivalds.Circuit.initializeCode_values {N : ℕ} (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.initializeCode N)
+          registers)[Stochastic.Freivalds.Circuit.scratch 8] =
+      UInt64.ofNat Stochastic.Seed64.prime ∧
+    (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.initializeCode N)
+            registers)[Stochastic.Freivalds.Circuit.scratch 9] =
+        UInt64.ofNat Stochastic.Seed64.digitSize ∧
+      (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.initializeCode N)
+            registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+        1
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode_values._proof_2
+Stochastic.Freivalds.Circuit.initializeCode_values._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 8) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode_values._proof_4
+Stochastic.Freivalds.Circuit.initializeCode_values._proof_4 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 9) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode_values._proof_6
+Stochastic.Freivalds.Circuit.initializeCode_values._proof_6 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 6) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.initializeCode_work
+Stochastic.Freivalds.Circuit.initializeCode_work (N : ℕ) :
+  (Stochastic.Freivalds.Circuit.initializeCode N).work = 3 * Stochastic.Freivalds.Circuit.registerCount N + 6
+checked declaration: Stochastic.Freivalds.Circuit.matrixCode_output
+Stochastic.Freivalds.Circuit.matrixCode_output {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field)
+  (vector : Fin N → Stochastic.Freivalds.FieldWord.Field) (source : Fin W → UInt64) (registers : Vector UInt64 R)
+  (reads : ∀ (i : Fin N), registers[layout.input i] = Stochastic.Freivalds.FieldWord.encode (vector i))
+  (modulus : registers[layout.modulus] = UInt64.ofNat Stochastic.Seed64.prime) (i : Fin N) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.matrixCode layout matrix)
+        registers)[layout.output i] =
+    Stochastic.Freivalds.FieldWord.encode (∑ j, matrix i j * vector j)
+checked declaration: Stochastic.Freivalds.Circuit.matrixCode_preserves
+Stochastic.Freivalds.Circuit.matrixCode_preserves {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R) (i : Fin R) (ha : i ≠ layout.accumulator) (hc : i ≠ layout.coefficient)
+  (hp : i ≠ layout.product) (outputs : ∀ (j : Fin N), i ≠ layout.output j) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.matrixCode layout matrix)
+        registers)[i] =
+    registers[i]
+checked declaration: Stochastic.Freivalds.Circuit.matrixCode_preserves._proof_2
+Stochastic.Freivalds.Circuit.matrixCode_preserves._proof_2 {R : ℕ} (i : Fin R) : ↑i < R
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold.eq_1
+Stochastic.Freivalds.Circuit.matrixFold.eq_1 {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field) :
+  Stochastic.Freivalds.Circuit.matrixFold layout matrix [] = []
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold.eq_2
+Stochastic.Freivalds.Circuit.matrixFold.eq_2 {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field) (i : Fin N) (tail : List (Fin N)) :
+  Stochastic.Freivalds.Circuit.matrixFold layout matrix (i :: tail) =
+    Stochastic.Freivalds.Circuit.dot layout.toDotLayout (matrix i) (layout.output i) ++
+      Stochastic.Freivalds.Circuit.matrixFold layout matrix tail
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold_outputs
+Stochastic.Freivalds.Circuit.matrixFold_outputs {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field)
+  (vector : Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R)
+  (reads : ∀ (i : Fin N), registers[layout.input i] = Stochastic.Freivalds.FieldWord.encode (vector i))
+  (modulus : registers[layout.modulus] = UInt64.ofNat Stochastic.Seed64.prime) (nodup : indices.Nodup) (i : Fin N) :
+  i ∈ indices →
+    (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.matrixFold layout matrix indices)
+          registers)[layout.output i] =
+      Stochastic.Freivalds.FieldWord.encode (∑ j, matrix i j * vector j)
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_2
+Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_2 {N R : ℕ}
+  (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R) (i : Fin N) : ↑(layout.input i) < R
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_4
+Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_4 {N R : ℕ}
+  (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R) : ↑layout.modulus < R
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_6
+Stochastic.Freivalds.Circuit.matrixFold_outputs._proof_6 {N R : ℕ}
+  (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R) (i : Fin N) : ↑(layout.output i) < R
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold_preserves
+Stochastic.Freivalds.Circuit.matrixFold_preserves {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) (source : Fin W → UInt64)
+  (registers : Vector UInt64 R) (i : Fin R) (ha : i ≠ layout.accumulator) (hc : i ≠ layout.coefficient)
+  (hp : i ≠ layout.product) (outputs : ∀ j ∈ indices, i ≠ layout.output j) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.matrixFold layout matrix indices)
+        registers)[i] =
+    registers[i]
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold_queries
+Stochastic.Freivalds.Circuit.matrixFold_queries {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.matrixFold layout matrix indices).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.matrixFold_work
+Stochastic.Freivalds.Circuit.matrixFold_work {W N R : ℕ} (layout : Stochastic.Freivalds.Circuit.MatrixLayout N R)
+  (matrix : Fin N → Fin N → Stochastic.Freivalds.FieldWord.Field) (indices : List (Fin N)) :
+  (Stochastic.Freivalds.Circuit.matrixFold layout matrix indices).work = ((5 * R + 18) * N + 2 * R + 5) * indices.length
+checked declaration: Stochastic.Freivalds.Circuit.matrixLayout._proof_1
+Stochastic.Freivalds.Circuit.matrixLayout._proof_1 (N : ℕ) (outputBank : Fin 4) (i j : Fin N)
+  (equal : Stochastic.Freivalds.Circuit.bank outputBank i = Stochastic.Freivalds.Circuit.bank outputBank j) : i = j
+checked declaration: Stochastic.Freivalds.Circuit.matrixLayout._proof_2
+Stochastic.Freivalds.Circuit.matrixLayout._proof_2 (N : ℕ) (inputBank outputBank : Fin 4) (i : Fin N) :
+  Stochastic.Freivalds.Circuit.bank outputBank i ≠ (Stochastic.Freivalds.Circuit.dotLayout N inputBank).accumulator ∧
+    Stochastic.Freivalds.Circuit.bank outputBank i ≠ (Stochastic.Freivalds.Circuit.dotLayout N inputBank).coefficient ∧
+      Stochastic.Freivalds.Circuit.bank outputBank i ≠ (Stochastic.Freivalds.Circuit.dotLayout N inputBank).product
+checked declaration: Stochastic.Freivalds.Circuit.matrixLayout._proof_3
+Stochastic.Freivalds.Circuit.matrixLayout._proof_3 (N : ℕ) (outputBank : Fin 4) (i : Fin N) :
+  Stochastic.Freivalds.Circuit.bank outputBank i ≠ Stochastic.Freivalds.Circuit.scratch 8
+checked declaration: Stochastic.Freivalds.Circuit.matrixLayout.congr_simp
+Stochastic.Freivalds.Circuit.matrixLayout.congr_simp (N : ℕ) (inputBank inputBank✝ : Fin 4)
+  (e_inputBank : inputBank = inputBank✝) (outputBank outputBank✝ : Fin 4) (e_outputBank : outputBank = outputBank✝)
+  (different : outputBank ≠ inputBank) :
+  Stochastic.Freivalds.Circuit.matrixLayout N inputBank outputBank different =
+    Stochastic.Freivalds.Circuit.matrixLayout N inputBank✝ outputBank✝ ⋯
+checked declaration: Stochastic.Freivalds.Circuit.mixCode._proof_1
+Stochastic.Freivalds.Circuit.mixCode._proof_1 : NeZero (10 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.mixCode.eq_1
+Stochastic.Freivalds.Circuit.mixCode.eq_1 {N : ℕ} (i : Fin N) :
+  Stochastic.Freivalds.Circuit.mixCode i =
+    [(Stochastic.Freivalds.Circuit.scratch 4, Stochastic.WordCircuit.Operation.input i),
+      (Stochastic.Freivalds.Circuit.scratch 1, Stochastic.WordCircuit.Operation.constant 11400714819323198485),
+      (Stochastic.Freivalds.Circuit.scratch 4,
+        Stochastic.WordCircuit.Operation.add (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 1)),
+      (Stochastic.Freivalds.Circuit.scratch 10, Stochastic.WordCircuit.Operation.constant 30),
+      (Stochastic.Freivalds.Circuit.scratch 5,
+        Stochastic.WordCircuit.Operation.shiftRight (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 10)),
+      (Stochastic.Freivalds.Circuit.scratch 4,
+        Stochastic.WordCircuit.Operation.xor (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 5)),
+      (Stochastic.Freivalds.Circuit.scratch 1, Stochastic.WordCircuit.Operation.constant 13787848793156543929),
+      (Stochastic.Freivalds.Circuit.scratch 4,
+        Stochastic.WordCircuit.Operation.mul (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 1)),
+      (Stochastic.Freivalds.Circuit.scratch 10, Stochastic.WordCircuit.Operation.constant 27),
+      (Stochastic.Freivalds.Circuit.scratch 5,
+        Stochastic.WordCircuit.Operation.shiftRight (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 10)),
+      (Stochastic.Freivalds.Circuit.scratch 4,
+        Stochastic.WordCircuit.Operation.xor (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 5)),
+      (Stochastic.Freivalds.Circuit.scratch 1, Stochastic.WordCircuit.Operation.constant 10723151780598845931),
+      (Stochastic.Freivalds.Circuit.scratch 4,
+        Stochastic.WordCircuit.Operation.mul (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 1)),
+      (Stochastic.Freivalds.Circuit.scratch 10, Stochastic.WordCircuit.Operation.constant 31),
+      (Stochastic.Freivalds.Circuit.scratch 5,
+        Stochastic.WordCircuit.Operation.shiftRight (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 10)),
+      (Stochastic.Freivalds.Circuit.scratch 4,
+        Stochastic.WordCircuit.Operation.xor (Stochastic.Freivalds.Circuit.scratch 4)
+          (Stochastic.Freivalds.Circuit.scratch 5))]
+checked declaration: Stochastic.Freivalds.Circuit.mixCode_output
+Stochastic.Freivalds.Circuit.mixCode_output {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.mixCode i)
+        registers)[Stochastic.Freivalds.Circuit.scratch 4] =
+    Stochastic.Generator.mix (source i + 11400714819323198485)
+checked declaration: Stochastic.Freivalds.Circuit.mixCode_output._proof_2
+Stochastic.Freivalds.Circuit.mixCode_output._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 4) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.mixCode_preserves
+Stochastic.Freivalds.Circuit.mixCode_preserves {N : ℕ} (i : Fin N) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) (coefficient : j ≠ Stochastic.Freivalds.Circuit.scratch 1)
+  (mixed : j ≠ Stochastic.Freivalds.Circuit.scratch 4) (temporary : j ≠ Stochastic.Freivalds.Circuit.scratch 5)
+  (shift : j ≠ Stochastic.Freivalds.Circuit.scratch 10) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.mixCode i) registers)[j] = registers[j]
+checked declaration: Stochastic.Freivalds.Circuit.mixCode_preserves._proof_2
+Stochastic.Freivalds.Circuit.mixCode_preserves._proof_2 {N : ℕ}
+  (j : Fin (Stochastic.Freivalds.Circuit.registerCount N)) : ↑j < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.mixCode_queries
+Stochastic.Freivalds.Circuit.mixCode_queries {N : ℕ} (i : Fin N) : (Stochastic.Freivalds.Circuit.mixCode i).queries = 1
+checked declaration: Stochastic.Freivalds.Circuit.mixCode_work
+Stochastic.Freivalds.Circuit.mixCode_work {N : ℕ} (i : Fin N) :
+  (Stochastic.Freivalds.Circuit.mixCode i).work = 16 * Stochastic.Freivalds.Circuit.registerCount N + 51
+checked declaration: Stochastic.Freivalds.Circuit.mixedWord_eq
+Stochastic.Freivalds.Circuit.mixedWord_eq (word : UInt64) :
+  (Stochastic.SplitMix.outputEquiv 0) word = Stochastic.Freivalds.Circuit.mixedWord word
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode.congr_simp
+Stochastic.Freivalds.Circuit.multiplyCode.congr_simp {N : ℕ}
+  (matrix matrix✝ : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) (e_matrix : matrix = matrix✝)
+  (input input✝ : Fin 4) (e_input : input = input✝) (output output✝ : Fin 4) (e_output : output = output✝)
+  (different : output ≠ input) :
+  Stochastic.Freivalds.Circuit.multiplyCode matrix input output different =
+    Stochastic.Freivalds.Circuit.multiplyCode matrix✝ input✝ output✝ ⋯
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_bank
+Stochastic.Freivalds.Circuit.multiplyCode_bank {N : ℕ} (matrix : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (input output : Fin 4) (different : output ≠ input) (other : Fin 4) (retained : other ≠ output)
+  (source : Fin N → UInt64) (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) (i : Fin N) :
+  (Stochastic.WordCircuit.Sequence.execute source
+        (Stochastic.Freivalds.Circuit.multiplyCode matrix input output different)
+        registers)[Stochastic.Freivalds.Circuit.bank other i] =
+    registers[Stochastic.Freivalds.Circuit.bank other i]
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_output
+Stochastic.Freivalds.Circuit.multiplyCode_output {N : ℕ}
+  (matrix : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) (input output : Fin 4) (different : output ≠ input)
+  (vector : Fin N → Stochastic.Freivalds.FieldWord.Field) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (reads :
+    ∀ (i : Fin N),
+      registers[Stochastic.Freivalds.Circuit.bank input i] = Stochastic.Freivalds.FieldWord.encode (vector i))
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime) (i : Fin N) :
+  (Stochastic.WordCircuit.Sequence.execute source
+        (Stochastic.Freivalds.Circuit.multiplyCode matrix input output different)
+        registers)[Stochastic.Freivalds.Circuit.bank output i] =
+    Stochastic.Freivalds.FieldWord.encode (Matrix.mulVec matrix vector i)
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_output._proof_2
+Stochastic.Freivalds.Circuit.multiplyCode_output._proof_2 {N : ℕ} (input : Fin 4) (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank input i) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_output._proof_4
+Stochastic.Freivalds.Circuit.multiplyCode_output._proof_4 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 8) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_queries
+Stochastic.Freivalds.Circuit.multiplyCode_queries {N : ℕ}
+  (matrix : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) (input output : Fin 4)
+  (different : output ≠ input) : (Stochastic.Freivalds.Circuit.multiplyCode matrix input output different).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_scratch
+Stochastic.Freivalds.Circuit.multiplyCode_scratch {N : ℕ}
+  (matrix : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) (input output : Fin 4) (different : output ≠ input)
+  (k : Fin 11) (ha : k ≠ 0) (hc : k ≠ 1) (hp : k ≠ 2) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) :
+  (Stochastic.WordCircuit.Sequence.execute source
+        (Stochastic.Freivalds.Circuit.multiplyCode matrix input output different)
+        registers)[Stochastic.Freivalds.Circuit.scratch k] =
+    registers[Stochastic.Freivalds.Circuit.scratch k]
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_scratch._proof_2
+Stochastic.Freivalds.Circuit.multiplyCode_scratch._proof_2 {N : ℕ} (k : Fin 11) :
+  ↑(Stochastic.Freivalds.Circuit.scratch k) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.multiplyCode_work
+Stochastic.Freivalds.Circuit.multiplyCode_work {N : ℕ} (matrix : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (input output : Fin 4) (different : output ≠ input) :
+  (Stochastic.Freivalds.Circuit.multiplyCode matrix input output different).work =
+    ((5 * Stochastic.Freivalds.Circuit.registerCount N + 18) * N + 2 * Stochastic.Freivalds.Circuit.registerCount N +
+        5) *
+      N
+checked declaration: Stochastic.Freivalds.Circuit.oracle_cost
+Stochastic.Freivalds.Circuit.oracle_cost {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (horizon : N ≤ Stochastic.WordOracle.domain) :
+  Stochastic.WordOracle.cost (Stochastic.WordOracle.compile horizon (Stochastic.Freivalds.Circuit.compile A B C)) =
+    60 * N ^ 3 + 343 * N ^ 2 + 466 * N + 52
+checked declaration: Stochastic.Freivalds.Circuit.oracle_queries
+Stochastic.Freivalds.Circuit.oracle_queries {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (horizon : N ≤ Stochastic.WordOracle.domain) :
+  Stochastic.WordOracle.queries (Stochastic.WordOracle.compile horizon (Stochastic.Freivalds.Circuit.compile A B C)) = N
+checked declaration: Stochastic.Freivalds.Circuit.prf_failure_bound
+Stochastic.Freivalds.Circuit.prf_failure_bound {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (wrong : A * B ≠ C) (fits : (N + 7) / 8 ≤ 2 ^ 32) (advantage : ℝ)
+  (secure : Stochastic.ChaCha20.BlockPRF.Secure (60 * N ^ 3 + 343 * N ^ 2 + 466 * N + 52) N advantage) :
+  ((PMF.map (fun source => Stochastic.Freivalds.Circuit.failure (Stochastic.Freivalds.seededCheck A B C source))
+          (Stochastic.ChaCha20.law N fits))
+        true).toReal ≤
+    (↑Stochastic.Seed64.prime)⁻¹ + advantage
+checked declaration: Stochastic.Freivalds.Circuit.productsCode._proof_1
+Stochastic.Freivalds.Circuit.productsCode._proof_1 : 1 ≠ 0
+checked declaration: Stochastic.Freivalds.Circuit.productsCode._proof_2
+Stochastic.Freivalds.Circuit.productsCode._proof_2 : 2 ≠ 1
+checked declaration: Stochastic.Freivalds.Circuit.productsCode._proof_3
+Stochastic.Freivalds.Circuit.productsCode._proof_3 : 3 ≠ 0
+checked declaration: Stochastic.Freivalds.Circuit.productsCode._proof_4
+Stochastic.Freivalds.Circuit.productsCode._proof_4 : NeZero (3 + 1)
+checked declaration: Stochastic.Freivalds.Circuit.productsCode.eq_1
+Stochastic.Freivalds.Circuit.productsCode.eq_1 {N : ℕ}
+  (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  Stochastic.Freivalds.Circuit.productsCode A B C =
+    Stochastic.Freivalds.Circuit.multiplyCode B 0 1 Stochastic.Freivalds.Circuit.productsCode._proof_1 ++
+        Stochastic.Freivalds.Circuit.multiplyCode A 1 2 Stochastic.Freivalds.Circuit.productsCode._proof_2 ++
+      Stochastic.Freivalds.Circuit.multiplyCode C 0 3 Stochastic.Freivalds.Circuit.productsCode._proof_3
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_flag
+Stochastic.Freivalds.Circuit.productsCode_flag {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (source : Fin N → UInt64) (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N)) :
+  (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.productsCode A B C)
+        registers)[Stochastic.Freivalds.Circuit.scratch 6] =
+    registers[Stochastic.Freivalds.Circuit.scratch 6]
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_flag._proof_2
+Stochastic.Freivalds.Circuit.productsCode_flag._proof_2 {N : ℕ} :
+  ↑(Stochastic.Freivalds.Circuit.scratch 6) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_queries
+Stochastic.Freivalds.Circuit.productsCode_queries {N : ℕ}
+  (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  (Stochastic.Freivalds.Circuit.productsCode A B C).queries = 0
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_vectors
+Stochastic.Freivalds.Circuit.productsCode_vectors {N : ℕ}
+  (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (vector : Fin N → Stochastic.Freivalds.FieldWord.Field) (source : Fin N → UInt64)
+  (registers : Vector UInt64 (Stochastic.Freivalds.Circuit.registerCount N))
+  (reads :
+    ∀ (i : Fin N), registers[Stochastic.Freivalds.Circuit.bank 0 i] = Stochastic.Freivalds.FieldWord.encode (vector i))
+  (modulus : registers[Stochastic.Freivalds.Circuit.scratch 8] = UInt64.ofNat Stochastic.Seed64.prime) :
+  (∀ (i : Fin N),
+      (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.productsCode A B C)
+            registers)[Stochastic.Freivalds.Circuit.bank 2 i] =
+        Stochastic.Freivalds.FieldWord.encode (Matrix.mulVec A (Matrix.mulVec B vector) i)) ∧
+    ∀ (i : Fin N),
+      (Stochastic.WordCircuit.Sequence.execute source (Stochastic.Freivalds.Circuit.productsCode A B C)
+            registers)[Stochastic.Freivalds.Circuit.bank 3 i] =
+        Stochastic.Freivalds.FieldWord.encode (Matrix.mulVec C vector i)
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_vectors._proof_2
+Stochastic.Freivalds.Circuit.productsCode_vectors._proof_2 {N : ℕ} (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 0 i) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_vectors._proof_4
+Stochastic.Freivalds.Circuit.productsCode_vectors._proof_4 {N : ℕ} (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 2 i) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_vectors._proof_6
+Stochastic.Freivalds.Circuit.productsCode_vectors._proof_6 {N : ℕ} (i : Fin N) :
+  ↑(Stochastic.Freivalds.Circuit.bank 3 i) < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.productsCode_work
+Stochastic.Freivalds.Circuit.productsCode_work {N : ℕ}
+  (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) :
+  (Stochastic.Freivalds.Circuit.productsCode A B C).work =
+    3 *
+        ((5 * Stochastic.Freivalds.Circuit.registerCount N + 18) * N +
+            2 * Stochastic.Freivalds.Circuit.registerCount N +
+          5) *
+      N
+checked declaration: Stochastic.Freivalds.Circuit.radix_toNat
+Stochastic.Freivalds.Circuit.radix_toNat :
+  (UInt64.ofNat Stochastic.Seed64.digitSize).toNat = Stochastic.Seed64.digitSize
+checked declaration: Stochastic.Freivalds.Circuit.registerCount.eq_1
+Stochastic.Freivalds.Circuit.registerCount.eq_1 (N : ℕ) : Stochastic.Freivalds.Circuit.registerCount N = 4 * N + 11
+checked declaration: Stochastic.Freivalds.Circuit.scratch._proof_2
+Stochastic.Freivalds.Circuit.scratch._proof_2 {N : ℕ} (k : Fin 11) :
+  4 * N + ↑k < Stochastic.Freivalds.Circuit.registerCount N
+checked declaration: Stochastic.Freivalds.Circuit.scratch_eq
+Stochastic.Freivalds.Circuit.scratch_eq {N : ℕ} (i j : Fin 11) :
+  Stochastic.Freivalds.Circuit.scratch i = Stochastic.Freivalds.Circuit.scratch j ↔ i = j
+checked declaration: Stochastic.Freivalds.Circuit.scratch_eq._simp_1
+Stochastic.Freivalds.Circuit.scratch_eq._simp_1 {N : ℕ} (i j : Fin 11) :
+  (Stochastic.Freivalds.Circuit.scratch i = Stochastic.Freivalds.Circuit.scratch j) = (i = j)
+checked declaration: Stochastic.Freivalds.Circuit.scratch_ne_bank
+Stochastic.Freivalds.Circuit.scratch_ne_bank {N : ℕ} (b : Fin 4) (i : Fin N) (k : Fin 11) :
+  Stochastic.Freivalds.Circuit.scratch k ≠ Stochastic.Freivalds.Circuit.bank b i
+checked declaration: Stochastic.Freivalds.Circuit.scratch_ne_bank._simp_1
+Stochastic.Freivalds.Circuit.scratch_ne_bank._simp_1 {N : ℕ} (b : Fin 4) (i : Fin N) (k : Fin 11) :
+  (Stochastic.Freivalds.Circuit.scratch k = Stochastic.Freivalds.Circuit.bank b i) = False
+checked declaration: Stochastic.Freivalds.Circuit.scratch_val
+Stochastic.Freivalds.Circuit.scratch_val {N : ℕ} (k : Fin 11) : ↑(Stochastic.Freivalds.Circuit.scratch k) = 4 * N + ↑k
+checked declaration: Stochastic.Freivalds.Circuit.seededCheck_eq
+Stochastic.Freivalds.Circuit.seededCheck_eq {N : ℕ} (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N)
+  (words : Stochastic.EntropyVector.Words N) :
+  Stochastic.Freivalds.seededCheck A B C words =
+    if ∀ (i : Fin N), Stochastic.Freivalds.Circuit.admissible (words i) then
+      some (Stochastic.Freivalds.check A B C (Stochastic.Freivalds.Circuit.decodedVector words))
+    else none
+checked declaration: Stochastic.Freivalds.Circuit.seededCheck_some_true_iff
+Stochastic.Freivalds.Circuit.seededCheck_some_true_iff {N : ℕ}
+  (A B C : Stochastic.Freivalds.MatrixN Stochastic.Seed64.prime N) (words : Stochastic.EntropyVector.Words N) :
+  Stochastic.Freivalds.seededCheck A B C words = some true ↔
+    (∀ (i : Fin N), Stochastic.Freivalds.Circuit.admissible (words i)) ∧
+      Stochastic.Freivalds.check A B C (Stochastic.Freivalds.Circuit.decodedVector words) = true
+checked declaration: Stochastic.Freivalds.Circuit.splitDigits_first
+Stochastic.Freivalds.Circuit.splitDigits_first {α : Type} {size : ℕ} (width : ℕ) (h : size = width * width)
+  (equiv : α ≃ Fin size) (value : α) : ↑((Stochastic.Seed64.splitDigits width h equiv) value).1 = ↑(equiv value) / width
+checked declaration: Stochastic.Freivalds.Circuit.splitDigits_second
+Stochastic.Freivalds.Circuit.splitDigits_second {α : Type} {size : ℕ} (width : ℕ) (h : size = width * width)
+  (equiv : α ≃ Fin size) (value : α) : ↑((Stochastic.Seed64.splitDigits width h equiv) value).2 = ↑(equiv value) % width
+checked declaration: Stochastic.Freivalds.FieldWord.encode.eq_1
+Stochastic.Freivalds.FieldWord.encode.eq_1 (x : Stochastic.Freivalds.FieldWord.Field) :
+  Stochastic.Freivalds.FieldWord.encode x = UInt64.ofNat (ZMod.val x)
+checked declaration: Stochastic.Freivalds.FieldWord.encode_add
+Stochastic.Freivalds.FieldWord.encode_add (x y : Stochastic.Freivalds.FieldWord.Field) :
+  (Stochastic.Freivalds.FieldWord.encode x + Stochastic.Freivalds.FieldWord.encode y) %
+      UInt64.ofNat Stochastic.Seed64.prime =
+    Stochastic.Freivalds.FieldWord.encode (x + y)
+checked declaration: Stochastic.Freivalds.FieldWord.encode_injective
+Stochastic.Freivalds.FieldWord.encode_injective : Function.Injective Stochastic.Freivalds.FieldWord.encode
+checked declaration: Stochastic.Freivalds.FieldWord.encode_mul
+Stochastic.Freivalds.FieldWord.encode_mul (x y : Stochastic.Freivalds.FieldWord.Field) :
+  Stochastic.Freivalds.FieldWord.encode x * Stochastic.Freivalds.FieldWord.encode y %
+      UInt64.ofNat Stochastic.Seed64.prime =
+    Stochastic.Freivalds.FieldWord.encode (x * y)
+checked declaration: Stochastic.Freivalds.FieldWord.encode_nat
+Stochastic.Freivalds.FieldWord.encode_nat (a : ℕ) :
+  UInt64.ofNat (a % Stochastic.Seed64.prime) = Stochastic.Freivalds.FieldWord.encode ↑a
+checked declaration: Stochastic.Freivalds.FieldWord.encode_toNat
+Stochastic.Freivalds.FieldWord.encode_toNat (x : Stochastic.Freivalds.FieldWord.Field) :
+  (Stochastic.Freivalds.FieldWord.encode x).toNat = ZMod.val x
+checked declaration: Stochastic.Freivalds.FieldWord.encode_zero
+Stochastic.Freivalds.FieldWord.encode_zero : Stochastic.Freivalds.FieldWord.encode 0 = 0
+checked declaration: Stochastic.Freivalds.FieldWord.prime_toNat
+Stochastic.Freivalds.FieldWord.prime_toNat : (UInt64.ofNat Stochastic.Seed64.prime).toNat = Stochastic.Seed64.prime
+checked declaration: Stochastic.Freivalds.FieldWord.val_bound
+Stochastic.Freivalds.FieldWord.val_bound (x : Stochastic.Freivalds.FieldWord.Field) : ZMod.val x < 4294967291
+checked declaration: Stochastic.Freivalds.seedVector.eq_1
+Stochastic.Freivalds.seedVector.eq_1 {n : ℕ} (seeds : Stochastic.FieldSeeds.Seeds n) (i : Fin n) :
+  Stochastic.Freivalds.seedVector seeds i = (ZMod.finEquiv Stochastic.Seed64.prime) (seeds i).1
+checked declaration: Stochastic.FreshRounding.Plan.bitsProgram.eq_1
+Stochastic.FreshRounding.Plan.bitsProgram.eq_1 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (x✝ : State) : plan.bitsProgram r 0 x✝ = Stochastic.Program.pure { state := x✝, total := 0, bias := 0 }
+checked declaration: Stochastic.FreshRounding.Plan.bitsProgram.eq_2
+Stochastic.FreshRounding.Plan.bitsProgram.eq_2 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (x✝ : State) (n : ℕ) :
+  plan.bitsProgram r n.succ x✝ =
+    (Stochastic.Program.uniform (2 ^ r) ⋯).bind fun word =>
+      Stochastic.Program.map (Stochastic.FreshRounding.prependBits r (plan.cell x✝) word)
+        (plan.bitsProgram r n (plan.update x✝ ((plan.cell x✝).runtimeBits r word)))
+checked declaration: Stochastic.FreshRounding.Plan.centered_mean
+Stochastic.FreshRounding.Plan.centered_mean {State : Type} (plan : Stochastic.FreshRounding.Plan State) (n : ℕ)
+  (initial : State) : (plan.program n initial).expect Stochastic.FreshRounding.Result.centered = 0
+checked declaration: Stochastic.FreshRounding.Plan.centered_meanBits
+Stochastic.FreshRounding.Plan.centered_meanBits {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r n : ℕ)
+  (initial : State) : (plan.bitsProgram r n initial).expect Stochastic.FreshRounding.Result.centered = 0
+checked declaration: Stochastic.FreshRounding.Plan.centered_mgfBits
+Stochastic.FreshRounding.Plan.centered_mgfBits {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (G : ℝ) (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State)
+  (θ : ℝ) :
+  ((plan.bitsProgram r n initial).expect fun result => Real.exp (θ * result.centered)) ≤
+    Real.exp (↑n * G ^ 2 * θ ^ 2 / 8)
+checked declaration: Stochastic.FreshRounding.Plan.centered_mse
+Stochastic.FreshRounding.Plan.centered_mse {State : Type} (plan : Stochastic.FreshRounding.Plan State) (G : ℝ)
+  (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State) :
+  ((plan.program n initial).expect fun result => result.centered ^ 2) ≤ ↑n * G ^ 2
+checked declaration: Stochastic.FreshRounding.Plan.centered_mseBits
+Stochastic.FreshRounding.Plan.centered_mseBits {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (G : ℝ) (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State) :
+  ((plan.bitsProgram r n initial).expect fun result => result.centered ^ 2) ≤ ↑n * G ^ 2 / 4
+checked declaration: Stochastic.FreshRounding.Plan.mk.inj
+Stochastic.FreshRounding.Plan.mk.inj {State : Type}
+  {cell : State → Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64}
+  {update : State → Float → State}
+  {cell✝ : State → Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64}
+  {update✝ : State → Float → State} :
+  { cell := cell, update := update } = { cell := cell✝, update := update✝ } → cell = cell✝ ∧ update = update✝
+checked declaration: Stochastic.FreshRounding.Plan.mk.injEq
+Stochastic.FreshRounding.Plan.mk.injEq {State : Type}
+  (cell : State → Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64)
+  (update : State → Float → State)
+  (cell✝ : State → Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64)
+  (update✝ : State → Float → State) :
+  ({ cell := cell, update := update } = { cell := cell✝, update := update✝ }) = (cell = cell✝ ∧ update = update✝)
+checked declaration: Stochastic.FreshRounding.Plan.mk.sizeOf_spec
+Stochastic.FreshRounding.Plan.mk.sizeOf_spec {State : Type} [SizeOf State]
+  (cell : State → Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64)
+  (update : State → Float → State) : sizeOf { cell := cell, update := update } = 1
+checked declaration: Stochastic.FreshRounding.Plan.program.eq_1
+Stochastic.FreshRounding.Plan.program.eq_1 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (x✝ : State) :
+  plan.program 0 x✝ = Stochastic.Program.pure { state := x✝, total := 0, bias := 0 }
+checked declaration: Stochastic.FreshRounding.Plan.program.eq_2
+Stochastic.FreshRounding.Plan.program.eq_2 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (x✝ : State)
+  (n : ℕ) :
+  plan.program n.succ x✝ =
+    Stochastic.BinaryMoments.wordProgram.bind fun word =>
+      Stochastic.Program.map (Stochastic.FreshRounding.prepend (plan.cell x✝) word)
+        (plan.program n (plan.update x✝ ((plan.cell x✝).runtime word)))
+checked declaration: Stochastic.FreshRounding.Plan.run._proof_1
+Stochastic.FreshRounding.Plan.run._proof_1 (n : ℕ) : NeZero (n + 1)
+checked declaration: Stochastic.FreshRounding.Plan.run.eq_1
+Stochastic.FreshRounding.Plan.run.eq_1 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (x✝ : State)
+  (x_3 : Fin 0 → Fin Stochastic.BinaryGenerator.cardinal) : plan.run 0 x✝ x_3 = { state := x✝, total := 0, bias := 0 }
+checked declaration: Stochastic.FreshRounding.Plan.run.eq_2
+Stochastic.FreshRounding.Plan.run.eq_2 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (x✝ : State) (n : ℕ)
+  (source : Fin (n + 1) → Fin Stochastic.BinaryGenerator.cardinal) :
+  plan.run n.succ x✝ source =
+    Stochastic.FreshRounding.prepend (plan.cell x✝) (source 0)
+      (plan.run n (plan.update x✝ ((plan.cell x✝).runtime (source 0))) (Fin.tail source))
+checked declaration: Stochastic.FreshRounding.Plan.runBits._proof_1
+Stochastic.FreshRounding.Plan.runBits._proof_1 (n : ℕ) : NeZero (n + 1)
+checked declaration: Stochastic.FreshRounding.Plan.runBits.eq_1
+Stochastic.FreshRounding.Plan.runBits.eq_1 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (x✝ : State) (x_3 : Fin 0 → Fin (2 ^ r)) : plan.runBits r 0 x✝ x_3 = { state := x✝, total := 0, bias := 0 }
+checked declaration: Stochastic.FreshRounding.Plan.runBits.eq_2
+Stochastic.FreshRounding.Plan.runBits.eq_2 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (x✝ : State) (n : ℕ) (source : Fin (n + 1) → Fin (2 ^ r)) :
+  plan.runBits r n.succ x✝ source =
+    Stochastic.FreshRounding.prependBits r (plan.cell x✝) (source 0)
+      (plan.runBits r n (plan.update x✝ ((plan.cell x✝).runtimeBits r (source 0))) (Fin.tail source))
+checked declaration: Stochastic.FreshRounding.Plan.runBits_32
+Stochastic.FreshRounding.Plan.runBits_32 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (n : ℕ)
+  (initial : State) (source : Fin n → Fin Stochastic.BinaryGenerator.cardinal) :
+  plan.runBits 32 n initial source = plan.run n initial source
+checked declaration: Stochastic.FreshRounding.Plan.runBits_bias_bound
+Stochastic.FreshRounding.Plan.runBits_bias_bound {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (G : ℝ) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State)
+  (source : Fin n → Fin (2 ^ r)) : |↑(plan.runBits r n initial source).bias| ≤ ↑n * G / 2 ^ r
+checked declaration: Stochastic.FreshRounding.Plan.runBits_error_exponential
+Stochastic.FreshRounding.Plan.runBits_error_exponential {State : Type} (plan : Stochastic.FreshRounding.Plan State)
+  (r : ℕ) (G : ℝ) (positiveGap : 0 < G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ)
+  (positiveSteps : 0 < n) (initial : State) (t : ℝ) (positive : 0 < t) :
+  (Stochastic.Program.iid n (Stochastic.Program.uniform (2 ^ r) ⋯)).law.toMeasure.real
+      {source | t + ↑n * G / 2 ^ r ≤ |↑(plan.runBits r n initial source).total|} ≤
+    2 * Real.exp (-2 * t ^ 2 / (↑n * G ^ 2))
+checked declaration: Stochastic.FreshRounding.Plan.runBits_error_probability
+Stochastic.FreshRounding.Plan.runBits_error_probability {State : Type} (plan : Stochastic.FreshRounding.Plan State)
+  (r : ℕ) (G : ℝ) (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State)
+  (t : ℝ) (positive : 0 < t) :
+  (Stochastic.Program.iid n (Stochastic.Program.uniform (2 ^ r) ⋯)).law.toMeasure.real
+      {source | t + ↑n * G / 2 ^ r ≤ |↑(plan.runBits r n initial source).total|} ≤
+    ↑n * G ^ 2 / (4 * t ^ 2)
+checked declaration: Stochastic.FreshRounding.Plan.runBits_program
+Stochastic.FreshRounding.Plan.runBits_program {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r n : ℕ)
+  (initial : State) :
+  Stochastic.Program.map (plan.runBits r n initial) (Stochastic.Program.iid n (Stochastic.Program.uniform (2 ^ r) ⋯)) =
+    plan.bitsProgram r n initial
+checked declaration: Stochastic.FreshRounding.Plan.runBits_subgaussian
+Stochastic.FreshRounding.Plan.runBits_subgaussian {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (G : ℝ) (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State) :
+  ProbabilityTheory.HasSubgaussianMGF (fun source => (plan.runBits r n initial source).centered) ⟨↑n * G ^ 2 / 4, ⋯⟩
+    (Stochastic.Program.iid n (Stochastic.Program.uniform (2 ^ r) ⋯)).law.toMeasure
+checked declaration: Stochastic.FreshRounding.Plan.runBits_subgaussian._proof_1
+Stochastic.FreshRounding.Plan.runBits_subgaussian._proof_1 (G : ℝ) (n : ℕ) : 0 ≤ ↑n * G ^ 2 / 4
+checked declaration: Stochastic.FreshRounding.Plan.runWords.eq_1
+Stochastic.FreshRounding.Plan.runWords.eq_1 {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (width : r ≤ 64) (n : ℕ) (initial : State) (source : Stochastic.EntropyVector.Words n) :
+  plan.runWords r width n initial source =
+    plan.runBits r n initial fun i => Stochastic.FreshRounding.wordTicket r width (source i)
+checked declaration: Stochastic.FreshRounding.Plan.runWords_error_exponential
+Stochastic.FreshRounding.Plan.runWords_error_exponential {State : Type} (plan : Stochastic.FreshRounding.Plan State)
+  (r : ℕ) (width : r ≤ 64) (G : ℝ) (positiveGap : 0 < G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ)
+  (positiveSteps : 0 < n) (initial : State) (t : ℝ) (positive : 0 < t) :
+  (Stochastic.EntropyVector.seedProgram n).law.toMeasure.real
+      {source | t + ↑n * G / 2 ^ r ≤ |↑(plan.runWords r width n initial source).total|} ≤
+    2 * Real.exp (-2 * t ^ 2 / (↑n * G ^ 2))
+checked declaration: Stochastic.FreshRounding.Plan.runWords_error_probability
+Stochastic.FreshRounding.Plan.runWords_error_probability {State : Type} (plan : Stochastic.FreshRounding.Plan State)
+  (r : ℕ) (width : r ≤ 64) (G : ℝ) (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ)
+  (initial : State) (t : ℝ) (positive : 0 < t) :
+  (Stochastic.EntropyVector.seedProgram n).law.toMeasure.real
+      {source | t + ↑n * G / 2 ^ r ≤ |↑(plan.runWords r width n initial source).total|} ≤
+    ↑n * G ^ 2 / (4 * t ^ 2)
+checked declaration: Stochastic.FreshRounding.Plan.runWords_law
+Stochastic.FreshRounding.Plan.runWords_law {State : Type} (plan : Stochastic.FreshRounding.Plan State) (r : ℕ)
+  (width : r ≤ 64) (n : ℕ) (initial : State) :
+  PMF.map (plan.runWords r width n initial) (Stochastic.EntropyVector.seedProgram n).law =
+    (plan.bitsProgram r n initial).law
+checked declaration: Stochastic.FreshRounding.Plan.run_bias_bound
+Stochastic.FreshRounding.Plan.run_bias_bound {State : Type} (plan : Stochastic.FreshRounding.Plan State) (G : ℝ)
+  (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State)
+  (source : Fin n → Fin Stochastic.BinaryGenerator.cardinal) :
+  |↑(plan.run n initial source).bias| ≤ ↑n * G / ↑Stochastic.BinaryGenerator.cardinal
+checked declaration: Stochastic.FreshRounding.Plan.run_centered_mse
+Stochastic.FreshRounding.Plan.run_centered_mse {State : Type} (plan : Stochastic.FreshRounding.Plan State) (G : ℝ)
+  (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State) :
+  ((Stochastic.Program.iid n Stochastic.BinaryMoments.wordProgram).expect fun source =>
+      (plan.run n initial source).centered ^ 2) ≤
+    ↑n * G ^ 2
+checked declaration: Stochastic.FreshRounding.Plan.run_error_probability
+Stochastic.FreshRounding.Plan.run_error_probability {State : Type} (plan : Stochastic.FreshRounding.Plan State) (G : ℝ)
+  (nonnegative : 0 ≤ G) (gap : ∀ (state : State), ↑(plan.cell state).gap ≤ G) (n : ℕ) (initial : State) (t : ℝ)
+  (positive : 0 < t) :
+  (Stochastic.Program.iid n Stochastic.BinaryMoments.wordProgram).law.toMeasure.real
+      {source | t + ↑n * G / ↑Stochastic.BinaryGenerator.cardinal ≤ |↑(plan.run n initial source).total|} ≤
+    ↑n * G ^ 2 / t ^ 2
+checked declaration: Stochastic.FreshRounding.Plan.run_program
+Stochastic.FreshRounding.Plan.run_program {State : Type} (plan : Stochastic.FreshRounding.Plan State) (n : ℕ)
+  (initial : State) :
+  Stochastic.Program.map (plan.run n initial) (Stochastic.Program.iid n Stochastic.BinaryMoments.wordProgram) =
+    plan.program n initial
+checked declaration: Stochastic.FreshRounding.Result.centered.eq_1
+Stochastic.FreshRounding.Result.centered.eq_1 {State : Type} (result : Stochastic.FreshRounding.Result State) :
+  result.centered = ↑(result.total - result.bias)
+checked declaration: Stochastic.FreshRounding.Result.mk.inj
+Stochastic.FreshRounding.Result.mk.inj {State : Type} {state : State} {total bias : ℚ} {state✝ : State}
+  {total✝ bias✝ : ℚ} :
+  { state := state, total := total, bias := bias } = { state := state✝, total := total✝, bias := bias✝ } →
+    state = state✝ ∧ total = total✝ ∧ bias = bias✝
+checked declaration: Stochastic.FreshRounding.Result.mk.injEq
+Stochastic.FreshRounding.Result.mk.injEq {State : Type} (state : State) (total bias : ℚ) (state✝ : State)
+  (total✝ bias✝ : ℚ) :
+  ({ state := state, total := total, bias := bias } = { state := state✝, total := total✝, bias := bias✝ }) =
+    (state = state✝ ∧ total = total✝ ∧ bias = bias✝)
+checked declaration: Stochastic.FreshRounding.Result.mk.sizeOf_spec
+Stochastic.FreshRounding.Result.mk.sizeOf_spec {State : Type} [SizeOf State] (state : State) (total bias : ℚ) :
+  sizeOf { state := state, total := total, bias := bias } = 1 + sizeOf state + sizeOf total + sizeOf bias
+checked declaration: Stochastic.FreshRounding.localCentered.eq_1
+Stochastic.FreshRounding.localCentered.eq_1
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64)
+  (word : Fin Stochastic.BinaryGenerator.cardinal) :
+  Stochastic.FreshRounding.localCentered cell word = ↑(cell.value word - cell.input) - ↑cell.drift
+checked declaration: Stochastic.FreshRounding.localCenteredBits.eq_1
+Stochastic.FreshRounding.localCenteredBits.eq_1 (r : ℕ)
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) (word : Fin (2 ^ r)) :
+  Stochastic.FreshRounding.localCenteredBits r cell word = ↑(cell.valueBits r word - cell.input) - ↑(cell.driftBits r)
+checked declaration: Stochastic.FreshRounding.local_mean
+Stochastic.FreshRounding.local_mean
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) :
+  Stochastic.BinaryMoments.wordProgram.expect (Stochastic.FreshRounding.localCentered cell) = 0
+checked declaration: Stochastic.FreshRounding.local_meanBits
+Stochastic.FreshRounding.local_meanBits (r : ℕ)
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) :
+  (Stochastic.Program.uniform (2 ^ r) ⋯).expect (Stochastic.FreshRounding.localCenteredBits r cell) = 0
+checked declaration: Stochastic.FreshRounding.local_meanBits._proof_1
+Stochastic.FreshRounding.local_meanBits._proof_1 (r : ℕ) : 0 < 2 ^ r
+checked declaration: Stochastic.FreshRounding.local_mgfBits
+Stochastic.FreshRounding.local_mgfBits (r : ℕ)
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) (θ : ℝ) :
+  ((Stochastic.Program.uniform (2 ^ r) ⋯).expect fun word =>
+      Real.exp (θ * Stochastic.FreshRounding.localCenteredBits r cell word)) ≤
+    Real.exp (↑cell.gap ^ 2 * θ ^ 2 / 8)
+checked declaration: Stochastic.FreshRounding.local_mgfBits._proof_1
+Stochastic.FreshRounding.local_mgfBits._proof_1 (r : ℕ) : 0 < 2 ^ r
+checked declaration: Stochastic.FreshRounding.local_mse
+Stochastic.FreshRounding.local_mse
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) :
+  (Stochastic.BinaryMoments.wordProgram.expect fun word => Stochastic.FreshRounding.localCentered cell word ^ 2) ≤
+    ↑cell.gap ^ 2
+checked declaration: Stochastic.FreshRounding.local_mseBits
+Stochastic.FreshRounding.local_mseBits (r : ℕ)
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) :
+  ((Stochastic.Program.uniform (2 ^ r) ⋯).expect fun word =>
+      Stochastic.FreshRounding.localCenteredBits r cell word ^ 2) ≤
+    ↑cell.gap ^ 2 / 4
+checked declaration: Stochastic.FreshRounding.local_mseBits_eq
+Stochastic.FreshRounding.local_mseBits_eq (r : ℕ)
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) :
+  ((Stochastic.Program.uniform (2 ^ r) ⋯).expect fun word =>
+      Stochastic.FreshRounding.localCenteredBits r cell word ^ 2) =
+    ↑cell.gap ^ 2 * ↑(cell.roundProbabilityBits r) * (1 - ↑(cell.roundProbabilityBits r))
+checked declaration: Stochastic.FreshRounding.prepend.eq_1
+Stochastic.FreshRounding.prepend.eq_1 {State : Type}
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64)
+  (word : Fin Stochastic.BinaryGenerator.cardinal) (rest : Stochastic.FreshRounding.Result State) :
+  Stochastic.FreshRounding.prepend cell word rest =
+    { state := rest.state, total := cell.value word - cell.input + rest.total, bias := cell.drift + rest.bias }
+checked declaration: Stochastic.FreshRounding.prependBits.eq_1
+Stochastic.FreshRounding.prependBits.eq_1 (r : ℕ) {State : Type}
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) (word : Fin (2 ^ r))
+  (rest : Stochastic.FreshRounding.Result State) :
+  Stochastic.FreshRounding.prependBits r cell word rest =
+    { state := rest.state, total := cell.valueBits r word - cell.input + rest.total,
+      bias := cell.driftBits r + rest.bias }
+checked declaration: Stochastic.FreshRounding.prependBits_32
+Stochastic.FreshRounding.prependBits_32 {State : Type}
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64)
+  (word : Fin Stochastic.BinaryGenerator.cardinal) (rest : Stochastic.FreshRounding.Result State) :
+  Stochastic.FreshRounding.prependBits 32 cell word rest = Stochastic.FreshRounding.prepend cell word rest
+checked declaration: Stochastic.FreshRounding.prependBits_centered
+Stochastic.FreshRounding.prependBits_centered (r : ℕ) {State : Type}
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) (word : Fin (2 ^ r))
+  (rest : Stochastic.FreshRounding.Result State) :
+  (Stochastic.FreshRounding.prependBits r cell word rest).centered =
+    Stochastic.FreshRounding.localCenteredBits r cell word + rest.centered
+checked declaration: Stochastic.FreshRounding.prepend_centered
+Stochastic.FreshRounding.prepend_centered {State : Type}
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64)
+  (word : Fin Stochastic.BinaryGenerator.cardinal) (rest : Stochastic.FreshRounding.Result State) :
+  (Stochastic.FreshRounding.prepend cell word rest).centered =
+    Stochastic.FreshRounding.localCentered cell word + rest.centered
+checked declaration: Stochastic.FreshRounding.wordTicket.congr_simp
+Stochastic.FreshRounding.wordTicket.congr_simp (r : ℕ) (width : r ≤ 64) (word word✝ : UInt64) (e_word : word = word✝) :
+  Stochastic.FreshRounding.wordTicket r width word = Stochastic.FreshRounding.wordTicket r width word✝
+checked declaration: Stochastic.FreshRounding.wordTicket_law
+Stochastic.FreshRounding.wordTicket_law (r : ℕ) (width : r ≤ 64) :
+  PMF.map (Stochastic.FreshRounding.wordTicket r width) Stochastic.SplitMix.seedProgram.law =
+    (Stochastic.Program.uniform (2 ^ r) ⋯).law
+checked declaration: Stochastic.FreshRounding.wordTicket_law._proof_1
+Stochastic.FreshRounding.wordTicket_law._proof_1 (r : ℕ) : 0 < 2 ^ r
+checked declaration: Stochastic.FreshRounding.wordTickets_law
+Stochastic.FreshRounding.wordTickets_law (r : ℕ) (width : r ≤ 64) (n : ℕ) :
+  PMF.map (fun words i => Stochastic.FreshRounding.wordTicket r width (words i))
+      (Stochastic.EntropyVector.seedProgram n).law =
+    (Stochastic.Program.iid n (Stochastic.Program.uniform (2 ^ r) ⋯)).law
+checked declaration: Stochastic.FreshRounding.word_countable
+Stochastic.FreshRounding.word_countable : Countable UInt64
+checked declaration: Stochastic.Generator.mix.eq_1
+Stochastic.Generator.mix.eq_1 (state : UInt64) :
+  Stochastic.Generator.mix state =
+    ((state ^^^ state >>> 30) * 13787848793156543929 ^^^ ((state ^^^ state >>> 30) * 13787848793156543929) >>> 27) *
+        10723151780598845931 ^^^
+      (((state ^^^ state >>> 30) * 13787848793156543929 ^^^ ((state ^^^ state >>> 30) * 13787848793156543929) >>> 27) *
+          10723151780598845931) >>>
+        31
+checked declaration: Stochastic.IntegerTailMoment.majorant._proof_1
+Stochastic.IntegerTailMoment.majorant._proof_1 : (1 + 1).AtLeastTwo
+checked declaration: Stochastic.IntegerTailMoment.majorant.eq_1
+Stochastic.IntegerTailMoment.majorant.eq_1 (B : ℕ) (x : ℝ) :
+  Stochastic.IntegerTailMoment.majorant B x = ∑ k ∈ Finset.range B, if ↑k < x then 2 * ↑k + 1 else 0
+checked declaration: Stochastic.IntegerTailMoment.majorant_nonnegative
+Stochastic.IntegerTailMoment.majorant_nonnegative (B : ℕ) (x : ℝ) : 0 ≤ Stochastic.IntegerTailMoment.majorant B x
+checked declaration: Stochastic.IntegerTailMoment.program_second_moment_le
+Stochastic.IntegerTailMoment.program_second_moment_le.{u_1} {Ω : Type u_1} [MeasurableSpace Ω]
+  [MeasurableSingletonClass Ω] (program : Stochastic.Program Ω) (B : ℕ) (X : Ω → ℝ) (measurable : Measurable X)
+  (nonnegative : ∀ (value : Ω), 0 ≤ X value) (bounded : ∀ (value : Ω), X value ≤ ↑B) :
+  (program.expect fun value => X value ^ 2) ≤
+    ∑ k ∈ Finset.range B, (2 * ↑k + 1) * program.law.toMeasure.real {value | ↑k < X value}
+checked declaration: Stochastic.IntegerTailMoment.squared_le_majorant
+Stochastic.IntegerTailMoment.squared_le_majorant (B : ℕ) (x : ℝ) (nonnegative : 0 ≤ x) (bounded : x ≤ ↑B) :
+  x ^ 2 ≤ Stochastic.IntegerTailMoment.majorant B x
+checked declaration: Stochastic.IntegerTailMoment.sum_odds
+Stochastic.IntegerTailMoment.sum_odds (B : ℕ) : ∑ k ∈ Finset.range B, (2 * ↑k + 1) = ↑B ^ 2
+checked declaration: Stochastic.LimitedProduct.independent_pullback
+Stochastic.LimitedProduct.independent_pullback.{u_1, u_2, u_3, u_4} {Ω : Type u_1} {Ω' : Type u_2} {ι : Type u_3}
+  {α : Type u_4} [Fintype ι] [MeasurableSpace Ω] [MeasurableSpace Ω'] [MeasurableSpace α] {μ : MeasureTheory.Measure Ω'}
+  {ν : MeasureTheory.Measure Ω} (X : ι → Ω → α) (mX : ∀ (i : ι), Measurable (X i)) (g : Ω' → Ω) (mg : Measurable g)
+  (law : MeasureTheory.Measure.map g μ = ν) (independent : ProbabilityTheory.iIndepFun X ν) :
+  ProbabilityTheory.iIndepFun (fun i ω => X i (g ω)) μ
+checked declaration: Stochastic.LimitedProduct.limited_sigma
+Stochastic.LimitedProduct.limited_sigma.{u_1, u_2, u_3, u_4} {ι : Type u_1} {α : Type u_2} {Ω : ι → Type u_3}
+  {κ : ι → Type u_4} [MeasurableSpace α] [(i : ι) → MeasurableSpace (Ω i)] (μ : (i : ι) → MeasureTheory.Measure (Ω i))
+  [∀ (i : ι), MeasureTheory.IsProbabilityMeasure (μ i)] (X : (i : ι) → κ i → Ω i → α)
+  (mX : ∀ (i : ι) (j : κ i), Measurable (X i j)) (k : ℕ)
+  (limited : ∀ (i : ι), Stochastic.LimitedIndependent k (X i) (μ i)) :
+  Stochastic.LimitedIndependent k (fun site ω => X site.fst site.snd (ω site.fst)) (MeasureTheory.Measure.infinitePi μ)
+checked declaration: Stochastic.Privacy.BoundedQuery.clip_le_one
+Stochastic.Privacy.BoundedQuery.clip_le_one (x : ℚ) : Stochastic.Privacy.BoundedQuery.clip x ≤ 1
+checked declaration: Stochastic.Privacy.BoundedQuery.clip_nonnegative
+Stochastic.Privacy.BoundedQuery.clip_nonnegative (x : ℚ) : 0 ≤ Stochastic.Privacy.BoundedQuery.clip x
+checked declaration: Stochastic.Privacy.BoundedQuery.mean_binary64_privacy
+Stochastic.Privacy.BoundedQuery.mean_binary64_privacy {n : ℕ} (positive : 0 < n) (left right : Fin n → ℚ)
+  (adjacent : Stochastic.Privacy.BoundedQuery.Adjacent left right) (b : Stochastic.PositiveParameter) (s : Set Float) :
+  (Stochastic.LocationScaleQuantile.totalProgram Stochastic.LocationScaleQuantile.Family.laplace
+            { location := Stochastic.Privacy.BoundedQuery.mean left, scale := b }).law.toMeasure
+      s ≤
+    ENNReal.ofReal (Real.exp (1 / ↑n / ↑b.value)) *
+        (Stochastic.LocationScaleQuantile.totalProgram Stochastic.LocationScaleQuantile.Family.laplace
+                { location := Stochastic.Privacy.BoundedQuery.mean right, scale := b }).law.toMeasure
+          s +
+      (1 + ENNReal.ofReal (Real.exp (1 / ↑n / ↑b.value))) * ENNReal.ofReal (1 / 2 ^ 128)
+checked declaration: Stochastic.Privacy.BoundedQuery.mean_sensitivity
+Stochastic.Privacy.BoundedQuery.mean_sensitivity {n : ℕ} (positive : 0 < n) (left right : Fin n → ℚ)
+  (adjacent : Stochastic.Privacy.BoundedQuery.Adjacent left right) :
+  |Stochastic.Privacy.BoundedQuery.mean left - Stochastic.Privacy.BoundedQuery.mean right| ≤ 1 / ↑n
+checked declaration: Stochastic.Privacy.BoundedQuery.sum_difference
+Stochastic.Privacy.BoundedQuery.sum_difference {n : ℕ} (left right : Fin n → ℚ) (i : Fin n)
+  (same : ∀ (j : Fin n), j ≠ i → left j = right j) :
+  Stochastic.Privacy.BoundedQuery.sum left - Stochastic.Privacy.BoundedQuery.sum right =
+    Stochastic.Privacy.BoundedQuery.clip (left i) - Stochastic.Privacy.BoundedQuery.clip (right i)
+checked declaration: Stochastic.Privacy.BoundedQuery.sum_sensitivity
+Stochastic.Privacy.BoundedQuery.sum_sensitivity {n : ℕ} (left right : Fin n → ℚ)
+  (adjacent : Stochastic.Privacy.BoundedQuery.Adjacent left right) :
+  |Stochastic.Privacy.BoundedQuery.sum left - Stochastic.Privacy.BoundedQuery.sum right| ≤ 1
+checked declaration: Stochastic.Privacy.Gaussian.absolute_tail
+Stochastic.Privacy.Gaussian.absolute_tail (q : ℝ) (v : NNReal) (positive : 0 < ↑v) (radius : ℝ)
+  (nonnegative : 0 ≤ radius) :
+  (ProbabilityTheory.gaussianReal q v) {x | radius < |x - q|} ≤ 2 * ENNReal.ofReal (Real.exp (-radius ^ 2 / (2 * ↑v)))
+checked declaration: Stochastic.Privacy.Gaussian.binary64_bound
+Stochastic.Privacy.Gaussian.binary64_bound (q q' : ℚ) (scale : Stochastic.PositiveParameter) (sensitivity radius : ℝ)
+  (sensitivity_nonnegative : 0 ≤ sensitivity) (radius_nonnegative : 0 ≤ radius) (adjacent : |↑q - ↑q'| ≤ sensitivity)
+  (event : Set Float) :
+  (Stochastic.LocationScaleQuantile.totalProgram Stochastic.LocationScaleQuantile.Family.gaussian
+            { location := q, scale := scale }).law.toMeasure
+      event ≤
+    ENNReal.ofReal
+          (Real.exp
+            (Stochastic.Privacy.Gaussian.epsilon sensitivity radius ↑(Stochastic.Privacy.Gaussian.variance scale))) *
+        (Stochastic.LocationScaleQuantile.totalProgram Stochastic.LocationScaleQuantile.Family.gaussian
+                { location := q', scale := scale }).law.toMeasure
+          event +
+      (Stochastic.Privacy.Gaussian.tailError radius ↑(Stochastic.Privacy.Gaussian.variance scale) +
+        (1 +
+            ENNReal.ofReal
+              (Real.exp
+                (Stochastic.Privacy.Gaussian.epsilon sensitivity radius
+                  ↑(Stochastic.Privacy.Gaussian.variance scale)))) *
+          ENNReal.ofReal (1 / 2 ^ 128))
+checked declaration: Stochastic.Privacy.Gaussian.density_bound
+Stochastic.Privacy.Gaussian.density_bound (q q' : ℝ) (v : NNReal) (positive : 0 < ↑v) (sensitivity radius : ℝ)
+  (sensitivity_nonnegative : 0 ≤ sensitivity) (radius_nonnegative : 0 ≤ radius) (adjacent : |q - q'| ≤ sensitivity)
+  (x : ℝ) (inside : |x - q| ≤ radius) :
+  ProbabilityTheory.gaussianPDF q v x ≤
+    ENNReal.ofReal (Real.exp (Stochastic.Privacy.Gaussian.epsilon sensitivity radius ↑v)) *
+      ProbabilityTheory.gaussianPDF q' v x
+checked declaration: Stochastic.Privacy.Gaussian.epsilon._proof_1
+Stochastic.Privacy.Gaussian.epsilon._proof_1 : (1 + 1).AtLeastTwo
+checked declaration: Stochastic.Privacy.Gaussian.lower_tail
+Stochastic.Privacy.Gaussian.lower_tail (q : ℝ) (v : NNReal) (positive : 0 < ↑v) (radius : ℝ)
+  (nonnegative : 0 ≤ radius) :
+  (ProbabilityTheory.gaussianReal q v) {x | x ≤ q - radius} ≤ ENNReal.ofReal (Real.exp (-radius ^ 2 / (2 * ↑v)))
+checked declaration: Stochastic.Privacy.Gaussian.measure_bound
+Stochastic.Privacy.Gaussian.measure_bound (q q' : ℚ) (scale : Stochastic.PositiveParameter) (sensitivity radius : ℝ)
+  (sensitivity_nonnegative : 0 ≤ sensitivity) (radius_nonnegative : 0 ≤ radius) (adjacent : |↑q - ↑q'| ≤ sensitivity)
+  (event : Set ℝ) (measurable : MeasurableSet event) :
+  (Stochastic.LocationScaleQuantile.measure Stochastic.LocationScaleQuantile.Family.gaussian
+        { location := q, scale := scale })
+      event ≤
+    ENNReal.ofReal
+          (Real.exp
+            (Stochastic.Privacy.Gaussian.epsilon sensitivity radius ↑(Stochastic.Privacy.Gaussian.variance scale))) *
+        (Stochastic.LocationScaleQuantile.measure Stochastic.LocationScaleQuantile.Family.gaussian
+            { location := q', scale := scale })
+          event +
+      Stochastic.Privacy.Gaussian.tailError radius ↑(Stochastic.Privacy.Gaussian.variance scale)
+checked declaration: Stochastic.Privacy.Gaussian.measure_bound_exception
+Stochastic.Privacy.Gaussian.measure_bound_exception (q q' : ℝ) (v : NNReal) (positive : 0 < ↑v) (sensitivity radius : ℝ)
+  (sensitivity_nonnegative : 0 ≤ sensitivity) (radius_nonnegative : 0 ≤ radius) (adjacent : |q - q'| ≤ sensitivity)
+  (event : Set ℝ) (measurable : MeasurableSet event) :
+  (ProbabilityTheory.gaussianReal q v) event ≤
+    ENNReal.ofReal (Real.exp (Stochastic.Privacy.Gaussian.epsilon sensitivity radius ↑v)) *
+        (ProbabilityTheory.gaussianReal q' v) event +
+      (ProbabilityTheory.gaussianReal q v) {x | radius < |x - q|}
+checked declaration: Stochastic.Privacy.Gaussian.real_density_bound
+Stochastic.Privacy.Gaussian.real_density_bound (q q' : ℝ) (v : NNReal) (positive : 0 < ↑v) (sensitivity radius : ℝ)
+  (sensitivity_nonnegative : 0 ≤ sensitivity) (radius_nonnegative : 0 ≤ radius) (adjacent : |q - q'| ≤ sensitivity)
+  (x : ℝ) (inside : |x - q| ≤ radius) :
+  ProbabilityTheory.gaussianPDFReal q v x ≤
+    Real.exp (Stochastic.Privacy.Gaussian.epsilon sensitivity radius ↑v) * ProbabilityTheory.gaussianPDFReal q' v x
+checked declaration: Stochastic.Privacy.Gaussian.rounded_bound
+Stochastic.Privacy.Gaussian.rounded_bound (q q' : ℚ) (scale : Stochastic.PositiveParameter) (sensitivity radius : ℝ)
+  (sensitivity_nonnegative : 0 ≤ sensitivity) (radius_nonnegative : 0 ≤ radius) (adjacent : |↑q - ↑q'| ≤ sensitivity)
+  (event : Set Float) :
+  (Stochastic.LocationScaleQuantile.roundedLaw Stochastic.LocationScaleQuantile.Family.gaussian
+          { location := q, scale := scale }).toMeasure
+      event ≤
+    ENNReal.ofReal
+          (Real.exp
+            (Stochastic.Privacy.Gaussian.epsilon sensitivity radius ↑(Stochastic.Privacy.Gaussian.variance scale))) *
+        (Stochastic.LocationScaleQuantile.roundedLaw Stochastic.LocationScaleQuantile.Family.gaussian
+              { location := q', scale := scale }).toMeasure
+          event +
+      Stochastic.Privacy.Gaussian.tailError radius ↑(Stochastic.Privacy.Gaussian.variance scale)
+checked declaration: Stochastic.Privacy.Gaussian.tailError._proof_1
+Stochastic.Privacy.Gaussian.tailError._proof_1 : (1 + 1).AtLeastTwo
+checked declaration: Stochastic.Privacy.Gaussian.upper_tail
+Stochastic.Privacy.Gaussian.upper_tail (q : ℝ) (v : NNReal) (positive : 0 < ↑v) (radius : ℝ)
+  (nonnegative : 0 ≤ radius) :
+  (ProbabilityTheory.gaussianReal q v) {x | q + radius ≤ x} ≤ ENNReal.ofReal (Real.exp (-radius ^ 2 / (2 * ↑v)))
+checked declaration: Stochastic.Privacy.Gaussian.variance._proof_1
+Stochastic.Privacy.Gaussian.variance._proof_1 (scale : Stochastic.PositiveParameter) : 0 ≤ ↑scale.value ^ 2
+checked declaration: Stochastic.Privacy.Gaussian.variance_positive
+Stochastic.Privacy.Gaussian.variance_positive (scale : Stochastic.PositiveParameter) :
+  0 < ↑(Stochastic.Privacy.Gaussian.variance scale)
+checked declaration: Stochastic.Privacy.Gaussian.word_bound
+Stochastic.Privacy.Gaussian.word_bound (q q' : ℚ) (scale : Stochastic.PositiveParameter) (sensitivity radius : ℝ)
+  (sensitivity_nonnegative : 0 ≤ sensitivity) (radius_nonnegative : 0 ≤ radius) (adjacent : |↑q - ↑q'| ≤ sensitivity)
+  (event : Set Float) :
+  (PMF.map
+          (Stochastic.LocationScaleQuantile.totalOutput Stochastic.LocationScaleQuantile.Family.gaussian
+            { location := q, scale := scale })
+          (Stochastic.EntropyVector.seedProgram 4).law).toMeasure
+      event ≤
+    ENNReal.ofReal
+          (Real.exp
+            (Stochastic.Privacy.Gaussian.epsilon sensitivity radius ↑(Stochastic.Privacy.Gaussian.variance scale))) *
+        (PMF.map
+              (Stochastic.LocationScaleQuantile.totalOutput Stochastic.LocationScaleQuantile.Family.gaussian
+                { location := q', scale := scale })
+              (Stochastic.EntropyVector.seedProgram 4).law).toMeasure
+          event +
+      (Stochastic.Privacy.Gaussian.tailError radius ↑(Stochastic.Privacy.Gaussian.variance scale) +
+        (1 +
+            ENNReal.ofReal
+              (Real.exp
+                (Stochastic.Privacy.Gaussian.epsilon sensitivity radius
+                  ↑(Stochastic.Privacy.Gaussian.variance scale)))) *
+          ENNReal.ofReal (1 / 2 ^ 128))
+checked declaration: Stochastic.Privacy.Laplace.binary64_bound
+Stochastic.Privacy.Laplace.binary64_bound (q q' : ℚ) (b : Stochastic.PositiveParameter) (delta : ℝ)
+  (sensitivity : |↑q - ↑q'| ≤ delta) (s : Set Float) :
+  (Stochastic.LocationScaleQuantile.totalProgram Stochastic.LocationScaleQuantile.Family.laplace
+            { location := q, scale := b }).law.toMeasure
+      s ≤
+    ENNReal.ofReal (Real.exp (delta / ↑b.value)) *
+        (Stochastic.LocationScaleQuantile.totalProgram Stochastic.LocationScaleQuantile.Family.laplace
+                { location := q', scale := b }).law.toMeasure
+          s +
+      (1 + ENNReal.ofReal (Real.exp (delta / ↑b.value))) * ENNReal.ofReal (1 / 2 ^ 128)
+checked declaration: Stochastic.Privacy.Laplace.density._proof_1
+Stochastic.Privacy.Laplace.density._proof_1 : (1 + 1).AtLeastTwo
+checked declaration: Stochastic.Privacy.Laplace.density_measurable
+Stochastic.Privacy.Laplace.density_measurable : Measurable Stochastic.Privacy.Laplace.density
+checked declaration: Stochastic.Privacy.Laplace.density_shift_bound
+Stochastic.Privacy.Laplace.density_shift_bound (h x : ℝ) :
+  Stochastic.Privacy.Laplace.density x ≤ ENNReal.ofReal (Real.exp |h|) * Stochastic.Privacy.Laplace.density (x - h)
+checked declaration: Stochastic.Privacy.Laplace.exponential_density
+Stochastic.Privacy.Laplace.exponential_density :
+  ProbabilityTheory.expMeasure 1 = MeasureTheory.volume.withDensity (ProbabilityTheory.exponentialPDF 1)
+checked declaration: Stochastic.Privacy.Laplace.exponential_density_measurable
+Stochastic.Privacy.Laplace.exponential_density_measurable : Measurable (ProbabilityTheory.exponentialPDF 1)
+checked declaration: Stochastic.Privacy.Laplace.location_shift_bound
+Stochastic.Privacy.Laplace.location_shift_bound (q q' b : ℝ) (hb : 0 < b) :
+  Stochastic.LocationScaleCDF.measure Stochastic.LaplaceCDF.measure q b ≤
+    ENNReal.ofReal (Real.exp |(q' - q) / b|) • Stochastic.LocationScaleCDF.measure Stochastic.LaplaceCDF.measure q' b
+checked declaration: Stochastic.Privacy.Laplace.measure_bound
+Stochastic.Privacy.Laplace.measure_bound (q q' : ℚ) (b : Stochastic.PositiveParameter) (delta : ℝ)
+  (sensitivity : |↑q - ↑q'| ≤ delta) (s : Set ℝ) :
+  (Stochastic.LocationScaleQuantile.measure Stochastic.LocationScaleQuantile.Family.laplace
+        { location := q, scale := b })
+      s ≤
+    ENNReal.ofReal (Real.exp (delta / ↑b.value)) *
+      (Stochastic.LocationScaleQuantile.measure Stochastic.LocationScaleQuantile.Family.laplace
+          { location := q', scale := b })
+        s
+checked declaration: Stochastic.Privacy.Laplace.measure_density
+Stochastic.Privacy.Laplace.measure_density :
+  Stochastic.LaplaceCDF.measure = MeasureTheory.volume.withDensity Stochastic.Privacy.Laplace.density
+checked declaration: Stochastic.Privacy.Laplace.rounded_bound
+Stochastic.Privacy.Laplace.rounded_bound (q q' : ℚ) (b : Stochastic.PositiveParameter) (delta : ℝ)
+  (sensitivity : |↑q - ↑q'| ≤ delta) (s : Set Float) :
+  (Stochastic.LocationScaleQuantile.roundedLaw Stochastic.LocationScaleQuantile.Family.laplace
+          { location := q, scale := b }).toMeasure
+      s ≤
+    ENNReal.ofReal (Real.exp (delta / ↑b.value)) *
+      (Stochastic.LocationScaleQuantile.roundedLaw Stochastic.LocationScaleQuantile.Family.laplace
+            { location := q', scale := b }).toMeasure
+        s
+checked declaration: Stochastic.Privacy.Laplace.shift_bound
+Stochastic.Privacy.Laplace.shift_bound (h : ℝ) :
+  Stochastic.LaplaceCDF.measure ≤
+    ENNReal.ofReal (Real.exp |h|) • MeasureTheory.Measure.map (fun x => x + h) Stochastic.LaplaceCDF.measure
+checked declaration: Stochastic.Privacy.Laplace.shift_density
+Stochastic.Privacy.Laplace.shift_density (h : ℝ) :
+  MeasureTheory.Measure.map (fun x => x + h) Stochastic.LaplaceCDF.measure =
+    MeasureTheory.volume.withDensity fun x => Stochastic.Privacy.Laplace.density (x - h)
+checked declaration: Stochastic.Privacy.MeanParameters.mk.inj
+Stochastic.Privacy.MeanParameters.mk.inj {size : ℕ} {positive : 0 < size} {epsilon : Stochastic.PositiveParameter}
+  {size✝ : ℕ} {positive✝ : 0 < size✝} {epsilon✝ : Stochastic.PositiveParameter} :
+  { size := size, positive := positive, epsilon := epsilon } =
+      { size := size✝, positive := positive✝, epsilon := epsilon✝ } →
+    size = size✝ ∧ epsilon = epsilon✝
+checked declaration: Stochastic.Privacy.MeanParameters.mk.injEq
+Stochastic.Privacy.MeanParameters.mk.injEq (size : ℕ) (positive : 0 < size) (epsilon : Stochastic.PositiveParameter)
+  (size✝ : ℕ) (positive✝ : 0 < size✝) (epsilon✝ : Stochastic.PositiveParameter) :
+  ({ size := size, positive := positive, epsilon := epsilon } =
+      { size := size✝, positive := positive✝, epsilon := epsilon✝ }) =
+    (size = size✝ ∧ epsilon = epsilon✝)
+checked declaration: Stochastic.Privacy.MeanParameters.mk.sizeOf_spec
+Stochastic.Privacy.MeanParameters.mk.sizeOf_spec (size : ℕ) (positive : 0 < size)
+  (epsilon : Stochastic.PositiveParameter) :
+  sizeOf { size := size, positive := positive, epsilon := epsilon } = 1 + sizeOf size + sizeOf positive + sizeOf epsilon
+checked declaration: Stochastic.Privacy.MeanParameters.positive
+Stochastic.Privacy.MeanParameters.positive (self : Stochastic.Privacy.MeanParameters) : 0 < self.size
+checked declaration: Stochastic.Privacy.MeanParameters.privacy_epsilon
+Stochastic.Privacy.MeanParameters.privacy_epsilon (parameters : Stochastic.Privacy.MeanParameters) :
+  1 / ↑parameters.size / ↑parameters.scale.value = ↑parameters.epsilon.value
+checked declaration: Stochastic.Privacy.MeanParameters.scale._proof_1
+Stochastic.Privacy.MeanParameters.scale._proof_1 : 0 < 1
+checked declaration: Stochastic.Privacy.MeanParameters.scale._proof_2
+Stochastic.Privacy.MeanParameters.scale._proof_2 (parameters : Stochastic.Privacy.MeanParameters) : 0 < ↑parameters.size
+checked declaration: Stochastic.Privacy.MeanParameters.scale._proof_3
+Stochastic.Privacy.MeanParameters.scale._proof_3 (parameters : Stochastic.Privacy.MeanParameters) :
+  0 < 1 / (↑parameters.size * parameters.epsilon.value)
+checked declaration: Stochastic.Privacy.MeanParameters.scale.eq_1
+Stochastic.Privacy.MeanParameters.scale.eq_1 (parameters : Stochastic.Privacy.MeanParameters) :
+  parameters.scale = { value := 1 / (↑parameters.size * parameters.epsilon.value), positive := ⋯ }
+checked declaration: Stochastic.Privacy.approximate_event
+Stochastic.Privacy.approximate_event (p q idealP idealQ scale leftError rightError slack : ENNReal)
+  (left : p ≤ idealP + leftError) (privacy : idealP ≤ scale * idealQ + slack) (right : idealQ ≤ q + rightError) :
+  p ≤ scale * q + (slack + leftError + scale * rightError)
+checked declaration: Stochastic.Privacy.deltaBound.eq_1
+Stochastic.Privacy.deltaBound.eq_1 (epsilon : ℚ) :
+  Stochastic.Privacy.deltaBound epsilon = (1 + 3 ^ ⌈epsilon⌉₊) / 2 ^ 128
+checked declaration: Stochastic.Privacy.exp_le_three_ceil
+Stochastic.Privacy.exp_le_three_ceil (epsilon : ℚ) : Real.exp ↑epsilon ≤ 3 ^ ⌈epsilon⌉₊
+checked declaration: Stochastic.Privacy.map_density_equiv
+Stochastic.Privacy.map_density_equiv.{u_1, u_2} {α : Type u_1} {β : Type u_2} [MeasurableSpace α] [MeasurableSpace β]
+  (e : α ≃ᵐ β) (μ : MeasureTheory.Measure α) (ν : MeasureTheory.Measure β)
+  (preserves : MeasureTheory.MeasurePreserving (⇑e) μ ν) (f : α → ENNReal) (hf : Measurable f) :
+  MeasureTheory.Measure.map (⇑e) (μ.withDensity f) = ν.withDensity fun y => f (e.symm y)
+checked declaration: Stochastic.Privacy.numerical_slack_le_deltaBound
+Stochastic.Privacy.numerical_slack_le_deltaBound (epsilon : ℚ) :
+  (1 + ENNReal.ofReal (Real.exp ↑epsilon)) * ENNReal.ofReal (1 / 2 ^ 128) ≤
+    ENNReal.ofReal ↑(Stochastic.Privacy.deltaBound epsilon)
+checked declaration: Stochastic.Privacy.postprocess
+Stochastic.Privacy.postprocess.{u_1, u_2} {α : Type u_1} {β : Type u_2} [MeasurableSpace α] [MeasurableSpace β]
+  (μ ν : MeasureTheory.Measure α) (scale slack : ENNReal)
+  (bound : ∀ (s : Set α), MeasurableSet s → μ s ≤ scale * ν s + slack) (f : α → β) (hf : Measurable f) (s : Set β)
+  (hs : MeasurableSet s) : (MeasureTheory.Measure.map f μ) s ≤ scale * (MeasureTheory.Measure.map f ν) s + slack
+checked declaration: Stochastic.Privacy.releaseMeanFromReader.eq_1
+Stochastic.Privacy.releaseMeanFromReader.eq_1 {M : Type → Type} [Monad M]
+  (parameters : Stochastic.Privacy.MeanParameters) (data : Fin parameters.size → ℚ) (reader : USize → M ByteArray)
+  (reject : String → M (Stochastic.EntropyVector.Words 4)) :
+  Stochastic.Privacy.releaseMeanFromReader parameters data reader reject = do
+    let words ← Stochastic.EntropyVector.fromReader 4 reader reject
+    pure (Stochastic.Privacy.releaseMean parameters data words)
+checked declaration: Stochastic.Privacy.releaseMeanFromReader_encoded
+Stochastic.Privacy.releaseMeanFromReader_encoded (parameters : Stochastic.Privacy.MeanParameters)
+  (data : Fin parameters.size → ℚ) (words : Stochastic.EntropyVector.Words 4) :
+  Stochastic.Privacy.releaseMeanFromReader parameters data (fun x => Except.ok (Stochastic.EntropyVector.encode words))
+      Except.error =
+    Except.ok (Stochastic.Privacy.releaseMean parameters data words)
+checked declaration: Stochastic.Privacy.releaseMean_law
+Stochastic.Privacy.releaseMean_law (parameters : Stochastic.Privacy.MeanParameters) (data : Fin parameters.size → ℚ) :
+  PMF.map (Stochastic.Privacy.releaseMean parameters data) (Stochastic.EntropyVector.seedProgram 4).law =
+    (Stochastic.LocationScaleQuantile.totalProgram Stochastic.LocationScaleQuantile.Family.laplace
+        { location := Stochastic.Privacy.BoundedQuery.mean data, scale := parameters.scale }).law
+checked declaration: Stochastic.Privacy.releaseMean_privacy
+Stochastic.Privacy.releaseMean_privacy (parameters : Stochastic.Privacy.MeanParameters)
+  (left right : Fin parameters.size → ℚ) (adjacent : Stochastic.Privacy.BoundedQuery.Adjacent left right)
+  (s : Set Float) :
+  (PMF.map (Stochastic.Privacy.releaseMean parameters left) (Stochastic.EntropyVector.seedProgram 4).law).toMeasure s ≤
+    ENNReal.ofReal (Real.exp ↑parameters.epsilon.value) *
+        (PMF.map (Stochastic.Privacy.releaseMean parameters right)
+              (Stochastic.EntropyVector.seedProgram 4).law).toMeasure
+          s +
+      (1 + ENNReal.ofReal (Real.exp ↑parameters.epsilon.value)) * ENNReal.ofReal (1 / 2 ^ 128)
+checked declaration: Stochastic.Privacy.releaseMean_privacy_rational
+Stochastic.Privacy.releaseMean_privacy_rational (parameters : Stochastic.Privacy.MeanParameters)
+  (left right : Fin parameters.size → ℚ) (adjacent : Stochastic.Privacy.BoundedQuery.Adjacent left right)
+  (s : Set Float) :
+  (PMF.map (Stochastic.Privacy.releaseMean parameters left) (Stochastic.EntropyVector.seedProgram 4).law).toMeasure s ≤
+    ENNReal.ofReal (Real.exp ↑parameters.epsilon.value) *
+        (PMF.map (Stochastic.Privacy.releaseMean parameters right)
+              (Stochastic.EntropyVector.seedProgram 4).law).toMeasure
+          s +
+      ENNReal.ofReal ↑(Stochastic.Privacy.deltaBound parameters.epsilon.value)
+checked declaration: Stochastic.RademacherThree.Moments.mean
+Stochastic.RademacherThree.Moments.mean.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} {p : Stochastic.Program Ω}
+  {X : ι → Ω → ℝ} (self : Stochastic.RademacherThree.Moments p X) (i : ι) : p.expect (X i) = 0
+checked declaration: Stochastic.RademacherThree.Moments.pair
+Stochastic.RademacherThree.Moments.pair.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} {p : Stochastic.Program Ω}
+  {X : ι → Ω → ℝ} (self : Stochastic.RademacherThree.Moments p X) (i j : ι) :
+  i ≠ j → (p.expect fun ω => X i ω * X j ω) = 0
+checked declaration: Stochastic.RademacherThree.Moments.triple
+Stochastic.RademacherThree.Moments.triple.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} {p : Stochastic.Program Ω}
+  {X : ι → Ω → ℝ} (self : Stochastic.RademacherThree.Moments p X) (i j k : ι) :
+  (p.expect fun ω => X i ω * X j ω * X k ω) = 0
+checked declaration: Stochastic.RademacherThree.Moments.unit
+Stochastic.RademacherThree.Moments.unit.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} {p : Stochastic.Program Ω}
+  {X : ι → Ω → ℝ} (self : Stochastic.RademacherThree.Moments p X) (i : ι) (ω : Ω) : X i ω * X i ω = 1
+checked declaration: Stochastic.RademacherThree.limited_output
+Stochastic.RademacherThree.limited_output.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) [MeasurableSpace Ω] [DiscreteMeasurableSpace Ω] :
+  Stochastic.LimitedIndependent 3 (Stochastic.RademacherThree.output X) p.law.toMeasure
+checked declaration: Stochastic.RademacherThree.limited_real
+Stochastic.RademacherThree.limited_real.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) [MeasurableSpace Ω] [DiscreteMeasurableSpace Ω] :
+  Stochastic.LimitedIndependent 3 X p.law.toMeasure
+checked declaration: Stochastic.RademacherThree.one_point
+Stochastic.RademacherThree.one_point.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω) (X : ι → Ω → ℝ)
+  (moments : Stochastic.RademacherThree.Moments p X) (i : ι) (bit : Bool) :
+  (p.expect fun ω => if X i ω = Stochastic.RademacherThree.sign bit then 1 else 0) = 1 / 2
+checked declaration: Stochastic.RademacherThree.output.eq_1
+Stochastic.RademacherThree.output.eq_1.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (X : ι → Ω → ℝ) (i : ι) (ω : Ω) :
+  Stochastic.RademacherThree.output X i ω = decide (X i ω = -1)
+checked declaration: Stochastic.RademacherThree.output_eq_iff
+Stochastic.RademacherThree.output_eq_iff.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (i : ι) (ω : Ω) (bit : Bool) :
+  Stochastic.RademacherThree.output X i ω = bit ↔ X i ω = Stochastic.RademacherThree.sign bit
+checked declaration: Stochastic.RademacherThree.output_mass
+Stochastic.RademacherThree.output_mass.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (i : ι) (bit : Bool) :
+  (PMF.map (Stochastic.RademacherThree.output X i) p.law) bit = 2⁻¹
+checked declaration: Stochastic.RademacherThree.output_sign
+Stochastic.RademacherThree.output_sign.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (i : ι) (ω : Ω) :
+  Stochastic.RademacherThree.sign (Stochastic.RademacherThree.output X i ω) = X i ω
+checked declaration: Stochastic.RademacherThree.point_indicator
+Stochastic.RademacherThree.point_indicator.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (i : ι) (ω : Ω) (bit : Bool) :
+  (if X i ω = Stochastic.RademacherThree.sign bit then 1 else 0) = (1 + Stochastic.RademacherThree.sign bit * X i ω) / 2
+checked declaration: Stochastic.RademacherThree.point_mass_real
+Stochastic.RademacherThree.point_mass_real.{u_3} {α : Type u_3} [MeasurableSpace α] [MeasurableSingletonClass α]
+  [DecidableEq α] (q : Stochastic.Program α) (a : α) : (q.law a).toReal = q.expect fun x => if x = a then 1 else 0
+checked declaration: Stochastic.RademacherThree.sign.eq_1
+Stochastic.RademacherThree.sign.eq_1 (bit : Bool) : Stochastic.RademacherThree.sign bit = if bit = true then -1 else 1
+checked declaration: Stochastic.RademacherThree.three_point
+Stochastic.RademacherThree.three_point.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (i j k : ι) (hij : i ≠ j) (hik : i ≠ k)
+  (hjk : j ≠ k) (a b c : Bool) :
+  (p.expect fun ω =>
+      if
+          X i ω = Stochastic.RademacherThree.sign a ∧
+            X j ω = Stochastic.RademacherThree.sign b ∧ X k ω = Stochastic.RademacherThree.sign c then
+        1
+      else 0) =
+    1 / 8
+checked declaration: Stochastic.RademacherThree.tuple_independent
+Stochastic.RademacherThree.tuple_independent.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) [MeasurableSpace Ω] [DiscreteMeasurableSpace Ω]
+  {t : ℕ} (sites : Fin t → ι) (distinct : Function.Injective sites) (budget : t ≤ 3) :
+  ProbabilityTheory.iIndepFun (fun i ω => Stochastic.RademacherThree.output X (sites i) ω) p.law.toMeasure
+checked declaration: Stochastic.RademacherThree.tuple_law
+Stochastic.RademacherThree.tuple_law.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω) (X : ι → Ω → ℝ)
+  (moments : Stochastic.RademacherThree.Moments p X) {t : ℕ} (sites : Fin t → ι) (distinct : Function.Injective sites)
+  (budget : t ≤ 3) :
+  PMF.map (fun ω i => Stochastic.RademacherThree.output X (sites i) ω) p.law = (Stochastic.EntropyBits.bitProgram t).law
+checked declaration: Stochastic.RademacherThree.two_point
+Stochastic.RademacherThree.two_point.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω) (X : ι → Ω → ℝ)
+  (moments : Stochastic.RademacherThree.Moments p X) (i j : ι) (different : i ≠ j) (a b : Bool) :
+  (p.expect fun ω =>
+      if X i ω = Stochastic.RademacherThree.sign a ∧ X j ω = Stochastic.RademacherThree.sign b then 1 else 0) =
+    1 / 4
+checked declaration: Stochastic.SRCell.Cell.carryBits_mean
+Stochastic.SRCell.Cell.carryBits_mean {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) :
+  ((Stochastic.Program.uniform (2 ^ r) ⋯).expect fun word =>
+      ↑(FloatLib.Numerics.Quantization.Stochastic.addTrunc (2 ^ r) (Stochastic.SRCell.denominator fmt cell.input)
+          (Stochastic.SRCell.numerator fmt cell.input) ↑word)) =
+    ↑(cell.roundProbabilityBits r)
+checked declaration: Stochastic.SRCell.Cell.carryBits_mean._proof_1
+Stochastic.SRCell.Cell.carryBits_mean._proof_1 (r : ℕ) : 0 < 2 ^ r
+checked declaration: Stochastic.SRCell.Cell.driftBits.eq_1
+Stochastic.SRCell.Cell.driftBits.eq_1 {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) :
+  cell.driftBits r =
+    (cell.roundProbabilityBits r - Stochastic.SRCell.probability fmt cell.input) *
+      (Stochastic.SRCell.upperValue fmt cell.input - Stochastic.SRCell.lowerValue fmt cell.input)
+checked declaration: Stochastic.SRCell.Cell.driftBits_32
+Stochastic.SRCell.Cell.driftBits_32 {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) : cell.driftBits 32 = cell.drift
+checked declaration: Stochastic.SRCell.Cell.driftBits_bound
+Stochastic.SRCell.Cell.driftBits_bound {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) : |↑(cell.driftBits r)| ≤ ↑cell.gap / 2 ^ r
+checked declaration: Stochastic.SRCell.Cell.errorBits_bound
+Stochastic.SRCell.Cell.errorBits_bound {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) (word : Fin (2 ^ r)) : |cell.valueBits r word - cell.input| ≤ cell.gap
+checked declaration: Stochastic.SRCell.Cell.mean_errorBits
+Stochastic.SRCell.Cell.mean_errorBits {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) :
+  ((Stochastic.Program.uniform (2 ^ r) ⋯).expect fun word => ↑(cell.valueBits r word - cell.input)) =
+    ↑(cell.driftBits r)
+checked declaration: Stochastic.SRCell.Cell.roundProbabilityBits.eq_1
+Stochastic.SRCell.Cell.roundProbabilityBits.eq_1 {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) :
+  cell.roundProbabilityBits r =
+    ↑(Stochastic.SRCell.numerator fmt cell.input * 2 ^ r / Stochastic.SRCell.denominator fmt cell.input) / 2 ^ r
+checked declaration: Stochastic.SRCell.Cell.runtimeBits_32
+Stochastic.SRCell.Cell.runtimeBits_32
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) :
+  cell.runtimeBits 32 = cell.runtime
+checked declaration: Stochastic.SRCell.Cell.runtimeBits_decode
+Stochastic.SRCell.Cell.runtimeBits_decode
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) (r : ℕ)
+  (word : Fin (2 ^ r)) : Stochastic.Numeric.rationalValue (cell.runtimeBits r word) = some (cell.valueBits r word)
+checked declaration: Stochastic.SRCell.Cell.runtimeBits_finite
+Stochastic.SRCell.Cell.runtimeBits_finite
+  (cell : Stochastic.SRCell.Cell FloatLib.Floats.Formats.BinaryInterchange.FloatFormat.binary64) (r : ℕ)
+  (word : Fin (2 ^ r)) : (cell.runtimeBits r word).isFinite = true
+checked declaration: Stochastic.SRCell.Cell.valueBits_32
+Stochastic.SRCell.Cell.valueBits_32 {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (word : Fin Stochastic.BinaryGenerator.cardinal) :
+  cell.valueBits 32 word = cell.value word
+checked declaration: Stochastic.SRCell.Cell.valueBits_as_carry
+Stochastic.SRCell.Cell.valueBits_as_carry {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) (word : Fin (2 ^ r)) :
+  ↑(cell.valueBits r word) =
+    ↑(Stochastic.SRCell.lowerValue fmt cell.input) +
+      (↑(Stochastic.SRCell.upperValue fmt cell.input) - ↑(Stochastic.SRCell.lowerValue fmt cell.input)) *
+        ↑(FloatLib.Numerics.Quantization.Stochastic.addTrunc (2 ^ r) (Stochastic.SRCell.denominator fmt cell.input)
+            (Stochastic.SRCell.numerator fmt cell.input) ↑word)
+checked declaration: Stochastic.SRCell.Cell.valueBits_mean
+Stochastic.SRCell.Cell.valueBits_mean {fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat}
+  (cell : Stochastic.SRCell.Cell fmt) (r : ℕ) :
+  ((Stochastic.Program.uniform (2 ^ r) ⋯).expect fun word => ↑(cell.valueBits r word)) =
+    ↑(Stochastic.SRCell.lowerValue fmt cell.input) +
+      (↑(Stochastic.SRCell.upperValue fmt cell.input) - ↑(Stochastic.SRCell.lowerValue fmt cell.input)) *
+        ↑(cell.roundProbabilityBits r)
+checked declaration: Stochastic.SRCell.lowerValue.eq_1
+Stochastic.SRCell.lowerValue.eq_1 (fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat) (x : ℚ) :
+  Stochastic.SRCell.lowerValue fmt x = (Stochastic.SRCell.lower fmt x).toRat?.getD 0
+checked declaration: Stochastic.SRCell.upperValue.eq_1
+Stochastic.SRCell.upperValue.eq_1 (fmt : FloatLib.Floats.Formats.BinaryInterchange.FloatFormat) (x : ℚ) :
+  Stochastic.SRCell.upperValue fmt x = (Stochastic.SRCell.upper fmt x).toRat?.getD 0
+checked declaration: Stochastic.SeedCapacity.augmented.eq_1
+Stochastic.SeedCapacity.augmented.eq_1.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (vector : ι → Ω → ℝ) :
+  Stochastic.SeedCapacity.augmented vector none = fun x => 1
+checked declaration: Stochastic.SeedCapacity.augmented.eq_2
+Stochastic.SeedCapacity.augmented.eq_2.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (vector : ι → Ω → ℝ) (i : ι) :
+  Stochastic.SeedCapacity.augmented vector (some i) = vector i
+checked declaration: Stochastic.SeedCapacity.card_le_seed_card
+Stochastic.SeedCapacity.card_le_seed_card.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [Fintype Ω] [Fintype ι]
+  (weight : Ω → ℝ) (vector : ι → Ω → ℝ)
+  (orthogonal : ∀ (i j : ι), i ≠ j → Stochastic.SeedCapacity.gram weight (vector i) (vector j) = 0)
+  (nondegenerate : ∀ (i : ι), Stochastic.SeedCapacity.gram weight (vector i) (vector i) ≠ 0) :
+  Fintype.card ι ≤ Fintype.card Ω
+checked declaration: Stochastic.SeedCapacity.centered_card_bound
+Stochastic.SeedCapacity.centered_card_bound.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [Fintype Ω] [Fintype ι]
+  (weight : Ω → ℝ) (vector : ι → Ω → ℝ) (mass : ∑ seed, weight seed ≠ 0)
+  (centered : ∀ (i : ι), ∑ seed, weight seed * vector i seed = 0)
+  (orthogonal : ∀ (i j : ι), i ≠ j → Stochastic.SeedCapacity.gram weight (vector i) (vector j) = 0)
+  (nondegenerate : ∀ (i : ι), Stochastic.SeedCapacity.gram weight (vector i) (vector i) ≠ 0) :
+  Fintype.card ι + 1 ≤ Fintype.card Ω
+checked declaration: Stochastic.SeedCapacity.gram.eq_1
+Stochastic.SeedCapacity.gram.eq_1.{u_1} {Ω : Type u_1} [Fintype Ω] (weight x y : Ω → ℝ) :
+  Stochastic.SeedCapacity.gram weight x y = ∑ seed, weight seed * x seed * y seed
+checked declaration: Stochastic.SeedCapacity.gram_sum_left
+Stochastic.SeedCapacity.gram_sum_left.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [Fintype Ω] [Fintype ι] (weight : Ω → ℝ)
+  (coefficient : ι → ℝ) (vector : ι → Ω → ℝ) (y : Ω → ℝ) :
+  Stochastic.SeedCapacity.gram weight (fun seed => ∑ i, coefficient i * vector i seed) y =
+    ∑ i, coefficient i * Stochastic.SeedCapacity.gram weight (vector i) y
+checked declaration: Stochastic.SeedCapacity.linearIndependent_of_gram
+Stochastic.SeedCapacity.linearIndependent_of_gram.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [Fintype Ω] [Fintype ι]
+  (weight : Ω → ℝ) (vector : ι → Ω → ℝ)
+  (orthogonal : ∀ (i j : ι), i ≠ j → Stochastic.SeedCapacity.gram weight (vector i) (vector j) = 0)
+  (nondegenerate : ∀ (i : ι), Stochastic.SeedCapacity.gram weight (vector i) (vector i) ≠ 0) :
+  LinearIndependent ℝ vector
+checked declaration: Stochastic.SeedCapacity.no_all_time_uncorrelated
+Stochastic.SeedCapacity.no_all_time_uncorrelated.{u_1} {Ω : Type u_1} [Fintype Ω] (weight : Ω → ℝ) (vector : ℕ → Ω → ℝ)
+  (mass : ∑ seed, weight seed ≠ 0) (centered : ∀ (i : ℕ), ∑ seed, weight seed * vector i seed = 0)
+  (orthogonal : ∀ (i j : ℕ), i ≠ j → Stochastic.SeedCapacity.gram weight (vector i) (vector j) = 0)
+  (nondegenerate : ∀ (i : ℕ), Stochastic.SeedCapacity.gram weight (vector i) (vector i) ≠ 0) : False
+checked declaration: Stochastic.SeedSupport.domination_obstruction
+Stochastic.SeedSupport.domination_obstruction {S W : ℕ} (seeds : PMF (Fin S))
+  (expand : Fin S → Stochastic.EntropyVector.Words W) (scale slack : ENNReal)
+  (certificate :
+    Stochastic.LawApproximation (PMF.map expand seeds) (Stochastic.EntropyVector.seedProgram W).law scale slack) :
+  1 ≤ scale * (↑S * (↑UInt64.size)⁻¹ ^ W) + slack
+checked declaration: Stochastic.SeedSupport.image_probability
+Stochastic.SeedSupport.image_probability {S W : ℕ} (seeds : PMF (Fin S))
+  (expand : Fin S → Stochastic.EntropyVector.Words W) : (PMF.map expand seeds).toOuterMeasure (Set.range expand) = 1
+checked declaration: Stochastic.SeedSupport.uniform_image_bound
+Stochastic.SeedSupport.uniform_image_bound {S W : ℕ} (expand : Fin S → Stochastic.EntropyVector.Words W) :
+  (Stochastic.EntropyVector.seedProgram W).law.toOuterMeasure (Set.range expand) ≤ ↑S * (↑UInt64.size)⁻¹ ^ W
+checked declaration: Stochastic.SeedThreeCapacity.gram_expect
+Stochastic.SeedThreeCapacity.gram_expect.{u_1} {Ω : Type u_1} [Fintype Ω] [MeasurableSpace Ω]
+  [MeasurableSingletonClass Ω] (p : Stochastic.Program Ω) (u v : Ω → ℝ) :
+  Stochastic.SeedCapacity.gram (fun ω => p.law.toMeasure.real {ω}) u v = p.expect fun ω => u ω * v ω
+checked declaration: Stochastic.SeedThreeCapacity.seed_bits_bound
+Stochastic.SeedThreeCapacity.seed_bits_bound (s k : ℕ) (p : Stochastic.Program (Fin s → Bool))
+  (X : Stochastic.WalshBlock.Bits k → (Fin s → Bool) → ℝ) (moments : Stochastic.RademacherThree.Moments p X) : k + 1 ≤ s
+checked declaration: Stochastic.SeedThreeCapacity.seed_card_bound
+Stochastic.SeedThreeCapacity.seed_card_bound.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (anchor : ι) [Fintype Ω] [Fintype ι]
+  [MeasurableSpace Ω] [MeasurableSingletonClass Ω] : 2 * Fintype.card ι ≤ Fintype.card Ω
+checked declaration: Stochastic.SeedThreeCapacity.vector_pair
+Stochastic.SeedThreeCapacity.vector_pair.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (anchor : ι) (a b : Bool × ι) (different : a ≠ b) :
+  (p.expect fun ω =>
+      Stochastic.SeedThreeCapacity.vector X anchor a ω * Stochastic.SeedThreeCapacity.vector X anchor b ω) =
+    0
+checked declaration: Stochastic.SeedThreeCapacity.vector_unit
+Stochastic.SeedThreeCapacity.vector_unit.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} (p : Stochastic.Program Ω)
+  (X : ι → Ω → ℝ) (moments : Stochastic.RademacherThree.Moments p X) (anchor : ι) (site : Bool × ι) (ω : Ω) :
+  Stochastic.SeedThreeCapacity.vector X anchor site ω * Stochastic.SeedThreeCapacity.vector X anchor site ω = 1
+checked declaration: Stochastic.SeedThreeCapacity.walsh_optimal
+Stochastic.SeedThreeCapacity.walsh_optimal (k : ℕ) :
+  Fintype.card (Stochastic.WalshBlock.Seed k) = 2 * Fintype.card (Stochastic.WalshBlock.Bits k)
+checked declaration: Stochastic.WalshBlock.block_sum
+Stochastic.WalshBlock.block_sum {k : ℕ} (seed : Stochastic.WalshBlock.Seed k) :
+  ∑ address, Stochastic.WalshBlock.value address seed =
+    Stochastic.WalshBlock.sign seed.1 * if seed.2 = fun x => false then 2 ^ k else 0
+checked declaration: Stochastic.WalshBlock.bool_sum
+Stochastic.WalshBlock.bool_sum (f : Bool → ℤ) : ∑ bit, f bit = f false + f true
+checked declaration: Stochastic.WalshBlock.character.eq_1
+Stochastic.WalshBlock.character.eq_1 {k : ℕ} (address seed : Stochastic.WalshBlock.Bits k) :
+  Stochastic.WalshBlock.character address seed = ∏ i, Stochastic.WalshBlock.sign (address i && seed i)
+checked declaration: Stochastic.WalshBlock.character_comm
+Stochastic.WalshBlock.character_comm {k : ℕ} (address seed : Stochastic.WalshBlock.Bits k) :
+  Stochastic.WalshBlock.character address seed = Stochastic.WalshBlock.character seed address
+checked declaration: Stochastic.WalshBlock.character_mul
+Stochastic.WalshBlock.character_mul {k : ℕ} (a b seed : Stochastic.WalshBlock.Bits k) :
+  Stochastic.WalshBlock.character a seed * Stochastic.WalshBlock.character b seed =
+    Stochastic.WalshBlock.character (fun i => a i ^^ b i) seed
+checked declaration: Stochastic.WalshBlock.character_square
+Stochastic.WalshBlock.character_square {k : ℕ} (address seed : Stochastic.WalshBlock.Bits k) :
+  Stochastic.WalshBlock.character address seed * Stochastic.WalshBlock.character address seed = 1
+checked declaration: Stochastic.WalshBlock.character_sum
+Stochastic.WalshBlock.character_sum {k : ℕ} (address : Stochastic.WalshBlock.Bits k) :
+  ∑ seed, Stochastic.WalshBlock.character address seed = if address = fun x => false then 2 ^ k else 0
+checked declaration: Stochastic.WalshBlock.character_zero
+Stochastic.WalshBlock.character_zero {k : ℕ} (seed : Stochastic.WalshBlock.Bits k) :
+  Stochastic.WalshBlock.character (fun x => false) seed = 1
+checked declaration: Stochastic.WalshBlock.expect_sum
+Stochastic.WalshBlock.expect_sum {k : ℕ} (f : Stochastic.WalshBlock.Seed k → ℝ) :
+  (Stochastic.WalshBlock.seedProgram k).expect f = 2⁻¹ ^ (k + 1) * ∑ seed, f seed
+checked declaration: Stochastic.WalshBlock.limited_independent
+Stochastic.WalshBlock.limited_independent (k : ℕ) :
+  Stochastic.LimitedIndependent 3 Stochastic.WalshBlock.realValue (Stochastic.WalshBlock.seedProgram k).law.toMeasure
+checked declaration: Stochastic.WalshBlock.mean_zero
+Stochastic.WalshBlock.mean_zero {k : ℕ} (address : Stochastic.WalshBlock.Bits k) :
+  (Stochastic.WalshBlock.seedProgram k).expect (Stochastic.WalshBlock.realValue address) = 0
+checked declaration: Stochastic.WalshBlock.measure_mass
+Stochastic.WalshBlock.measure_mass (k : ℕ) (seed : Stochastic.WalshBlock.Seed k) :
+  (Stochastic.WalshBlock.seedProgram k).law.toMeasure.real {seed} = 2⁻¹ ^ (k + 1)
+checked declaration: Stochastic.WalshBlock.moments
+Stochastic.WalshBlock.moments (k : ℕ) :
+  Stochastic.RademacherThree.Moments (Stochastic.WalshBlock.seedProgram k) Stochastic.WalshBlock.realValue
+checked declaration: Stochastic.WalshBlock.outputBit.eq_1
+Stochastic.WalshBlock.outputBit.eq_1 {k : ℕ} (address : Stochastic.WalshBlock.Bits k)
+  (seed : Stochastic.WalshBlock.Seed k) :
+  Stochastic.WalshBlock.outputBit address seed = decide (Stochastic.WalshBlock.value address seed = -1)
+checked declaration: Stochastic.WalshBlock.output_card
+Stochastic.WalshBlock.output_card (k : ℕ) : Fintype.card (Stochastic.WalshBlock.Bits k) = 2 ^ k
+checked declaration: Stochastic.WalshBlock.output_eq
+Stochastic.WalshBlock.output_eq {k : ℕ} (address : Stochastic.WalshBlock.Bits k) (seed : Stochastic.WalshBlock.Seed k) :
+  Stochastic.RademacherThree.output Stochastic.WalshBlock.realValue address seed =
+    Stochastic.WalshBlock.outputBit address seed
+checked declaration: Stochastic.WalshBlock.pair_moment
+Stochastic.WalshBlock.pair_moment {k : ℕ} (a b : Stochastic.WalshBlock.Bits k) (different : a ≠ b) :
+  ((Stochastic.WalshBlock.seedProgram k).expect fun seed =>
+      Stochastic.WalshBlock.realValue a seed * Stochastic.WalshBlock.realValue b seed) =
+    0
+checked declaration: Stochastic.WalshBlock.point_indicator
+Stochastic.WalshBlock.point_indicator {k : ℕ} (address : Stochastic.WalshBlock.Bits k)
+  (seed : Stochastic.WalshBlock.Seed k) (bit : Bool) :
+  (if Stochastic.WalshBlock.value address seed = Stochastic.WalshBlock.sign bit then 1 else 0) =
+    (1 + ↑(Stochastic.WalshBlock.sign bit) * Stochastic.WalshBlock.realValue address seed) / 2
+checked declaration: Stochastic.WalshBlock.realValue.eq_1
+Stochastic.WalshBlock.realValue.eq_1 {k : ℕ} (address : Stochastic.WalshBlock.Bits k)
+  (seed : Stochastic.WalshBlock.Seed k) :
+  Stochastic.WalshBlock.realValue address seed = ↑(Stochastic.WalshBlock.value address seed)
+checked declaration: Stochastic.WalshBlock.second_moment
+Stochastic.WalshBlock.second_moment {k : ℕ} (address : Stochastic.WalshBlock.Bits k) :
+  ((Stochastic.WalshBlock.seedProgram k).expect fun seed => Stochastic.WalshBlock.realValue address seed ^ 2) = 1
+checked declaration: Stochastic.WalshBlock.seedEquiv._proof_1
+Stochastic.WalshBlock.seedEquiv._proof_1 (k : ℕ) (seed : Stochastic.WalshBlock.Seed k) :
+  (fun bits => (bits 0, Fin.tail bits)) ((fun seed => Fin.cons seed.1 seed.2) seed) = seed
+checked declaration: Stochastic.WalshBlock.seedEquiv._proof_2
+Stochastic.WalshBlock.seedEquiv._proof_2 (k : ℕ) : NeZero (k + 1)
+checked declaration: Stochastic.WalshBlock.seedEquiv._proof_3
+Stochastic.WalshBlock.seedEquiv._proof_3 (k : ℕ) (q : Fin (k + 1) → Bool) : Fin.cons (q 0) (Fin.tail q) = q
+checked declaration: Stochastic.WalshBlock.seedProgram.eq_1
+Stochastic.WalshBlock.seedProgram.eq_1 (k : ℕ) :
+  Stochastic.WalshBlock.seedProgram k =
+    Stochastic.Program.map (⇑(Stochastic.WalshBlock.seedEquiv k)) (Stochastic.EntropyBits.bitProgram (k + 1))
+checked declaration: Stochastic.WalshBlock.seed_card
+Stochastic.WalshBlock.seed_card (k : ℕ) : Fintype.card (Stochastic.WalshBlock.Seed k) = 2 ^ (k + 1)
+checked declaration: Stochastic.WalshBlock.seed_mass
+Stochastic.WalshBlock.seed_mass (k : ℕ) (seed : Stochastic.WalshBlock.Seed k) :
+  (Stochastic.WalshBlock.seedProgram k).law seed = 2⁻¹ ^ (k + 1)
+checked declaration: Stochastic.WalshBlock.sign.eq_1
+Stochastic.WalshBlock.sign.eq_1 (bit : Bool) : Stochastic.WalshBlock.sign bit = if bit = true then -1 else 1
+checked declaration: Stochastic.WalshBlock.sign_square
+Stochastic.WalshBlock.sign_square (bit : Bool) : Stochastic.WalshBlock.sign bit * Stochastic.WalshBlock.sign bit = 1
+checked declaration: Stochastic.WalshBlock.spike_probability
+Stochastic.WalshBlock.spike_probability (k : ℕ) :
+  ((Stochastic.WalshBlock.seedProgram k).expect fun seed => if seed.2 = fun x => false then 1 else 0) = 2⁻¹ ^ k
+checked declaration: Stochastic.WalshBlock.sum_pair
+Stochastic.WalshBlock.sum_pair {k : ℕ} (a b : Stochastic.WalshBlock.Bits k) (different : a ≠ b) :
+  ∑ seed, Stochastic.WalshBlock.value a seed * Stochastic.WalshBlock.value b seed = 0
+checked declaration: Stochastic.WalshBlock.sum_triple
+Stochastic.WalshBlock.sum_triple {k : ℕ} (a b c : Stochastic.WalshBlock.Bits k) :
+  ∑ seed, Stochastic.WalshBlock.value a seed * Stochastic.WalshBlock.value b seed * Stochastic.WalshBlock.value c seed =
+    0
+checked declaration: Stochastic.WalshBlock.sum_value
+Stochastic.WalshBlock.sum_value {k : ℕ} (address : Stochastic.WalshBlock.Bits k) :
+  ∑ seed, Stochastic.WalshBlock.value address seed = 0
+checked declaration: Stochastic.WalshBlock.triple_moment
+Stochastic.WalshBlock.triple_moment {k : ℕ} (a b c : Stochastic.WalshBlock.Bits k) :
+  ((Stochastic.WalshBlock.seedProgram k).expect fun seed =>
+      Stochastic.WalshBlock.realValue a seed * Stochastic.WalshBlock.realValue b seed *
+        Stochastic.WalshBlock.realValue c seed) =
+    0
+checked declaration: Stochastic.WalshBlock.tuple_law
+Stochastic.WalshBlock.tuple_law {k t : ℕ} (sites : Fin t → Stochastic.WalshBlock.Bits k)
+  (distinct : Function.Injective sites) (budget : t ≤ 3) :
+  PMF.map (fun seed i => Stochastic.WalshBlock.outputBit (sites i) seed) (Stochastic.WalshBlock.seedProgram k).law =
+    (Stochastic.EntropyBits.bitProgram t).law
+checked declaration: Stochastic.WalshBlock.value.eq_1
+Stochastic.WalshBlock.value.eq_1 {k : ℕ} (address : Stochastic.WalshBlock.Bits k)
+  (seed : Stochastic.WalshBlock.Seed k) :
+  Stochastic.WalshBlock.value address seed =
+    Stochastic.WalshBlock.sign seed.1 * Stochastic.WalshBlock.character address seed.2
+checked declaration: Stochastic.WalshBlock.value_mul
+Stochastic.WalshBlock.value_mul {k : ℕ} (a b : Stochastic.WalshBlock.Bits k) (seed : Stochastic.WalshBlock.Seed k) :
+  Stochastic.WalshBlock.value a seed * Stochastic.WalshBlock.value b seed =
+    Stochastic.WalshBlock.character (fun i => a i ^^ b i) seed.2
+checked declaration: Stochastic.WalshBlock.value_square
+Stochastic.WalshBlock.value_square {k : ℕ} (address : Stochastic.WalshBlock.Bits k)
+  (seed : Stochastic.WalshBlock.Seed k) :
+  Stochastic.WalshBlock.value address seed * Stochastic.WalshBlock.value address seed = 1
+checked declaration: Stochastic.WalshBlock.xor_nonzero
+Stochastic.WalshBlock.xor_nonzero {k : ℕ} (a b : Stochastic.WalshBlock.Bits k) (different : a ≠ b) :
+  (fun i => a i ^^ b i) ≠ fun x => false
+checked declaration: Stochastic.WalshGrowth.cutoff
+Stochastic.WalshGrowth.cutoff (C : ℝ) (nonnegative : 0 ≤ C) :
+  ∃ K, ∀ (k : ℕ), K ≤ k → ∀ n ≤ Stochastic.WalshSchedule.horizon k, 2 * C * Stochastic.WalshGrowth.width n < 2 ^ k
+checked declaration: Stochastic.WalshGrowth.log_sqrt_bound
+Stochastic.WalshGrowth.log_sqrt_bound {x : ℝ} (positive : 0 < x) : Real.log x ≤ 2 * √x
+checked declaration: Stochastic.WalshGrowth.loglog_upper
+Stochastic.WalshGrowth.loglog_upper {k n : ℕ} (elapsed : n ≤ Stochastic.WalshSchedule.horizon k) :
+  Real.log (Real.log (↑n + 16)) ≤ Real.log (20 * (↑k + 1))
+checked declaration: Stochastic.WalshGrowth.max_loglog_upper
+Stochastic.WalshGrowth.max_loglog_upper {k n : ℕ} (elapsed : n ≤ Stochastic.WalshSchedule.horizon k) :
+  max 1 (Real.log (Real.log (↑n + 16))) ≤ 2 * √(20 * (↑k + 1))
+checked declaration: Stochastic.WalshGrowth.ordinary_width_le
+Stochastic.WalshGrowth.ordinary_width_le (n : ℕ) :
+  √(↑n * Real.log (Real.log (↑n + 16))) ≤ Stochastic.WalshGrowth.width n
+checked declaration: Stochastic.WalshGrowth.sqrt_small
+Stochastic.WalshGrowth.sqrt_small (C : ℝ) (k : ℕ) (large : 5120 * C ^ 4 < ↑k + 1) :
+  16 * C ^ 2 * √(20 * (↑k + 1)) < ↑k + 1
+checked declaration: Stochastic.WalshGrowth.width._proof_1
+Stochastic.WalshGrowth.width._proof_1 : (15 + 1).AtLeastTwo
+checked declaration: Stochastic.WalshGrowth.width_nonneg
+Stochastic.WalshGrowth.width_nonneg (n : ℕ) : 0 ≤ Stochastic.WalshGrowth.width n
+checked declaration: Stochastic.WalshGrowth.width_scaled
+Stochastic.WalshGrowth.width_scaled {k n : ℕ} (elapsed : n ≤ Stochastic.WalshSchedule.horizon k) :
+  Stochastic.WalshGrowth.width n ^ 2 * (↑k + 1) ≤ 4 * (2 ^ k) ^ 2 * √(20 * (↑k + 1))
+checked declaration: Stochastic.WalshGrowth.width_small
+Stochastic.WalshGrowth.width_small (C : ℝ) (nonnegative : 0 ≤ C) {k n : ℕ}
+  (elapsed : n ≤ Stochastic.WalshSchedule.horizon k) (large : 5120 * C ^ 4 < ↑k + 1) :
+  2 * C * Stochastic.WalshGrowth.width n < 2 ^ k
+checked declaration: Stochastic.WalshGrowth.width_square
+Stochastic.WalshGrowth.width_square (n : ℕ) :
+  Stochastic.WalshGrowth.width n ^ 2 = ↑n * max 1 (Real.log (Real.log (↑n + 16)))
+checked declaration: Stochastic.WalshLevel.block_sum
+Stochastic.WalshLevel.block_sum {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k) (r : Fin m)
+  (seed : Stochastic.WalshLevel.Seed k m) :
+  ∑ a, Stochastic.WalshLevel.value offset (r, a) seed =
+    Stochastic.WalshBlock.sign (seed.2 r) * if seed.1 = offset r then 2 ^ k else 0
+checked declaration: Stochastic.WalshLevel.expect_sum
+Stochastic.WalshLevel.expect_sum {k m : ℕ} (f : Stochastic.WalshLevel.Seed k m → ℝ) :
+  (Stochastic.WalshLevel.seedProgram k m).expect f = 2⁻¹ ^ (k + m) * ∑ seed, f seed
+checked declaration: Stochastic.WalshLevel.flip.eq_1
+Stochastic.WalshLevel.flip.eq_1 {m : ℕ} (r : Fin m) (bits : Fin m → Bool) (i : Fin m) :
+  Stochastic.WalshLevel.flip r bits i = if i = r then !bits i else bits i
+checked declaration: Stochastic.WalshLevel.flip_twice
+Stochastic.WalshLevel.flip_twice {m : ℕ} (r : Fin m) (bits : Fin m → Bool) :
+  Stochastic.WalshLevel.flip r (Stochastic.WalshLevel.flip r bits) = bits
+checked declaration: Stochastic.WalshLevel.limited_independent
+Stochastic.WalshLevel.limited_independent {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k) :
+  Stochastic.LimitedIndependent 3 (Stochastic.WalshLevel.realValue offset)
+    (Stochastic.WalshLevel.seedProgram k m).law.toMeasure
+checked declaration: Stochastic.WalshLevel.measure_mass
+Stochastic.WalshLevel.measure_mass (k m : ℕ) (seed : Stochastic.WalshLevel.Seed k m) :
+  (Stochastic.WalshLevel.seedProgram k m).law.toMeasure.real {seed} = 2⁻¹ ^ (k + m)
+checked declaration: Stochastic.WalshLevel.moments
+Stochastic.WalshLevel.moments {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k) :
+  Stochastic.RademacherThree.Moments (Stochastic.WalshLevel.seedProgram k m) (Stochastic.WalshLevel.realValue offset)
+checked declaration: Stochastic.WalshLevel.offsets_injective
+Stochastic.WalshLevel.offsets_injective {k m : ℕ} (bound : m ≤ 2 ^ k) :
+  Function.Injective (Stochastic.WalshLevel.offsets bound)
+checked declaration: Stochastic.WalshLevel.outputBit.eq_1
+Stochastic.WalshLevel.outputBit.eq_1 {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) (seed : Stochastic.WalshLevel.Seed k m) :
+  Stochastic.WalshLevel.outputBit offset site seed = decide (Stochastic.WalshLevel.value offset site seed = -1)
+checked declaration: Stochastic.WalshLevel.output_card
+Stochastic.WalshLevel.output_card (k m : ℕ) : Fintype.card (Stochastic.WalshLevel.Site k m) = m * 2 ^ k
+checked declaration: Stochastic.WalshLevel.output_eq
+Stochastic.WalshLevel.output_eq {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) (seed : Stochastic.WalshLevel.Seed k m) :
+  Stochastic.RademacherThree.output (Stochastic.WalshLevel.realValue offset) site seed =
+    Stochastic.WalshLevel.outputBit offset site seed
+checked declaration: Stochastic.WalshLevel.realValue.eq_1
+Stochastic.WalshLevel.realValue.eq_1 {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) (seed : Stochastic.WalshLevel.Seed k m) :
+  Stochastic.WalshLevel.realValue offset site seed = ↑(Stochastic.WalshLevel.value offset site seed)
+checked declaration: Stochastic.WalshLevel.seedProgram.eq_1
+Stochastic.WalshLevel.seedProgram.eq_1 (k m : ℕ) :
+  Stochastic.WalshLevel.seedProgram k m =
+    (Stochastic.EntropyBits.bitProgram k).pair (Stochastic.EntropyBits.bitProgram m)
+checked declaration: Stochastic.WalshLevel.seed_card
+Stochastic.WalshLevel.seed_card (k m : ℕ) : Fintype.card (Stochastic.WalshLevel.Seed k m) = 2 ^ (k + m)
+checked declaration: Stochastic.WalshLevel.seed_mass
+Stochastic.WalshLevel.seed_mass (k m : ℕ) (seed : Stochastic.WalshLevel.Seed k m) :
+  (Stochastic.WalshLevel.seedProgram k m).law seed = 2⁻¹ ^ (k + m)
+checked declaration: Stochastic.WalshLevel.sign_abs
+Stochastic.WalshLevel.sign_abs (bit : Bool) : |Stochastic.WalshBlock.sign bit| = 1
+checked declaration: Stochastic.WalshLevel.sign_not
+Stochastic.WalshLevel.sign_not (bit : Bool) : (Stochastic.WalshBlock.sign !bit) = -Stochastic.WalshBlock.sign bit
+checked declaration: Stochastic.WalshLevel.spike_probability
+Stochastic.WalshLevel.spike_probability {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (distinct : Function.Injective offset) :
+  ((Stochastic.WalshLevel.seedProgram k m).expect fun seed => if ∃ r, seed.1 = offset r then 1 else 0) = ↑m / 2 ^ k
+checked declaration: Stochastic.WalshLevel.sum_cancel
+Stochastic.WalshLevel.sum_cancel.{u_1} {α : Type u_1} [Fintype α] (e : α ≃ α) (f : α → ℤ)
+  (negate : ∀ (x : α), f (e x) = -f x) : ∑ x, f x = 0
+checked declaration: Stochastic.WalshLevel.sum_pair
+Stochastic.WalshLevel.sum_pair {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (x y : Stochastic.WalshLevel.Site k m) (different : x ≠ y) :
+  ∑ seed, Stochastic.WalshLevel.value offset x seed * Stochastic.WalshLevel.value offset y seed = 0
+checked declaration: Stochastic.WalshLevel.sum_triple
+Stochastic.WalshLevel.sum_triple {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (x y z : Stochastic.WalshLevel.Site k m) :
+  ∑ seed,
+      Stochastic.WalshLevel.value offset x seed * Stochastic.WalshLevel.value offset y seed *
+        Stochastic.WalshLevel.value offset z seed =
+    0
+checked declaration: Stochastic.WalshLevel.sum_value
+Stochastic.WalshLevel.sum_value {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) : ∑ seed, Stochastic.WalshLevel.value offset site seed = 0
+checked declaration: Stochastic.WalshLevel.total_sum_abs
+Stochastic.WalshLevel.total_sum_abs {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (distinct : Function.Injective offset) (seed : Stochastic.WalshLevel.Seed k m) :
+  |∑ site, Stochastic.WalshLevel.value offset site seed| = if ∃ r, seed.1 = offset r then 2 ^ k else 0
+checked declaration: Stochastic.WalshLevel.tuple_law
+Stochastic.WalshLevel.tuple_law {k m t : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (sites : Fin t → Stochastic.WalshLevel.Site k m) (distinct : Function.Injective sites) (budget : t ≤ 3) :
+  PMF.map (fun seed i => Stochastic.WalshLevel.outputBit offset (sites i) seed)
+      (Stochastic.WalshLevel.seedProgram k m).law =
+    (Stochastic.EntropyBits.bitProgram t).law
+checked declaration: Stochastic.WalshLevel.value.eq_1
+Stochastic.WalshLevel.value.eq_1 {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) (seed : Stochastic.WalshLevel.Seed k m) :
+  Stochastic.WalshLevel.value offset site seed =
+    Stochastic.WalshBlock.value site.2 (seed.2 site.1, Stochastic.WalshLevel.xorBits seed.1 (offset site.1))
+checked declaration: Stochastic.WalshLevel.value_flip
+Stochastic.WalshLevel.value_flip {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) (u : Stochastic.WalshBlock.Bits k) (bits : Fin m → Bool) (r : Fin m) :
+  Stochastic.WalshLevel.value offset site (u, Stochastic.WalshLevel.flip r bits) =
+    if site.1 = r then -Stochastic.WalshLevel.value offset site (u, bits)
+    else Stochastic.WalshLevel.value offset site (u, bits)
+checked declaration: Stochastic.WalshLevel.value_flip_here
+Stochastic.WalshLevel.value_flip_here {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k) (r : Fin m)
+  (a u : Stochastic.WalshBlock.Bits k) (bits : Fin m → Bool) :
+  Stochastic.WalshLevel.value offset (r, a) (u, Stochastic.WalshLevel.flip r bits) =
+    -Stochastic.WalshLevel.value offset (r, a) (u, bits)
+checked declaration: Stochastic.WalshLevel.value_flip_other
+Stochastic.WalshLevel.value_flip_other {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) (u : Stochastic.WalshBlock.Bits k) (bits : Fin m → Bool) (r : Fin m)
+  (different : site.1 ≠ r) :
+  Stochastic.WalshLevel.value offset site (u, Stochastic.WalshLevel.flip r bits) =
+    Stochastic.WalshLevel.value offset site (u, bits)
+checked declaration: Stochastic.WalshLevel.value_square
+Stochastic.WalshLevel.value_square {k m : ℕ} (offset : Fin m → Stochastic.WalshBlock.Bits k)
+  (site : Stochastic.WalshLevel.Site k m) (seed : Stochastic.WalshLevel.Seed k m) :
+  Stochastic.WalshLevel.value offset site seed * Stochastic.WalshLevel.value offset site seed = 1
+checked declaration: Stochastic.WalshLevel.xor_twice
+Stochastic.WalshLevel.xor_twice {k : ℕ} (u v : Stochastic.WalshBlock.Bits k) :
+  Stochastic.WalshLevel.xorBits (Stochastic.WalshLevel.xorBits u v) v = u
+checked declaration: Stochastic.WalshLevel.xor_zero_iff
+Stochastic.WalshLevel.xor_zero_iff {k : ℕ} (u v : Stochastic.WalshBlock.Bits k) :
+  (Stochastic.WalshLevel.xorBits u v = fun x => false) ↔ u = v
+checked declaration: Stochastic.WalshSchedule.before.eq_1
+Stochastic.WalshSchedule.before.eq_1 (k : ℕ) :
+  Stochastic.WalshSchedule.before k = ∑ i ∈ Finset.range k, Stochastic.WalshSchedule.length i
+checked declaration: Stochastic.WalshSchedule.before_lower
+Stochastic.WalshSchedule.before_lower (k : ℕ) : k ≤ Stochastic.WalshSchedule.before k
+checked declaration: Stochastic.WalshSchedule.before_succ
+Stochastic.WalshSchedule.before_succ (k : ℕ) :
+  Stochastic.WalshSchedule.before (k + 1) = Stochastic.WalshSchedule.before k + Stochastic.WalshSchedule.length k
+checked declaration: Stochastic.WalshSchedule.enough_addresses
+Stochastic.WalshSchedule.enough_addresses (k : ℕ) : k + 1 ≤ 2 ^ k
+checked declaration: Stochastic.WalshSchedule.horizon.eq_1
+Stochastic.WalshSchedule.horizon.eq_1 (k : ℕ) :
+  Stochastic.WalshSchedule.horizon k = Stochastic.WalshSchedule.before (k + 1)
+checked declaration: Stochastic.WalshSchedule.horizon_bound
+Stochastic.WalshSchedule.horizon_bound (k : ℕ) :
+  Stochastic.WalshSchedule.horizon k ≤ 2 * Stochastic.WalshSchedule.length k
+checked declaration: Stochastic.WalshSchedule.horizon_exponential
+Stochastic.WalshSchedule.horizon_exponential (k : ℕ) : Stochastic.WalshSchedule.horizon k ≤ 2 * 4 ^ k
+checked declaration: Stochastic.WalshSchedule.horizon_lower
+Stochastic.WalshSchedule.horizon_lower (k : ℕ) : k + 1 ≤ Stochastic.WalshSchedule.horizon k
+checked declaration: Stochastic.WalshSchedule.horizon_scaled
+Stochastic.WalshSchedule.horizon_scaled (k : ℕ) : Stochastic.WalshSchedule.horizon k * (k + 1) ≤ 2 * (2 ^ k) ^ 2
+checked declaration: Stochastic.WalshSchedule.horizon_succ
+Stochastic.WalshSchedule.horizon_succ (k : ℕ) :
+  Stochastic.WalshSchedule.horizon (k + 1) =
+    Stochastic.WalshSchedule.horizon k + Stochastic.WalshSchedule.length (k + 1)
+checked declaration: Stochastic.WalshSchedule.length.eq_1
+Stochastic.WalshSchedule.length.eq_1 (k : ℕ) :
+  Stochastic.WalshSchedule.length k = Stochastic.WalshSchedule.multiplicity k * 2 ^ k
+checked declaration: Stochastic.WalshSchedule.length_doubles
+Stochastic.WalshSchedule.length_doubles (k : ℕ) :
+  2 * Stochastic.WalshSchedule.length k ≤ Stochastic.WalshSchedule.length (k + 1)
+checked declaration: Stochastic.WalshSchedule.length_pos
+Stochastic.WalshSchedule.length_pos (k : ℕ) : 0 < Stochastic.WalshSchedule.length k
+checked declaration: Stochastic.WalshSchedule.multiplicity.eq_1
+Stochastic.WalshSchedule.multiplicity.eq_1 (k : ℕ) : Stochastic.WalshSchedule.multiplicity k = 2 ^ k / (k + 1)
+checked declaration: Stochastic.WalshSchedule.multiplicity_budget
+Stochastic.WalshSchedule.multiplicity_budget (k : ℕ) : Stochastic.WalshSchedule.multiplicity k * (k + 1) ≤ 2 ^ k
+checked declaration: Stochastic.WalshSchedule.multiplicity_le
+Stochastic.WalshSchedule.multiplicity_le (k : ℕ) : Stochastic.WalshSchedule.multiplicity k ≤ 2 ^ k
+checked declaration: Stochastic.WalshSchedule.multiplicity_monotone
+Stochastic.WalshSchedule.multiplicity_monotone (k : ℕ) :
+  Stochastic.WalshSchedule.multiplicity k ≤ Stochastic.WalshSchedule.multiplicity (k + 1)
+checked declaration: Stochastic.WalshSchedule.multiplicity_pos
+Stochastic.WalshSchedule.multiplicity_pos (k : ℕ) : 0 < Stochastic.WalshSchedule.multiplicity k
+checked declaration: Stochastic.WalshSchedule.probability_lower
+Stochastic.WalshSchedule.probability_lower (k : ℕ) :
+  1 / (2 * (↑k + 1)) ≤ ↑(Stochastic.WalshSchedule.multiplicity k) / 2 ^ k
+checked declaration: Stochastic.WalshSchedule.reciprocal_budget
+Stochastic.WalshSchedule.reciprocal_budget (k : ℕ) : 2 ^ k ≤ 2 * (Stochastic.WalshSchedule.multiplicity k * (k + 1))
+checked declaration: Stochastic.WalshTimeline.bit_marginal
+Stochastic.WalshTimeline.bit_marginal (n : ℕ) :
+  MeasureTheory.Measure.map (Stochastic.WalshTimeline.timedBit n) Stochastic.WalshTimeline.measure =
+    Stochastic.Program.coin.law.toMeasure
+checked declaration: Stochastic.WalshTimeline.bits_limited_independent
+Stochastic.WalshTimeline.bits_limited_independent :
+  Stochastic.LimitedIndependent 3 Stochastic.WalshTimeline.timedBit Stochastic.WalshTimeline.measure
+checked declaration: Stochastic.WalshTimeline.bits_tuple_law
+Stochastic.WalshTimeline.bits_tuple_law {t : ℕ} (sites : Fin t → ℕ) (distinct : Function.Injective sites)
+  (budget : t ≤ 3) :
+  MeasureTheory.Measure.map (fun ω i => Stochastic.WalshTimeline.timedBit (sites i) ω)
+      Stochastic.WalshTimeline.measure =
+    (Stochastic.EntropyBits.bitProgram t).law.toMeasure
+checked declaration: Stochastic.WalshTimeline.decidableSpike._proof_1
+Stochastic.WalshTimeline.decidableSpike._proof_1 (k : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  (decide
+        (∃ k_1 < Stochastic.WalshSchedule.multiplicity k,
+          ∀ (h : k_1 < Stochastic.WalshSchedule.multiplicity k),
+            (fun r => (ω k).1 = Stochastic.WalshTimeline.offset k r) ⟨k_1, h⟩)).Reflects
+    (Stochastic.WalshTimeline.spike k ω)
+checked declaration: Stochastic.WalshTimeline.increment_abs
+Stochastic.WalshTimeline.increment_abs (k : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  |Stochastic.WalshTimeline.prefixSum (Stochastic.WalshSchedule.before (k + 1)) ω -
+        Stochastic.WalshTimeline.prefixSum (Stochastic.WalshSchedule.before k) ω| =
+    if Stochastic.WalshTimeline.spike k ω then 2 ^ k else 0
+checked declaration: Stochastic.WalshTimeline.infinitely_many_spikes
+Stochastic.WalshTimeline.infinitely_many_spikes :
+  Stochastic.WalshTimeline.measure (Filter.limsup Stochastic.WalshTimeline.spikeSet Filter.atTop) = 1
+checked declaration: Stochastic.WalshTimeline.instIsProbabilityMeasureSourceMeasure
+Stochastic.WalshTimeline.instIsProbabilityMeasureSourceMeasure :
+  MeasureTheory.IsProbabilityMeasure Stochastic.WalshTimeline.measure
+checked declaration: Stochastic.WalshTimeline.levelProgram.eq_1
+Stochastic.WalshTimeline.levelProgram.eq_1 (k : ℕ) :
+  Stochastic.WalshTimeline.levelProgram k =
+    Stochastic.WalshLevel.seedProgram k (Stochastic.WalshSchedule.multiplicity k)
+checked declaration: Stochastic.WalshTimeline.lil_counterexample
+Stochastic.WalshTimeline.lil_counterexample :
+  Stochastic.LimitedIndependent 3 Stochastic.WalshTimeline.timedReal Stochastic.WalshTimeline.measure ∧
+    (∀ (n : ℕ), MeasureTheory.Integrable (Stochastic.WalshTimeline.timedReal n) Stochastic.WalshTimeline.measure) ∧
+      (∀ (n : ℕ),
+          ∫ (ω : Stochastic.WalshTimeline.Source),
+              Stochastic.WalshTimeline.timedReal n ω ∂Stochastic.WalshTimeline.measure =
+            0) ∧
+        (∀ (n : ℕ) (ω : Stochastic.WalshTimeline.Source), Stochastic.WalshTimeline.timedReal n ω ^ 2 = 1) ∧
+          ∃ E,
+            MeasurableSet E ∧
+              Stochastic.WalshTimeline.measure E = 1 ∧
+                ∀ ω ∈ E,
+                  ∀ (C : ℝ),
+                    0 ≤ C →
+                      ∀ (N : ℕ),
+                        ∃ n, N ≤ n ∧ C * Stochastic.WalshGrowth.width n < |↑(Stochastic.WalshTimeline.prefixSum n ω)|
+checked declaration: Stochastic.WalshTimeline.lil_failure_at_spikes
+Stochastic.WalshTimeline.lil_failure_at_spikes (ω : Stochastic.WalshTimeline.Source)
+  (infinitely : ∀ (K : ℕ), ∃ k, K ≤ k ∧ Stochastic.WalshTimeline.spike k ω) (C : ℝ) (nonnegative : 0 ≤ C) (N : ℕ) :
+  ∃ n, N ≤ n ∧ C * Stochastic.WalshGrowth.width n < |↑(Stochastic.WalshTimeline.prefixSum n ω)|
+checked declaration: Stochastic.WalshTimeline.limited_independent
+Stochastic.WalshTimeline.limited_independent :
+  Stochastic.LimitedIndependent 3 Stochastic.WalshTimeline.timedReal Stochastic.WalshTimeline.measure
+checked declaration: Stochastic.WalshTimeline.limsup_iff
+Stochastic.WalshTimeline.limsup_iff (ω : Stochastic.WalshTimeline.Source) :
+  ω ∈ Filter.limsup Stochastic.WalshTimeline.spikeSet Filter.atTop ↔
+    ∀ (K : ℕ), ∃ k, K ≤ k ∧ Stochastic.WalshTimeline.spike k ω
+checked declaration: Stochastic.WalshTimeline.localSpike_measurable
+Stochastic.WalshTimeline.localSpike_measurable (k : ℕ) : MeasurableSet (Stochastic.WalshTimeline.localSpike k)
+checked declaration: Stochastic.WalshTimeline.local_bit_law
+Stochastic.WalshTimeline.local_bit_law (k : ℕ) (site : Stochastic.WalshTimeline.LevelSite k) :
+  PMF.map (Stochastic.WalshLevel.outputBit (Stochastic.WalshTimeline.offset k) site)
+      (Stochastic.WalshTimeline.levelProgram k).law =
+    Stochastic.Program.coin.law
+checked declaration: Stochastic.WalshTimeline.local_limited_bits
+Stochastic.WalshTimeline.local_limited_bits (k : ℕ) :
+  Stochastic.LimitedIndependent 3 (Stochastic.WalshLevel.outputBit (Stochastic.WalshTimeline.offset k))
+    (Stochastic.WalshTimeline.levelProgram k).law.toMeasure
+checked declaration: Stochastic.WalshTimeline.mean_zero
+Stochastic.WalshTimeline.mean_zero (n : ℕ) :
+  ∫ (ω : Stochastic.WalshTimeline.Source), Stochastic.WalshTimeline.timedReal n ω ∂Stochastic.WalshTimeline.measure = 0
+checked declaration: Stochastic.WalshTimeline.offset_injective
+Stochastic.WalshTimeline.offset_injective (k : ℕ) : Function.Injective (Stochastic.WalshTimeline.offset k)
+checked declaration: Stochastic.WalshTimeline.ordinary_lil_counterexample
+Stochastic.WalshTimeline.ordinary_lil_counterexample :
+  ∃ E,
+    MeasurableSet E ∧
+      Stochastic.WalshTimeline.measure E = 1 ∧
+        ∀ ω ∈ E,
+          ∀ (C : ℝ),
+            0 ≤ C →
+              ∀ (N : ℕ),
+                ∃ n, N ≤ n ∧ C * √(↑n * Real.log (Real.log (↑n + 16))) < |↑(Stochastic.WalshTimeline.prefixSum n ω)|
+checked declaration: Stochastic.WalshTimeline.partial_at_before
+Stochastic.WalshTimeline.partial_at_before (k : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  Stochastic.WalshTimeline.prefixSum (Stochastic.WalshSchedule.before k) ω =
+    ∑ j ∈ Finset.range k, Stochastic.WalshTimeline.levelTotal j ω
+checked declaration: Stochastic.WalshTimeline.partial_before_succ
+Stochastic.WalshTimeline.partial_before_succ (k : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  Stochastic.WalshTimeline.prefixSum (Stochastic.WalshSchedule.before (k + 1)) ω =
+    Stochastic.WalshTimeline.prefixSum (Stochastic.WalshSchedule.before k) ω + Stochastic.WalshTimeline.levelTotal k ω
+checked declaration: Stochastic.WalshTimeline.partial_eq_sum
+Stochastic.WalshTimeline.partial_eq_sum (n : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  Stochastic.WalshTimeline.prefixSum n ω = ∑ i ∈ Finset.range n, Stochastic.WalshTimeline.timedValue i ω
+checked declaration: Stochastic.WalshTimeline.prefixSum.eq_1
+Stochastic.WalshTimeline.prefixSum.eq_1 (n : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  Stochastic.WalshTimeline.prefixSum n ω =
+    Stochastic.Concatenation.prefixSum Stochastic.WalshSchedule.length Stochastic.WalshSchedule.length_pos
+      (fun site => Stochastic.WalshTimeline.finiteValue site ω) n
+checked declaration: Stochastic.WalshTimeline.spikeSet.eq_1
+Stochastic.WalshTimeline.spikeSet.eq_1 (k : ℕ) :
+  Stochastic.WalshTimeline.spikeSet k = {ω | Stochastic.WalshTimeline.spike k ω}
+checked declaration: Stochastic.WalshTimeline.spikeSet_measurable
+Stochastic.WalshTimeline.spikeSet_measurable (k : ℕ) : MeasurableSet (Stochastic.WalshTimeline.spikeSet k)
+checked declaration: Stochastic.WalshTimeline.spike_checkpoint
+Stochastic.WalshTimeline.spike_checkpoint (k : ℕ) (ω : Stochastic.WalshTimeline.Source)
+  (active : Stochastic.WalshTimeline.spike k ω) :
+  2 ^ k ≤ 2 * |Stochastic.WalshTimeline.prefixSum (Stochastic.WalshSchedule.before k) ω| ∨
+    2 ^ k ≤ 2 * |Stochastic.WalshTimeline.prefixSum (Stochastic.WalshSchedule.before (k + 1)) ω|
+checked declaration: Stochastic.WalshTimeline.spike_measure
+Stochastic.WalshTimeline.spike_measure (k : ℕ) :
+  Stochastic.WalshTimeline.measure (Stochastic.WalshTimeline.spikeSet k) =
+    (Stochastic.WalshTimeline.levelProgram k).law.toMeasure (Stochastic.WalshTimeline.localSpike k)
+checked declaration: Stochastic.WalshTimeline.spike_probability_lower
+Stochastic.WalshTimeline.spike_probability_lower (k : ℕ) :
+  1 / (2 * (↑k + 1)) ≤ Stochastic.WalshTimeline.measure.real (Stochastic.WalshTimeline.spikeSet k)
+checked declaration: Stochastic.WalshTimeline.spike_real
+Stochastic.WalshTimeline.spike_real (k : ℕ) :
+  Stochastic.WalshTimeline.measure.real (Stochastic.WalshTimeline.spikeSet k) =
+    ↑(Stochastic.WalshSchedule.multiplicity k) / 2 ^ k
+checked declaration: Stochastic.WalshTimeline.spike_tsum
+Stochastic.WalshTimeline.spike_tsum :
+  ∑' (k : ℕ), Stochastic.WalshTimeline.measure (Stochastic.WalshTimeline.spikeSet k) = ⊤
+checked declaration: Stochastic.WalshTimeline.spikes_independent
+Stochastic.WalshTimeline.spikes_independent :
+  ProbabilityTheory.iIndepSet Stochastic.WalshTimeline.spikeSet Stochastic.WalshTimeline.measure
+checked declaration: Stochastic.WalshTimeline.square_one
+Stochastic.WalshTimeline.square_one (n : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  Stochastic.WalshTimeline.timedReal n ω ^ 2 = 1
+checked declaration: Stochastic.WalshTimeline.time_decode
+Stochastic.WalshTimeline.time_decode (n : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  Stochastic.WalshTimeline.timedValue n ω =
+    Stochastic.WalshTimeline.finiteValue
+      (Stochastic.Concatenation.decode Stochastic.WalshSchedule.length Stochastic.WalshSchedule.length_pos n) ω
+checked declaration: Stochastic.WalshTimeline.timedBit_measurable
+Stochastic.WalshTimeline.timedBit_measurable (n : ℕ) : Measurable (Stochastic.WalshTimeline.timedBit n)
+checked declaration: Stochastic.WalshTimeline.timedReal_integrable
+Stochastic.WalshTimeline.timedReal_integrable (n : ℕ) :
+  MeasureTheory.Integrable (Stochastic.WalshTimeline.timedReal n) Stochastic.WalshTimeline.measure
+checked declaration: Stochastic.WalshTimeline.timedReal_measurable
+Stochastic.WalshTimeline.timedReal_measurable (n : ℕ) : Measurable (Stochastic.WalshTimeline.timedReal n)
+checked declaration: Stochastic.WalshTimeline.unit
+Stochastic.WalshTimeline.unit (n : ℕ) (ω : Stochastic.WalshTimeline.Source) :
+  Stochastic.WalshTimeline.timedValue n ω * Stochastic.WalshTimeline.timedValue n ω = 1
+checked declaration: Stochastic.WatermarkDetector.Plan.mk.congr_simp
+Stochastic.WatermarkDetector.Plan.mk.congr_simp.{u_1} {Context : Type u_1} {n : ℕ} (inputs inputs✝ : List Context)
+  (e_inputs : inputs = inputs✝) (length_eq : inputs.length = n + 1) (distinct : inputs.Nodup)
+  (count_limit : n + 1 ≤ 4096) :
+  { inputs := inputs, length_eq := length_eq, distinct := distinct, count_limit := count_limit } =
+    { inputs := inputs✝, length_eq := ⋯, distinct := ⋯, count_limit := count_limit }
+checked declaration: Stochastic.WatermarkEdits.Alignment.brecOn
+Stochastic.WatermarkEdits.Alignment.brecOn.{u_1} {Token : Type u_1}
+  {motive : (a a_1 : List Token) → (a_2 : ℕ) → Stochastic.WatermarkEdits.Alignment a a_1 a_2 → Prop}
+  {a✝ a✝¹ : List Token} {a✝² : ℕ} (t : Stochastic.WatermarkEdits.Alignment a✝ a✝¹ a✝²)
+  (F_1 :
+    ∀ (a a_1 : List Token) (a_2 : ℕ) (t : Stochastic.WatermarkEdits.Alignment a a_1 a_2),
+      Stochastic.WatermarkEdits.Alignment.below t → motive a a_1 a_2 t) :
+  motive a✝ a✝¹ a✝² t
+checked declaration: Stochastic.WatermarkEdits.Alignment.count_le
+Stochastic.WatermarkEdits.Alignment.count_le.{u_1} {Token : Type u_1} [DecidableEq Token] (known : Token → Prop)
+  [DecidablePred known] {left right : List Token} {cost : ℕ}
+  (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  (Stochastic.WatermarkEdits.admitted known right).card ≤ (Stochastic.WatermarkEdits.admitted known left).card + cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.filtered_gained_le
+Stochastic.WatermarkEdits.Alignment.filtered_gained_le.{u_1} {Token : Type u_1} [DecidableEq Token]
+  (known : Token → Prop) [DecidablePred known] {left right : List Token} {cost : ℕ}
+  (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  (Finset.filter known right.toFinset \ Finset.filter known left.toFinset).card ≤ cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.filtered_lost_le
+Stochastic.WatermarkEdits.Alignment.filtered_lost_le.{u_1} {Token : Type u_1} [DecidableEq Token] (known : Token → Prop)
+  [DecidablePred known] {left right : List Token} {cost : ℕ}
+  (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  (Finset.filter known left.toFinset \ Finset.filter known right.toFinset).card ≤ cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.gained_le
+Stochastic.WatermarkEdits.Alignment.gained_le.{u_1} {Token : Type u_1} [DecidableEq Token] {left right : List Token}
+  {cost : ℕ} (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  (right.toFinset \ left.toFinset).card ≤ cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.length_le
+Stochastic.WatermarkEdits.Alignment.length_le.{u_1} {Token : Type u_1} {left right : List Token} {cost : ℕ}
+  (alignment : Stochastic.WatermarkEdits.Alignment left right cost) : right.length ≤ left.length + cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.lost_le
+Stochastic.WatermarkEdits.Alignment.lost_le.{u_1} {Token : Type u_1} [DecidableEq Token] {left right : List Token}
+  {cost : ℕ} (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  (left.toFinset \ right.toFinset).card ≤ cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.map
+Stochastic.WatermarkEdits.Alignment.map.{u_1, u_2} {Token : Type u_1} {Other : Type u_2} (f : Token → Other)
+  {left right : List Token} {cost : ℕ} (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  Stochastic.WatermarkEdits.Alignment (List.map f left) (List.map f right) cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.refl
+Stochastic.WatermarkEdits.Alignment.refl.{u_1} {Token : Type u_1} (tokens : List Token) :
+  Stochastic.WatermarkEdits.Alignment tokens tokens 0
+checked declaration: Stochastic.WatermarkEdits.Alignment.score_abs_sub_le
+Stochastic.WatermarkEdits.Alignment.score_abs_sub_le.{u_1} {Token : Type u_1} [DecidableEq Token] (known : Token → Prop)
+  [DecidablePred known] (weight : Token → ℚ) (nonnegative : ∀ (token : Token), 0 ≤ weight token) (bound : ℚ)
+  (bound_nonnegative : 0 ≤ bound) (bounded : ∀ (token : Token), weight token ≤ bound) {left right : List Token}
+  {cost : ℕ} (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  |Stochastic.WatermarkEdits.score known weight left - Stochastic.WatermarkEdits.score known weight right| ≤
+    bound * ↑cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.score_le
+Stochastic.WatermarkEdits.Alignment.score_le.{u_1} {Token : Type u_1} [DecidableEq Token] (known : Token → Prop)
+  [DecidablePred known] (weight : Token → ℚ) (nonnegative : ∀ (token : Token), 0 ≤ weight token) (bound : ℚ)
+  (bound_nonnegative : 0 ≤ bound) (bounded : ∀ (token : Token), weight token ≤ bound) {left right : List Token}
+  {cost : ℕ} (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  Stochastic.WatermarkEdits.score known weight left ≤ Stochastic.WatermarkEdits.score known weight right + bound * ↑cost
+checked declaration: Stochastic.WatermarkEdits.Alignment.symm
+Stochastic.WatermarkEdits.Alignment.symm.{u_1} {Token : Type u_1} {left right : List Token} {cost : ℕ}
+  (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  Stochastic.WatermarkEdits.Alignment right left cost
+checked declaration: Stochastic.WatermarkEdits.insert_sdiff_insert_subset
+Stochastic.WatermarkEdits.insert_sdiff_insert_subset.{u_1} {Token : Type u_1} [DecidableEq Token] (token : Token)
+  (left right : Finset Token) : insert token left \ insert token right ⊆ left \ right
+checked declaration: Stochastic.WatermarkEdits.insert_sdiff_subset
+Stochastic.WatermarkEdits.insert_sdiff_subset.{u_1} {Token : Type u_1} [DecidableEq Token] (token : Token)
+  (left right : Finset Token) : insert token left \ right ⊆ insert token (left \ right)
+checked declaration: Stochastic.WatermarkEdits.score.congr_simp
+Stochastic.WatermarkEdits.score.congr_simp.{u_1} {Token : Type u_1} {inst✝ : DecidableEq Token} [DecidableEq Token]
+  (known known✝ : Token → Prop) (e_known : known = known✝) {inst✝¹ : DecidablePred known} [DecidablePred known✝]
+  (weight weight✝ : Token → ℚ) (e_weight : weight = weight✝) (tokens tokens✝ : List Token)
+  (e_tokens : tokens = tokens✝) :
+  Stochastic.WatermarkEdits.score known weight tokens = Stochastic.WatermarkEdits.score known✝ weight✝ tokens✝
+checked declaration: Stochastic.WatermarkEdits.score_nonnegative
+Stochastic.WatermarkEdits.score_nonnegative.{u_1} {Token : Type u_1} [DecidableEq Token] (known : Token → Prop)
+  [DecidablePred known] (weight : Token → ℚ) (nonnegative : ∀ (token : Token), 0 ≤ weight token) (tokens : List Token) :
+  0 ≤ Stochastic.WatermarkEdits.score known weight tokens
+checked declaration: Stochastic.WatermarkEdits.sdiff_insert_subset
+Stochastic.WatermarkEdits.sdiff_insert_subset.{u_1} {Token : Type u_1} [DecidableEq Token] (token : Token)
+  (left right : Finset Token) : left \ insert token right ⊆ left \ right
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.inj
+Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.inj {W : ℕ} {alpha : ℚ} {key : Stochastic.EntropyVector.Words W}
+  {next : ℕ} {alarm : Bool} {capital : ℚ} {lastReport : Option Stochastic.WatermarkPolynomial.Erasure.Report}
+  {alpha✝ : ℚ} {key✝ : Stochastic.EntropyVector.Words W} {next✝ : ℕ} {alarm✝ : Bool} {capital✝ : ℚ}
+  {lastReport✝ : Option Stochastic.WatermarkPolynomial.Erasure.Report} :
+  { alpha := alpha, key := key, next := next, alarm := alarm, capital := capital, lastReport := lastReport } =
+      { alpha := alpha✝, key := key✝, next := next✝, alarm := alarm✝, capital := capital✝, lastReport := lastReport✝ } →
+    alpha = alpha✝ ∧ key = key✝ ∧ next = next✝ ∧ alarm = alarm✝ ∧ capital = capital✝ ∧ lastReport = lastReport✝
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.injEq
+Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.injEq {W : ℕ} (alpha : ℚ)
+  (key : Stochastic.EntropyVector.Words W) (next : ℕ) (alarm : Bool) (capital : ℚ)
+  (lastReport : Option Stochastic.WatermarkPolynomial.Erasure.Report) (alpha✝ : ℚ)
+  (key✝ : Stochastic.EntropyVector.Words W) (next✝ : ℕ) (alarm✝ : Bool) (capital✝ : ℚ)
+  (lastReport✝ : Option Stochastic.WatermarkPolynomial.Erasure.Report) :
+  ({ alpha := alpha, key := key, next := next, alarm := alarm, capital := capital, lastReport := lastReport } =
+      { alpha := alpha✝, key := key✝, next := next✝, alarm := alarm✝, capital := capital✝,
+        lastReport := lastReport✝ }) =
+    (alpha = alpha✝ ∧ key = key✝ ∧ next = next✝ ∧ alarm = alarm✝ ∧ capital = capital✝ ∧ lastReport = lastReport✝)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.sizeOf_spec
+Stochastic.WatermarkPolynomial.Erasure.Anytime.State.mk.sizeOf_spec {W : ℕ} (alpha : ℚ)
+  (key : Stochastic.EntropyVector.Words W) (next : ℕ) (alarm : Bool) (capital : ℚ)
+  (lastReport : Option Stochastic.WatermarkPolynomial.Erasure.Report) :
+  sizeOf { alpha := alpha, key := key, next := next, alarm := alarm, capital := capital, lastReport := lastReport } =
+    1 + sizeOf alpha + sizeOf next + sizeOf alarm + sizeOf capital + sizeOf lastReport
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.State.step.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Anytime.State.step.eq_1 {W : ℕ}
+  (state : Stochastic.WatermarkPolynomial.Erasure.Anytime.State W)
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (tokens : List UInt32) (m : ℕ) :
+  state.step registry window tokens m =
+    { alpha := state.alpha, key := state.key, next := state.next + 1,
+      alarm :=
+        state.alarm ||
+          Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects
+            (Stochastic.WatermarkPolynomial.Erasure.Anytime.level state.alpha state.next)
+            (Stochastic.WatermarkPolynomial.Erasure.evaluateTokens registry window tokens W m state.key),
+      capital :=
+        state.capital +
+          if
+              Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects
+                  (Stochastic.WatermarkPolynomial.Erasure.Anytime.level state.alpha state.next)
+                  (Stochastic.WatermarkPolynomial.Erasure.evaluateTokens registry window tokens W m state.key) =
+                true then
+            1 / state.alpha
+          else 0,
+      lastReport := Stochastic.WatermarkPolynomial.Erasure.evaluateTokens registry window tokens W m state.key }
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.cast_level
+Stochastic.WatermarkPolynomial.Erasure.Anytime.cast_level (alpha : ℚ) (n : ℕ) :
+  ↑(Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha n) = ↑alpha / 2 / 2 ^ n
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution.eq_1
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (i : ℕ) (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution registry window texts W m alpha i key =
+    if
+        Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects
+            (Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha i)
+            (Stochastic.WatermarkPolynomial.Erasure.evaluateTokens registry window (texts i) W m key) =
+          true then
+      ENNReal.ofReal ↑(1 / alpha)
+    else 0
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution_expectation
+Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution_expectation
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (nonnegative : 0 ≤ alpha) (upper : alpha ≤ 1) (i : ℕ) :
+  ∫⁻ (key : Stochastic.EntropyVector.Words W),
+      Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution registry window texts W m alpha i
+        key ∂(Stochastic.EntropyVector.seedProgram W).law.toMeasure ≤
+    ENNReal.ofReal ↑(1 / alpha) * ENNReal.ofReal ↑(Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha i)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution_measurable
+Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution_measurable
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (i : ℕ) :
+  Measurable (Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution registry window texts W m alpha i)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.ever_alarm
+Stochastic.WatermarkPolynomial.Erasure.Anytime.ever_alarm
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (nonnegative : 0 ≤ alpha) (upper : alpha ≤ 1) :
+  (Stochastic.EntropyVector.seedProgram W).law.toOuterMeasure
+      {key |
+        ∃ n, (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).alarm = true} ≤
+    ENNReal.ofReal ↑alpha
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.ever_capital
+Stochastic.WatermarkPolynomial.Erasure.Anytime.ever_capital
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (positive : 0 < alpha) (upper : alpha ≤ 1) (threshold : ℚ)
+  (threshold_positive : 0 < threshold) :
+  (Stochastic.EntropyVector.seedProgram W).law.toOuterMeasure
+      {key |
+        ∃ n,
+          threshold ≤
+            (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).capital} ≤
+    ENNReal.ofReal ↑(1 / threshold)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.initial.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Anytime.initial.eq_1 {W : ℕ} (alpha : ℚ)
+  (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.initial alpha key =
+    { alpha := alpha, key := key, next := 0, alarm := false, capital := 0, lastReport := none }
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.instFiniteUInt64_stochastic
+Stochastic.WatermarkPolynomial.Erasure.Anytime.instFiniteUInt64_stochastic : Finite UInt64
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.level.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Anytime.level.eq_1 (alpha : ℚ) (n : ℕ) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha n = alpha / 2 / 2 ^ n
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.level_le
+Stochastic.WatermarkPolynomial.Erasure.Anytime.level_le (alpha : ℚ) (nonnegative : 0 ≤ alpha) (n : ℕ) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha n ≤ alpha
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.level_nonnegative
+Stochastic.WatermarkPolynomial.Erasure.Anytime.level_nonnegative (alpha : ℚ) (nonnegative : 0 ≤ alpha) (n : ℕ) :
+  0 ≤ Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha n
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects.eq_1 (threshold : ℚ) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects threshold none = false
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects.eq_2
+Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects.eq_2 (threshold : ℚ)
+  (result : Stochastic.WatermarkPolynomial.Erasure.Report) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects threshold (some result) =
+    match result.pvalue with
+    | none => false
+    | some output =>
+      match Stochastic.Numeric.rationalValue output with
+      | none => false
+      | some p => decide (p ≤ threshold)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects_sound
+Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects_sound (threshold : ℚ)
+  (report : Option Stochastic.WatermarkPolynomial.Erasure.Report)
+  (rejected : Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects threshold report = true) :
+  ∃ result output, report = some result ∧ result.pvalue = some output ∧ Stochastic.Numeric.IEEE.real output ≤ ↑threshold
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.scan.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Anytime.scan.eq_1
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key 0 =
+    Stochastic.WatermarkPolynomial.Erasure.Anytime.initial alpha key
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.scan.eq_2
+Stochastic.WatermarkPolynomial.Erasure.Anytime.scan.eq_2
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (key : Stochastic.EntropyVector.Words W) (n : ℕ) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n.succ =
+    (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).step registry window
+      (texts n) m
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_alarm_iff
+Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_alarm_iff
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (key : Stochastic.EntropyVector.Words W) (n : ℕ) :
+  (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).alarm = true ↔
+    ∃ i < n,
+      Stochastic.WatermarkPolynomial.Erasure.Anytime.rejects
+          (Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha i)
+          (Stochastic.WatermarkPolynomial.Erasure.evaluateTokens registry window (texts i) W m key) =
+        true
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_capital_eq
+Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_capital_eq
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (nonnegative : 0 ≤ alpha) (key : Stochastic.EntropyVector.Words W)
+  (n : ℕ) :
+  ENNReal.ofReal ↑(Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).capital =
+    ∑ i ∈ Finset.range n,
+      Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution registry window texts W m alpha i key
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_capital_nonnegative
+Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_capital_nonnegative
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (nonnegative : 0 ≤ alpha) (key : Stochastic.EntropyVector.Words W)
+  (n : ℕ) : 0 ≤ (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).capital
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_fields
+Stochastic.WatermarkPolynomial.Erasure.Anytime.scan_fields
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (key : Stochastic.EntropyVector.Words W) (n : ℕ) :
+  (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).alpha = alpha ∧
+    (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).key = key ∧
+      (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key n).next = n
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.stopped_alarm
+Stochastic.WatermarkPolynomial.Erasure.Anytime.stopped_alarm
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (nonnegative : 0 ≤ alpha) (upper : alpha ≤ 1)
+  (stop : Stochastic.EntropyVector.Words W → ℕ) :
+  (Stochastic.EntropyVector.seedProgram W).law.toOuterMeasure
+      {key |
+        (Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key (stop key)).alarm =
+          true} ≤
+    ENNReal.ofReal ↑alpha
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.stopped_capital_expectation
+Stochastic.WatermarkPolynomial.Erasure.Anytime.stopped_capital_expectation
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (positive : 0 < alpha) (upper : alpha ≤ 1)
+  (stop : Stochastic.EntropyVector.Words W → ℕ) :
+  ∫⁻ (key : Stochastic.EntropyVector.Words W),
+      ENNReal.ofReal
+        ↑(Stochastic.WatermarkPolynomial.Erasure.Anytime.scan registry window texts W m alpha key
+              (stop key)).capital ∂(Stochastic.EntropyVector.seedProgram W).law.toMeasure ≤
+    1
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.sum_levels
+Stochastic.WatermarkPolynomial.Erasure.Anytime.sum_levels (alpha : ℚ) (nonnegative : 0 ≤ alpha) :
+  ∑' (n : ℕ), ENNReal.ofReal ↑(Stochastic.WatermarkPolynomial.Erasure.Anytime.level alpha n) = ENNReal.ofReal ↑alpha
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital.eq_1
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital registry window texts W m alpha key =
+    ∑' (i : ℕ), Stochastic.WatermarkPolynomial.Erasure.Anytime.contribution registry window texts W m alpha i key
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital_expectation
+Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital_expectation
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : ℕ → List UInt32) (W m : ℕ) (alpha : ℚ) (positive : 0 < alpha) (upper : alpha ≤ 1) :
+  ∫⁻ (key : Stochastic.EntropyVector.Words W),
+      Stochastic.WatermarkPolynomial.Erasure.Anytime.totalCapital registry window texts W m alpha
+        key ∂(Stochastic.EntropyVector.seedProgram W).law.toMeasure ≤
+    1
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.FixedKey.bad_key_probability
+Stochastic.WatermarkPolynomial.Erasure.FixedKey.bad_key_probability {D : ℕ}
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (texts : Fin D → List UInt32) (W m : ℕ) (levels : Fin D → ℝ) (lower : ∀ (d : Fin D), 0 ≤ levels d)
+  (upper : ∀ (d : Fin D), levels d ≤ 1) (threshold : ℝ) (positive : 0 < threshold) :
+  (Stochastic.EntropyVector.seedProgram W).law.toMeasure.real
+      {key |
+        threshold ≤
+          Stochastic.WatermarkPolynomial.Erasure.FixedKey.conditionalRate registry window texts W m levels key} ≤
+    (∑ d, levels d) / ↑D / threshold
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.FixedKey.instFiniteUInt64_stochastic
+Stochastic.WatermarkPolynomial.Erasure.FixedKey.instFiniteUInt64_stochastic : Finite UInt64
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Prepared.evaluate.eq_1
+Stochastic.WatermarkPolynomial.Erasure.Prepared.evaluate.eq_1 {W : ℕ}
+  (prepared : Stochastic.WatermarkPolynomial.Erasure.Prepared W) (source : Stochastic.EntropyVector.Words W) :
+  prepared.evaluate source =
+    {
+      pvalue :=
+        Option.map (fun pair => Stochastic.WatermarkPolynomialIndexed.native pair.snd source) prepared.detection,
+      registeredCount := prepared.registeredCount, distinctCount := prepared.distinctCount,
+      erasedCount := prepared.erasedCount }
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.inj
+Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.inj {W registeredCount distinctCount erasedCount : ℕ}
+  {detection : Option ((n : ℕ) × Stochastic.WatermarkPolynomialIndexed.Plan Stochastic.WatermarkDetector.Context n W)}
+  {registeredCount✝ distinctCount✝ erasedCount✝ : ℕ}
+  {detection✝ :
+    Option ((n : ℕ) × Stochastic.WatermarkPolynomialIndexed.Plan Stochastic.WatermarkDetector.Context n W)} :
+  { registeredCount := registeredCount, distinctCount := distinctCount, erasedCount := erasedCount,
+        detection := detection } =
+      { registeredCount := registeredCount✝, distinctCount := distinctCount✝, erasedCount := erasedCount✝,
+        detection := detection✝ } →
+    registeredCount = registeredCount✝ ∧
+      distinctCount = distinctCount✝ ∧ erasedCount = erasedCount✝ ∧ detection = detection✝
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.injEq
+Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.injEq {W : ℕ} (registeredCount distinctCount erasedCount : ℕ)
+  (detection : Option ((n : ℕ) × Stochastic.WatermarkPolynomialIndexed.Plan Stochastic.WatermarkDetector.Context n W))
+  (registeredCount✝ distinctCount✝ erasedCount✝ : ℕ)
+  (detection✝ :
+    Option ((n : ℕ) × Stochastic.WatermarkPolynomialIndexed.Plan Stochastic.WatermarkDetector.Context n W)) :
+  ({ registeredCount := registeredCount, distinctCount := distinctCount, erasedCount := erasedCount,
+        detection := detection } =
+      { registeredCount := registeredCount✝, distinctCount := distinctCount✝, erasedCount := erasedCount✝,
+        detection := detection✝ }) =
+    (registeredCount = registeredCount✝ ∧
+      distinctCount = distinctCount✝ ∧ erasedCount = erasedCount✝ ∧ detection = detection✝)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.sizeOf_spec
+Stochastic.WatermarkPolynomial.Erasure.Prepared.mk.sizeOf_spec {W : ℕ} (registeredCount distinctCount erasedCount : ℕ)
+  (detection : Option ((n : ℕ) × Stochastic.WatermarkPolynomialIndexed.Plan Stochastic.WatermarkDetector.Context n W)) :
+  sizeOf
+      { registeredCount := registeredCount, distinctCount := distinctCount, erasedCount := erasedCount,
+        detection := detection } =
+    1 + sizeOf registeredCount + sizeOf distinctCount + sizeOf erasedCount + sizeOf detection
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Report.mk.inj
+Stochastic.WatermarkPolynomial.Erasure.Report.mk.inj {pvalue : Option Float}
+  {registeredCount distinctCount erasedCount : ℕ} {pvalue✝ : Option Float}
+  {registeredCount✝ distinctCount✝ erasedCount✝ : ℕ} :
+  { pvalue := pvalue, registeredCount := registeredCount, distinctCount := distinctCount, erasedCount := erasedCount } =
+      { pvalue := pvalue✝, registeredCount := registeredCount✝, distinctCount := distinctCount✝,
+        erasedCount := erasedCount✝ } →
+    pvalue = pvalue✝ ∧ registeredCount = registeredCount✝ ∧ distinctCount = distinctCount✝ ∧ erasedCount = erasedCount✝
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Report.mk.injEq
+Stochastic.WatermarkPolynomial.Erasure.Report.mk.injEq (pvalue : Option Float)
+  (registeredCount distinctCount erasedCount : ℕ) (pvalue✝ : Option Float)
+  (registeredCount✝ distinctCount✝ erasedCount✝ : ℕ) :
+  ({ pvalue := pvalue, registeredCount := registeredCount, distinctCount := distinctCount,
+        erasedCount := erasedCount } =
+      { pvalue := pvalue✝, registeredCount := registeredCount✝, distinctCount := distinctCount✝,
+        erasedCount := erasedCount✝ }) =
+    (pvalue = pvalue✝ ∧
+      registeredCount = registeredCount✝ ∧ distinctCount = distinctCount✝ ∧ erasedCount = erasedCount✝)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.Report.mk.sizeOf_spec
+Stochastic.WatermarkPolynomial.Erasure.Report.mk.sizeOf_spec (pvalue : Option Float)
+  (registeredCount distinctCount erasedCount : ℕ) :
+  sizeOf
+      { pvalue := pvalue, registeredCount := registeredCount, distinctCount := distinctCount,
+        erasedCount := erasedCount } =
+    1 + sizeOf pvalue + sizeOf registeredCount + sizeOf distinctCount + sizeOf erasedCount
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.evaluateTokens.eq_1
+Stochastic.WatermarkPolynomial.Erasure.evaluateTokens.eq_1
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (tokens : List UInt32) (W m : ℕ) (source : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkPolynomial.Erasure.evaluateTokens registry window tokens W m source =
+    Option.map (fun prepared => prepared.evaluate source)
+      (Stochastic.WatermarkPolynomial.Erasure.prepareTokens registry window tokens W m)
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.evaluateTokens_calibrated
+Stochastic.WatermarkPolynomial.Erasure.evaluateTokens_calibrated
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context) (window : ℕ)
+  (tokens : List UInt32) (W m : ℕ) (alpha : ℝ) (h0 : 0 ≤ alpha) (h1 : alpha ≤ 1) :
+  (Stochastic.EntropyVector.seedProgram W).law.toOuterMeasure
+      {source |
+        ∃ report output,
+          Stochastic.WatermarkPolynomial.Erasure.evaluateTokens registry window tokens W m source = some report ∧
+            report.pvalue = some output ∧ Stochastic.Numeric.IEEE.real output ≤ alpha} ≤
+    ENNReal.ofReal alpha
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.registered_lookup
+Stochastic.WatermarkPolynomial.Erasure.registered_lookup
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context)
+  (inputs : List Stochastic.WatermarkDetector.Context) (context : Stochastic.WatermarkDetector.Context)
+  (present : context ∈ Stochastic.WatermarkPolynomial.Erasure.registered registry inputs) :
+  (registry.lookup context).isSome = true
+checked declaration: Stochastic.WatermarkPolynomial.Erasure.retained_plan_complete
+Stochastic.WatermarkPolynomial.Erasure.retained_plan_complete
+  (registry : Stochastic.WatermarkRegistry.Registry Stochastic.WatermarkDetector.Context)
+  (inputs : List Stochastic.WatermarkDetector.Context) (W m : ℕ)
+  (pair : (n : ℕ) × Stochastic.WatermarkPolynomial.KeyPlan Stochastic.WatermarkDetector.Context n W)
+  (prepared :
+    Stochastic.WatermarkPolynomial.prepare (Stochastic.WatermarkPolynomial.Erasure.registered registry inputs) W m =
+      some pair) :
+  ∃ plan, registry.planFor pair.snd = some plan
+checked declaration: Stochastic.WatermarkPolynomial.KeyPlan.mk.congr_simp
+Stochastic.WatermarkPolynomial.KeyPlan.mk.congr_simp.{u_1} {Context : Type u_1} {n W : ℕ}
+  (document document✝ : Stochastic.WatermarkDetector.Plan Context n) (e_document : document = document✝)
+  (moment moment✝ : ℕ) (e_moment : moment = moment✝) (words_positive : 0 < W) (words_limit : W ≤ 16)
+  (moment_positive : 0 < moment) (moment_limit : moment ≤ W) :
+  { document := document, moment := moment, words_positive := words_positive, words_limit := words_limit,
+      moment_positive := moment_positive, moment_limit := moment_limit } =
+    { document := document✝, moment := moment✝, words_positive := words_positive, words_limit := words_limit,
+      moment_positive := ⋯, moment_limit := ⋯ }
+checked declaration: Stochastic.WatermarkRobust.Report.mk.inj
+Stochastic.WatermarkRobust.Report.mk.inj {registeredCount distinctCount erasedCount : ℕ} {score : ℚ} {pvalue : Option ℚ}
+  {registeredCount✝ distinctCount✝ erasedCount✝ : ℕ} {score✝ : ℚ} {pvalue✝ : Option ℚ} :
+  { registeredCount := registeredCount, distinctCount := distinctCount, erasedCount := erasedCount, score := score,
+        pvalue := pvalue } =
+      { registeredCount := registeredCount✝, distinctCount := distinctCount✝, erasedCount := erasedCount✝,
+        score := score✝, pvalue := pvalue✝ } →
+    registeredCount = registeredCount✝ ∧
+      distinctCount = distinctCount✝ ∧ erasedCount = erasedCount✝ ∧ score = score✝ ∧ pvalue = pvalue✝
+checked declaration: Stochastic.WatermarkRobust.Report.mk.injEq
+Stochastic.WatermarkRobust.Report.mk.injEq (registeredCount distinctCount erasedCount : ℕ) (score : ℚ)
+  (pvalue : Option ℚ) (registeredCount✝ distinctCount✝ erasedCount✝ : ℕ) (score✝ : ℚ) (pvalue✝ : Option ℚ) :
+  ({ registeredCount := registeredCount, distinctCount := distinctCount, erasedCount := erasedCount, score := score,
+        pvalue := pvalue } =
+      { registeredCount := registeredCount✝, distinctCount := distinctCount✝, erasedCount := erasedCount✝,
+        score := score✝, pvalue := pvalue✝ }) =
+    (registeredCount = registeredCount✝ ∧
+      distinctCount = distinctCount✝ ∧ erasedCount = erasedCount✝ ∧ score = score✝ ∧ pvalue = pvalue✝)
+checked declaration: Stochastic.WatermarkRobust.Report.mk.sizeOf_spec
+Stochastic.WatermarkRobust.Report.mk.sizeOf_spec (registeredCount distinctCount erasedCount : ℕ) (score : ℚ)
+  (pvalue : Option ℚ) :
+  sizeOf
+      { registeredCount := registeredCount, distinctCount := distinctCount, erasedCount := erasedCount, score := score,
+        pvalue := pvalue } =
+    1 + sizeOf registeredCount + sizeOf distinctCount + sizeOf erasedCount + sizeOf score + sizeOf pvalue
+checked declaration: Stochastic.WatermarkRobust.anyBit.eq_1
+Stochastic.WatermarkRobust.anyBit.eq_1 {K : ℕ} (bits : Fin K → Bool) :
+  Stochastic.WatermarkRobust.anyBit bits = decide (∃ i, bits i = true)
+checked declaration: Stochastic.WatermarkRobust.anyBit_cons
+Stochastic.WatermarkRobust.anyBit_cons {K : ℕ} (head : Bool) (tail : Fin K → Bool) :
+  Stochastic.WatermarkRobust.anyBit (Fin.cons head tail) = (head || Stochastic.WatermarkRobust.anyBit tail)
+checked declaration: Stochastic.WatermarkRobust.anyBit_mean
+Stochastic.WatermarkRobust.anyBit_mean (K : ℕ) :
+  ((Stochastic.Program.iid K Stochastic.Program.coin).expect fun bits =>
+      Stochastic.FiniteBernoulli.realValue (Stochastic.WatermarkRobust.anyBit bits)) =
+    1 - (1 / 2) ^ K
+checked declaration: Stochastic.WatermarkRobust.bit_law
+Stochastic.WatermarkRobust.bit_law {W : ℕ} (positive : 0 < W)
+  (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal) (point : Fin Stochastic.BinaryGenerator.cardinal) :
+  PMF.map (fun key => Stochastic.WatermarkRobust.bit key point) (Stochastic.EntropyVector.seedProgram W).law =
+    Stochastic.Program.coin.law
+checked declaration: Stochastic.WatermarkRobust.bit_mean
+Stochastic.WatermarkRobust.bit_mean {W : ℕ} (positive : 0 < W)
+  (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal) (point : Fin Stochastic.BinaryGenerator.cardinal) :
+  ((Stochastic.EntropyVector.seedProgram W).expect fun key =>
+      Stochastic.FiniteBernoulli.realValue (Stochastic.WatermarkRobust.bit key point)) =
+    1 / 2
+checked declaration: Stochastic.WatermarkRobust.bits_pairwise
+Stochastic.WatermarkRobust.bits_pairwise {W N : ℕ} (positive : 0 < W)
+  (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal)
+  (points : Fin N → Fin Stochastic.BinaryGenerator.cardinal) (distinct : Function.Injective points) :
+  Pairwise fun i j =>
+    ProbabilityTheory.IndepFun (fun key => Stochastic.WatermarkRobust.bit key (points i))
+      (fun key => Stochastic.WatermarkRobust.bit key (points j)) (Stochastic.EntropyVector.seedProgram W).law.toMeasure
+checked declaration: Stochastic.WatermarkRobust.block_bit
+Stochastic.WatermarkRobust.block_bit {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) (position : Fin N) (candidate : Fin 8) :
+  Stochastic.WatermarkRobust.blockBits (Stochastic.PolynomialBlocks.blocks N 4 horizon key position) candidate =
+    Stochastic.WatermarkRobust.bit key (Stochastic.WatermarkRobust.point horizon position candidate)
+checked declaration: Stochastic.WatermarkRobust.card_toFinset_le
+Stochastic.WatermarkRobust.card_toFinset_le (tokens : List Stochastic.WatermarkRobust.Token) :
+  tokens.toFinset.card ≤ tokens.length
+checked declaration: Stochastic.WatermarkRobust.choose._proof_1
+Stochastic.WatermarkRobust.choose._proof_1 : NeZero (7 + 1)
+checked declaration: Stochastic.WatermarkRobust.choose_marked
+Stochastic.WatermarkRobust.choose_marked (bits : Fin 8 → Bool) :
+  bits (Stochastic.WatermarkRobust.choose bits) = Stochastic.WatermarkRobust.anyBit bits
+checked declaration: Stochastic.WatermarkRobust.coefficient_bits_law
+Stochastic.WatermarkRobust.coefficient_bits_law (W : ℕ) :
+  PMF.map (fun key i => Stochastic.RademacherFamily.select ((Stochastic.BinaryGenerator.wordEquiv W) key i))
+      (Stochastic.EntropyVector.seedProgram W).law =
+    (Stochastic.Program.iid (W * 2) Stochastic.Program.coin).law
+checked declaration: Stochastic.WatermarkRobust.edited_failure_probability
+Stochastic.WatermarkRobust.edited_failure_probability
+  (editor : Stochastic.EntropyVector.Words 8 → List Stochastic.WatermarkRobust.Token)
+  (budget :
+    ∀ (key : Stochastic.EntropyVector.Words 8),
+      ∃ cost ≤ 96,
+        Stochastic.WatermarkEdits.Alignment
+          (Stochastic.WatermarkRobust.write Stochastic.WatermarkRobust.edited_failure_probability._proof_1 key)
+          (editor key) cost) :
+  (Stochastic.EntropyVector.seedProgram 8).law.toMeasure.real
+      {key |
+        Stochastic.WatermarkRobust.rejects (1 / 2048) (Stochastic.WatermarkRobust.evaluate 4000 (editor key) key) =
+          false} ≤
+    1 / 8192
+checked declaration: Stochastic.WatermarkRobust.edited_failure_probability._proof_1
+Stochastic.WatermarkRobust.edited_failure_probability._proof_1 : 4000 * 8 ≤ Stochastic.BinaryGenerator.cardinal
+checked declaration: Stochastic.WatermarkRobust.edited_large
+Stochastic.WatermarkRobust.edited_large {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) (tokens : List Stochastic.WatermarkRobust.Token) (cost : ℕ)
+  (alignment : Stochastic.WatermarkEdits.Alignment (Stochastic.WatermarkRobust.write horizon key) tokens cost)
+  (cost_limit : cost ≤ 96)
+  (large : 3596 ≤ Stochastic.WatermarkRobust.score N key (Stochastic.WatermarkRobust.write horizon key)) :
+  3500 ≤ Stochastic.WatermarkRobust.score N key tokens
+checked declaration: Stochastic.WatermarkRobust.evaluate.eq_1
+Stochastic.WatermarkRobust.evaluate.eq_1 (N : ℕ) (tokens : List Stochastic.WatermarkRobust.Token)
+  (key : Stochastic.EntropyVector.Words 8) :
+  Stochastic.WatermarkRobust.evaluate N tokens key =
+    if 0 < N ∧ N ≤ 4096 ∧ tokens.length ≤ 4096 then some (Stochastic.WatermarkRobust.report N tokens key) else none
+checked declaration: Stochastic.WatermarkRobust.evaluate_calibrated
+Stochastic.WatermarkRobust.evaluate_calibrated (N : ℕ) (tokens : List Stochastic.WatermarkRobust.Token) (alpha : ℝ)
+  (nonnegative : 0 ≤ alpha) (upper : alpha ≤ 1) :
+  (Stochastic.EntropyVector.seedProgram 8).law.toMeasure.real
+      {key |
+        ∃ result p,
+          Stochastic.WatermarkRobust.evaluate N tokens key = some result ∧ result.pvalue = some p ∧ ↑p ≤ alpha} ≤
+    alpha
+checked declaration: Stochastic.WatermarkRobust.false_positive
+Stochastic.WatermarkRobust.false_positive (N : ℕ) (tokens : List Stochastic.WatermarkRobust.Token) (alpha : ℚ)
+  (nonnegative : 0 ≤ alpha) (upper : alpha ≤ 1) :
+  (Stochastic.EntropyVector.seedProgram 8).law.toMeasure.real
+      {key | Stochastic.WatermarkRobust.rejects alpha (Stochastic.WatermarkRobust.evaluate N tokens key) = true} ≤
+    ↑alpha
+checked declaration: Stochastic.WatermarkRobust.iid_select_law
+Stochastic.WatermarkRobust.iid_select_law (t : ℕ) :
+  PMF.map (fun words i => Stochastic.RademacherFamily.select (words i))
+      (Stochastic.FinitePolynomial.seedProgram Stochastic.BinaryGenerator.cardinal
+          Stochastic.BinaryGenerator.cardinal_positive t).law =
+    (Stochastic.Program.iid t Stochastic.Program.coin).law
+checked declaration: Stochastic.WatermarkRobust.instDecidablePredTokenKnown._proof_1
+Stochastic.WatermarkRobust.instDecidablePredTokenKnown._proof_1 (N : ℕ) (token : Stochastic.WatermarkRobust.Token) :
+  ((↑token).succ.ble (N * 8)).Reflects (Stochastic.WatermarkRobust.known N token)
+checked declaration: Stochastic.WatermarkRobust.marked_mean
+Stochastic.WatermarkRobust.marked_mean :
+  ((Stochastic.EntropyVector.seedProgram 4).expect fun key =>
+      Stochastic.FiniteBernoulli.realValue (Stochastic.WatermarkRobust.marked key)) =
+    255 / 256
+checked declaration: Stochastic.WatermarkRobust.measurable_bit
+Stochastic.WatermarkRobust.measurable_bit {W : ℕ} (point : Fin Stochastic.BinaryGenerator.cardinal) :
+  Measurable fun key => Stochastic.WatermarkRobust.bit key point
+checked declaration: Stochastic.WatermarkRobust.measurable_marked
+Stochastic.WatermarkRobust.measurable_marked : Measurable Stochastic.WatermarkRobust.marked
+checked declaration: Stochastic.WatermarkRobust.null_second_moment
+Stochastic.WatermarkRobust.null_second_moment {W N : ℕ} (positive : 0 < W)
+  (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal)
+  (points : Fin N → Fin Stochastic.BinaryGenerator.cardinal) (distinct : Function.Injective points) :
+  ((Stochastic.EntropyVector.seedProgram W).expect fun key =>
+      Stochastic.FiniteBernoulli.centeredCount (fun i key => Stochastic.WatermarkRobust.bit key (points i)) (1 / 2)
+          key ^
+        2) =
+    ↑N / 4
+checked declaration: Stochastic.WatermarkRobust.point.congr_simp
+Stochastic.WatermarkRobust.point.congr_simp {N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (position position✝ : Fin N) (e_position : position = position✝) (candidate candidate✝ : Fin 8)
+  (e_candidate : candidate = candidate✝) :
+  Stochastic.WatermarkRobust.point horizon position candidate =
+    Stochastic.WatermarkRobust.point horizon position✝ candidate✝
+checked declaration: Stochastic.WatermarkRobust.point_position
+Stochastic.WatermarkRobust.point_position {N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (position : Fin N) (candidate : Fin 8) :
+  ↑(Stochastic.WatermarkRobust.point horizon position candidate) / 8 = ↑position
+checked declaration: Stochastic.WatermarkRobust.raw_calibrated
+Stochastic.WatermarkRobust.raw_calibrated {W : ℕ} (positive : 0 < W)
+  (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal) (points : Finset Stochastic.WatermarkRobust.Token)
+  (evidence : 0 < points.card) (alpha : ℝ) (nonnegative : 0 ≤ alpha) (upper : alpha ≤ 1) :
+  (Stochastic.EntropyVector.seedProgram W).law.toMeasure.real
+      {key | ↑(Stochastic.WatermarkRobust.raw points key) ≤ alpha} ≤
+    alpha
+checked declaration: Stochastic.WatermarkRobust.rejects.eq_1
+Stochastic.WatermarkRobust.rejects.eq_1 (alpha : ℚ) : Stochastic.WatermarkRobust.rejects alpha none = false
+checked declaration: Stochastic.WatermarkRobust.rejects.eq_2
+Stochastic.WatermarkRobust.rejects.eq_2 (alpha : ℚ) (report : Stochastic.WatermarkRobust.Report) :
+  Stochastic.WatermarkRobust.rejects alpha (some report) =
+    match report.pvalue with
+    | none => false
+    | some p => decide (p ≤ alpha)
+checked declaration: Stochastic.WatermarkRobust.rejects_of_score
+Stochastic.WatermarkRobust.rejects_of_score (N : ℕ) (tokens : List Stochastic.WatermarkRobust.Token)
+  (key : Stochastic.EntropyVector.Words 8) (valid : 0 < N ∧ N ≤ 4096 ∧ tokens.length ≤ 4096)
+  (large : 3500 ≤ Stochastic.WatermarkRobust.score N key tokens) :
+  Stochastic.WatermarkRobust.rejects (1 / 2048) (Stochastic.WatermarkRobust.evaluate N tokens key) = true
+checked declaration: Stochastic.WatermarkRobust.rejects_sound
+Stochastic.WatermarkRobust.rejects_sound (alpha : ℚ) (result : Option Stochastic.WatermarkRobust.Report)
+  (accepted : Stochastic.WatermarkRobust.rejects alpha result = true) :
+  ∃ report p, result = some report ∧ report.pvalue = some p ∧ p ≤ alpha
+checked declaration: Stochastic.WatermarkRobust.report.eq_1
+Stochastic.WatermarkRobust.report.eq_1 {W : ℕ} (N : ℕ) (tokens : List Stochastic.WatermarkRobust.Token)
+  (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkRobust.report N tokens key =
+    { registeredCount := (List.filter (fun token => decide (Stochastic.WatermarkRobust.known N token)) tokens).length,
+      distinctCount := (Stochastic.WatermarkRobust.retained N tokens).card,
+      erasedCount :=
+        tokens.length - (List.filter (fun token => decide (Stochastic.WatermarkRobust.known N token)) tokens).length,
+      score := Stochastic.WatermarkRobust.score N key tokens,
+      pvalue :=
+        if 0 < (Stochastic.WatermarkRobust.retained N tokens).card then
+          some (Stochastic.WatermarkRobust.raw (Stochastic.WatermarkRobust.retained N tokens) key)
+        else none }
+checked declaration: Stochastic.WatermarkRobust.retained_count_le
+Stochastic.WatermarkRobust.retained_count_le (N : ℕ) (tokens : List Stochastic.WatermarkRobust.Token) :
+  (Stochastic.WatermarkRobust.retained N tokens).card ≤ tokens.length
+checked declaration: Stochastic.WatermarkRobust.score.eq_1
+Stochastic.WatermarkRobust.score.eq_1 {W : ℕ} (N : ℕ) (key : Stochastic.EntropyVector.Words W)
+  (tokens : List Stochastic.WatermarkRobust.Token) :
+  Stochastic.WatermarkRobust.score N key tokens =
+    Stochastic.WatermarkEdits.score (Stochastic.WatermarkRobust.known N)
+      (fun token => Stochastic.FiniteBernoulli.value (Stochastic.WatermarkRobust.bit key token)) tokens
+checked declaration: Stochastic.WatermarkRobust.score_edit_bound
+Stochastic.WatermarkRobust.score_edit_bound {W : ℕ} (N : ℕ) (key : Stochastic.EntropyVector.Words W)
+  {left right : List Stochastic.WatermarkRobust.Token} {cost : ℕ}
+  (alignment : Stochastic.WatermarkEdits.Alignment left right cost) :
+  Stochastic.WatermarkRobust.score N key left ≤ Stochastic.WatermarkRobust.score N key right + ↑cost
+checked declaration: Stochastic.WatermarkRobust.score_le_count
+Stochastic.WatermarkRobust.score_le_count {W : ℕ} (N : ℕ) (key : Stochastic.EntropyVector.Words W)
+  (tokens : List Stochastic.WatermarkRobust.Token) :
+  Stochastic.WatermarkRobust.score N key tokens ≤ ↑(Stochastic.WatermarkRobust.retained N tokens).card
+checked declaration: Stochastic.WatermarkRobust.score_write
+Stochastic.WatermarkRobust.score_write {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkRobust.score N key (Stochastic.WatermarkRobust.write horizon key) =
+    ∑ position,
+      Stochastic.FiniteBernoulli.value
+        (Stochastic.WatermarkRobust.marked (Stochastic.PolynomialBlocks.blocks N 4 horizon key position))
+checked declaration: Stochastic.WatermarkRobust.threshold_pvalue
+Stochastic.WatermarkRobust.threshold_pvalue (count : ℕ) (count_limit : count ≤ 4096) (score : ℚ)
+  (score_lower : 3500 ≤ score) : Stochastic.PowerTailPValue.rational count 1 (↑count) (2 * score) ≤ 1 / 2048
+checked declaration: Stochastic.WatermarkRobust.tokenWord_decoded
+Stochastic.WatermarkRobust.tokenWord_decoded (token : Stochastic.WatermarkRobust.Token) :
+  (Stochastic.WatermarkRobust.tokenWord token).toFin = token
+checked declaration: Stochastic.WatermarkRobust.tokens_edited_failure_probability
+Stochastic.WatermarkRobust.tokens_edited_failure_probability (editor : Stochastic.EntropyVector.Words 8 → List UInt32)
+  (budget :
+    ∀ (key : Stochastic.EntropyVector.Words 8),
+      ∃ cost ≤ 96,
+        Stochastic.WatermarkEdits.Alignment
+          (Stochastic.WatermarkRobust.writeTokens Stochastic.WatermarkRobust.tokens_edited_failure_probability._proof_1
+            key)
+          (editor key) cost) :
+  (Stochastic.EntropyVector.seedProgram 8).law.toMeasure.real
+      {key |
+        Stochastic.WatermarkRobust.rejects (1 / 2048)
+            (Stochastic.WatermarkRobust.evaluateTokens 4000 (editor key) key) =
+          false} ≤
+    1 / 8192
+checked declaration: Stochastic.WatermarkRobust.tokens_edited_failure_probability._proof_1
+Stochastic.WatermarkRobust.tokens_edited_failure_probability._proof_1 : 4000 * 8 ≤ Stochastic.BinaryGenerator.cardinal
+checked declaration: Stochastic.WatermarkRobust.tokens_false_positive
+Stochastic.WatermarkRobust.tokens_false_positive (N : ℕ) (tokens : List UInt32) (alpha : ℚ) (nonnegative : 0 ≤ alpha)
+  (upper : alpha ≤ 1) :
+  (Stochastic.EntropyVector.seedProgram 8).law.toMeasure.real
+      {key | Stochastic.WatermarkRobust.rejects alpha (Stochastic.WatermarkRobust.evaluateTokens N tokens key) = true} ≤
+    ↑alpha
+checked declaration: Stochastic.WatermarkRobust.tuple_law
+Stochastic.WatermarkRobust.tuple_law {W t : ℕ} (points : Fin t → Fin Stochastic.BinaryGenerator.cardinal)
+  (distinct : Function.Injective points) (budget : t ≤ W * 2)
+  (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal) :
+  PMF.map (fun key i => Stochastic.WatermarkRobust.bit key (points i)) (Stochastic.EntropyVector.seedProgram W).law =
+    (Stochastic.Program.iid t Stochastic.Program.coin).law
+checked declaration: Stochastic.WatermarkRobust.write._proof_2
+Stochastic.WatermarkRobust.write._proof_2 {N : ℕ} (candidate : Fin 8) : ↑candidate < 8
+checked declaration: Stochastic.WatermarkRobust.write.congr_simp
+Stochastic.WatermarkRobust.write.congr_simp {W N N✝ : ℕ} (e_N : N = N✝)
+  (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal) (key key✝ : Stochastic.EntropyVector.Words W)
+  (e_key : key = key✝) : Stochastic.WatermarkRobust.write horizon key = Stochastic.WatermarkRobust.write ⋯ key✝
+checked declaration: Stochastic.WatermarkRobust.write.eq_1
+Stochastic.WatermarkRobust.write.eq_1 {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkRobust.write horizon key =
+    List.ofFn fun position =>
+      have localKey :=
+        Stochastic.PolynomialBlocks.cachedBlocks N 4 horizon (Stochastic.PolynomialBlocks.coefficients W key) position;
+      have candidates := Vector.ofFn (Stochastic.WatermarkRobust.blockBits localKey);
+      Stochastic.WatermarkRobust.point horizon position
+        (Stochastic.WatermarkRobust.choose fun candidate => candidates[↑candidate])
+checked declaration: Stochastic.WatermarkRobust.writeTokens.congr_simp
+Stochastic.WatermarkRobust.writeTokens.congr_simp {W N N✝ : ℕ} (e_N : N = N✝)
+  (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal) (key key✝ : Stochastic.EntropyVector.Words W)
+  (e_key : key = key✝) :
+  Stochastic.WatermarkRobust.writeTokens horizon key = Stochastic.WatermarkRobust.writeTokens ⋯ key✝
+checked declaration: Stochastic.WatermarkRobust.writeTokens.eq_1
+Stochastic.WatermarkRobust.writeTokens.eq_1 {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkRobust.writeTokens horizon key =
+    List.map Stochastic.WatermarkRobust.tokenWord (Stochastic.WatermarkRobust.write horizon key)
+checked declaration: Stochastic.WatermarkRobust.writeTokensFromReader._proof_2
+Stochastic.WatermarkRobust.writeTokensFromReader._proof_2 (N : ℕ) (valid : 0 < N ∧ N ≤ 4096) :
+  N * 8 ≤ Stochastic.BinaryGenerator.cardinal
+checked declaration: Stochastic.WatermarkRobust.writeTokensFromReader.eq_1
+Stochastic.WatermarkRobust.writeTokensFromReader.eq_1 {M : Type → Type} [Monad M] (N : ℕ) (reader : USize → M ByteArray)
+  (reject : String → M (Stochastic.EntropyVector.Words 8)) :
+  Stochastic.WatermarkRobust.writeTokensFromReader N reader reject =
+    if valid : 0 < N ∧ N ≤ 4096 then do
+      let key ← Stochastic.EntropyVector.fromReader 8 reader reject
+      pure (some (Stochastic.WatermarkRobust.writeTokens ⋯ key))
+    else pure none
+checked declaration: Stochastic.WatermarkRobust.writeTokensFromReader_const
+Stochastic.WatermarkRobust.writeTokensFromReader_const (N : ℕ) (bytes : ByteArray) :
+  Stochastic.WatermarkRobust.writeTokensFromReader N (fun x => Except.ok bytes) Except.error =
+    if valid : 0 < N ∧ N ≤ 4096 then
+      Except.map (fun key => some (Stochastic.WatermarkRobust.writeTokens ⋯ key))
+        (Stochastic.EntropyVector.decode 8 bytes)
+    else Except.ok none
+checked declaration: Stochastic.WatermarkRobust.writeTokensFromReader_invalid
+Stochastic.WatermarkRobust.writeTokensFromReader_invalid {M : Type → Type} [Monad M] (N : ℕ)
+  (reader : USize → M ByteArray) (reject : String → M (Stochastic.EntropyVector.Words 8))
+  (invalid : ¬(0 < N ∧ N ≤ 4096)) : Stochastic.WatermarkRobust.writeTokensFromReader N reader reject = pure none
+checked declaration: Stochastic.WatermarkRobust.writeTokens_decoded
+Stochastic.WatermarkRobust.writeTokens_decoded {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) :
+  List.map UInt32.toFin (Stochastic.WatermarkRobust.writeTokens horizon key) =
+    Stochastic.WatermarkRobust.write horizon key
+checked declaration: Stochastic.WatermarkRobust.write_distinct
+Stochastic.WatermarkRobust.write_distinct {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) : (Stochastic.WatermarkRobust.write horizon key).Nodup
+checked declaration: Stochastic.WatermarkRobust.write_eq
+Stochastic.WatermarkRobust.write_eq {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) :
+  Stochastic.WatermarkRobust.write horizon key =
+    List.ofFn fun position =>
+      Stochastic.WatermarkRobust.point horizon position
+        (Stochastic.WatermarkRobust.choose
+          (Stochastic.WatermarkRobust.blockBits (Stochastic.PolynomialBlocks.blocks N 4 horizon key position)))
+checked declaration: Stochastic.WatermarkRobust.write_known
+Stochastic.WatermarkRobust.write_known {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) (token : Stochastic.WatermarkRobust.Token)
+  (member : token ∈ Stochastic.WatermarkRobust.write horizon key) : Stochastic.WatermarkRobust.known N token
+checked declaration: Stochastic.WatermarkRobust.write_length
+Stochastic.WatermarkRobust.write_length {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) : (Stochastic.WatermarkRobust.write horizon key).length = N
+checked declaration: Stochastic.WatermarkRobust.write_marked
+Stochastic.WatermarkRobust.write_marked {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (key : Stochastic.EntropyVector.Words W) (position : Fin N) :
+  Stochastic.WatermarkRobust.bit key
+      (Stochastic.WatermarkRobust.point horizon position
+        (Stochastic.WatermarkRobust.choose
+          (Stochastic.WatermarkRobust.blockBits (Stochastic.PolynomialBlocks.blocks N 4 horizon key position)))) =
+    Stochastic.WatermarkRobust.marked (Stochastic.PolynomialBlocks.blocks N 4 horizon key position)
+checked declaration: Stochastic.WatermarkRobust.writer_mean
+Stochastic.WatermarkRobust.writer_mean {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (enough : 4 ≤ W) (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal) (position : Fin N) :
+  ((Stochastic.EntropyVector.seedProgram W).expect fun key =>
+      Stochastic.FiniteBernoulli.realValue
+        (Stochastic.WatermarkRobust.marked (Stochastic.PolynomialBlocks.blocks N 4 horizon key position))) =
+    255 / 256
+checked declaration: Stochastic.WatermarkRobust.writer_second_moment
+Stochastic.WatermarkRobust.writer_second_moment {W N : ℕ} (horizon : N * 8 ≤ Stochastic.BinaryGenerator.cardinal)
+  (enough : 8 ≤ W) (field_budget : W * 2 ≤ Stochastic.BinaryGenerator.cardinal) :
+  ((Stochastic.EntropyVector.seedProgram W).expect fun key =>
+      Stochastic.FiniteBernoulli.centeredCount
+          (fun position key =>
+            Stochastic.WatermarkRobust.marked (Stochastic.PolynomialBlocks.blocks N 4 horizon key position))
+          (255 / 256) key ^
+        2) =
+    ↑N * (255 / 256) * (1 / 256)
+checked declaration: Stochastic.WordCircuit.Code.brecOn.eq
+Stochastic.WordCircuit.Code.brecOn.eq.{u} {words registers : ℕ}
+  {motive : Stochastic.WordCircuit.Code words registers → Sort u} (t : Stochastic.WordCircuit.Code words registers)
+  (F_1 : (t : Stochastic.WordCircuit.Code words registers) → Stochastic.WordCircuit.Code.below t → motive t) :
+  Stochastic.WordCircuit.Code.brecOn t F_1 = F_1 t (Stochastic.WordCircuit.Code.brecOn.go t F_1).2
+checked declaration: Stochastic.WordCircuit.Code.cost.eq_1
+Stochastic.WordCircuit.Code.cost.eq_1 {W R : ℕ} (code : Stochastic.WordCircuit.Code W R) : code.cost = W + R + code.work
+checked declaration: Stochastic.WordCircuit.Code.description_bounded
+Stochastic.WordCircuit.Code.description_bounded {W R : ℕ} (code : Stochastic.WordCircuit.Code W R) :
+  code.instructions ≤ code.cost
+checked declaration: Stochastic.WordCircuit.Code.execute.eq_1
+Stochastic.WordCircuit.Code.execute.eq_1 {W R : ℕ} (input : Fin W → UInt64) (x✝ : Vector UInt64 R) (output : Fin R) :
+  Stochastic.WordCircuit.Code.execute input (Stochastic.WordCircuit.Code.halt output) x✝ = (x✝[output] != 0)
+checked declaration: Stochastic.WordCircuit.Code.execute.eq_2
+Stochastic.WordCircuit.Code.execute.eq_2 {W R : ℕ} (input : Fin W → UInt64) (x✝ : Vector UInt64 R) (destination : Fin R)
+  (operation : Stochastic.WordCircuit.Operation W R) (next : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordCircuit.Code.execute input (Stochastic.WordCircuit.Code.step destination operation next) x✝ =
+    Stochastic.WordCircuit.Code.execute input next
+      (x✝.set (↑destination) (Stochastic.WordCircuit.Operation.eval input x✝ operation) ⋯)
+checked declaration: Stochastic.WordCircuit.Code.execute_reindex
+Stochastic.WordCircuit.Code.execute_reindex {W V R : ℕ} (f : Fin W → Fin V) (source : Fin V → UInt64)
+  (code : Stochastic.WordCircuit.Code W R) (registers : Vector UInt64 R) :
+  Stochastic.WordCircuit.Code.execute source (Stochastic.WordCircuit.Code.reindex f code) registers =
+    Stochastic.WordCircuit.Code.execute (source ∘ f) code registers
+checked declaration: Stochastic.WordCircuit.Code.halt.inj
+Stochastic.WordCircuit.Code.halt.inj {words registers : ℕ} {a✝ a✝¹ : Fin registers} :
+  Stochastic.WordCircuit.Code.halt a✝ = Stochastic.WordCircuit.Code.halt a✝¹ → a✝ = a✝¹
+checked declaration: Stochastic.WordCircuit.Code.halt.injEq
+Stochastic.WordCircuit.Code.halt.injEq {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  (Stochastic.WordCircuit.Code.halt a✝ = Stochastic.WordCircuit.Code.halt a✝¹) = (a✝ = a✝¹)
+checked declaration: Stochastic.WordCircuit.Code.halt.sizeOf_spec
+Stochastic.WordCircuit.Code.halt.sizeOf_spec {words registers : ℕ} (a✝ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Code.halt a✝) = 1 + sizeOf a✝
+checked declaration: Stochastic.WordCircuit.Code.instructions.eq_1
+Stochastic.WordCircuit.Code.instructions.eq_1 {W R : ℕ} (a : Fin R) :
+  (Stochastic.WordCircuit.Code.halt a).instructions = 1
+checked declaration: Stochastic.WordCircuit.Code.instructions.eq_2
+Stochastic.WordCircuit.Code.instructions.eq_2 {W R : ℕ} (a : Fin R) (operation : Stochastic.WordCircuit.Operation W R)
+  (next : Stochastic.WordCircuit.Code W R) :
+  (Stochastic.WordCircuit.Code.step a operation next).instructions = 1 + next.instructions
+checked declaration: Stochastic.WordCircuit.Code.reindex.eq_1
+Stochastic.WordCircuit.Code.reindex.eq_1 {W V R : ℕ} (f : Fin W → Fin V) (output : Fin R) :
+  Stochastic.WordCircuit.Code.reindex f (Stochastic.WordCircuit.Code.halt output) =
+    Stochastic.WordCircuit.Code.halt output
+checked declaration: Stochastic.WordCircuit.Code.reindex.eq_2
+Stochastic.WordCircuit.Code.reindex.eq_2 {W V R : ℕ} (f : Fin W → Fin V) (destination : Fin R)
+  (operation : Stochastic.WordCircuit.Operation W R) (next : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordCircuit.Code.reindex f (Stochastic.WordCircuit.Code.step destination operation next) =
+    Stochastic.WordCircuit.Code.step destination (Stochastic.WordCircuit.Operation.reindex f operation)
+      (Stochastic.WordCircuit.Code.reindex f next)
+checked declaration: Stochastic.WordCircuit.Code.run.eq_1
+Stochastic.WordCircuit.Code.run.eq_1 {W R : ℕ} (code : Stochastic.WordCircuit.Code W R) (input : Fin W → UInt64) :
+  code.run input = Stochastic.WordCircuit.Code.execute input code (Vector.replicate R 0)
+checked declaration: Stochastic.WordCircuit.Code.step.inj
+Stochastic.WordCircuit.Code.step.inj {words registers : ℕ} {a✝ : Fin registers}
+  {a✝¹ : Stochastic.WordCircuit.Operation words registers} {a✝² : Stochastic.WordCircuit.Code words registers}
+  {a✝³ : Fin registers} {a✝⁴ : Stochastic.WordCircuit.Operation words registers}
+  {a✝⁵ : Stochastic.WordCircuit.Code words registers} :
+  Stochastic.WordCircuit.Code.step a✝ a✝¹ a✝² = Stochastic.WordCircuit.Code.step a✝³ a✝⁴ a✝⁵ →
+    a✝ = a✝³ ∧ a✝¹ = a✝⁴ ∧ a✝² = a✝⁵
+checked declaration: Stochastic.WordCircuit.Code.step.injEq
+Stochastic.WordCircuit.Code.step.injEq {words registers : ℕ} (a✝ : Fin registers)
+  (a✝¹ : Stochastic.WordCircuit.Operation words registers) (a✝² : Stochastic.WordCircuit.Code words registers)
+  (a✝³ : Fin registers) (a✝⁴ : Stochastic.WordCircuit.Operation words registers)
+  (a✝⁵ : Stochastic.WordCircuit.Code words registers) :
+  (Stochastic.WordCircuit.Code.step a✝ a✝¹ a✝² = Stochastic.WordCircuit.Code.step a✝³ a✝⁴ a✝⁵) =
+    (a✝ = a✝³ ∧ a✝¹ = a✝⁴ ∧ a✝² = a✝⁵)
+checked declaration: Stochastic.WordCircuit.Code.step.sizeOf_spec
+Stochastic.WordCircuit.Code.step.sizeOf_spec {words registers : ℕ} (a✝ : Fin registers)
+  (a✝¹ : Stochastic.WordCircuit.Operation words registers) (a✝² : Stochastic.WordCircuit.Code words registers) :
+  sizeOf (Stochastic.WordCircuit.Code.step a✝ a✝¹ a✝²) = 1 + sizeOf a✝ + sizeOf a✝¹ + sizeOf a✝²
+checked declaration: Stochastic.WordCircuit.Code.work.eq_1
+Stochastic.WordCircuit.Code.work.eq_1 {W R : ℕ} (a : Fin R) : (Stochastic.WordCircuit.Code.halt a).work = 2
+checked declaration: Stochastic.WordCircuit.Code.work.eq_2
+Stochastic.WordCircuit.Code.work.eq_2 {W R : ℕ} (a : Fin R) (operation : Stochastic.WordCircuit.Operation W R)
+  (next : Stochastic.WordCircuit.Code W R) :
+  (Stochastic.WordCircuit.Code.step a operation next).work = operation.work + R + 1 + next.work
+checked declaration: Stochastic.WordCircuit.Code.work_reindex
+Stochastic.WordCircuit.Code.work_reindex {W V R : ℕ} (f : Fin W → Fin V) (code : Stochastic.WordCircuit.Code W R) :
+  (Stochastic.WordCircuit.Code.reindex f code).work = code.work
+checked declaration: Stochastic.WordCircuit.Operation.add.inj
+Stochastic.WordCircuit.Operation.add.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.add a✝ a✝¹ = Stochastic.WordCircuit.Operation.add a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.add.injEq
+Stochastic.WordCircuit.Operation.add.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.add a✝ a✝¹ = Stochastic.WordCircuit.Operation.add a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.add.sizeOf_spec
+Stochastic.WordCircuit.Operation.add.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.add a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.and.inj
+Stochastic.WordCircuit.Operation.and.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.and a✝ a✝¹ = Stochastic.WordCircuit.Operation.and a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.and.injEq
+Stochastic.WordCircuit.Operation.and.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.and a✝ a✝¹ = Stochastic.WordCircuit.Operation.and a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.and.sizeOf_spec
+Stochastic.WordCircuit.Operation.and.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.and a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.constant.inj
+Stochastic.WordCircuit.Operation.constant.inj {words registers : ℕ} {a✝ a✝¹ : UInt64} :
+  Stochastic.WordCircuit.Operation.constant a✝ = Stochastic.WordCircuit.Operation.constant a✝¹ → a✝ = a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.constant.injEq
+Stochastic.WordCircuit.Operation.constant.injEq {words registers : ℕ} (a✝ a✝¹ : UInt64) :
+  (Stochastic.WordCircuit.Operation.constant a✝ = Stochastic.WordCircuit.Operation.constant a✝¹) = (a✝ = a✝¹)
+checked declaration: Stochastic.WordCircuit.Operation.constant.sizeOf_spec
+Stochastic.WordCircuit.Operation.constant.sizeOf_spec {words registers : ℕ} (a✝ : UInt64) :
+  sizeOf (Stochastic.WordCircuit.Operation.constant a✝) = 1 + sizeOf a✝
+checked declaration: Stochastic.WordCircuit.Operation.copy.inj
+Stochastic.WordCircuit.Operation.copy.inj {words registers : ℕ} {a✝ a✝¹ : Fin registers} :
+  Stochastic.WordCircuit.Operation.copy a✝ = Stochastic.WordCircuit.Operation.copy a✝¹ → a✝ = a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.copy.injEq
+Stochastic.WordCircuit.Operation.copy.injEq {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.copy a✝ = Stochastic.WordCircuit.Operation.copy a✝¹) = (a✝ = a✝¹)
+checked declaration: Stochastic.WordCircuit.Operation.copy.sizeOf_spec
+Stochastic.WordCircuit.Operation.copy.sizeOf_spec {words registers : ℕ} (a✝ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.copy a✝) = 1 + sizeOf a✝
+checked declaration: Stochastic.WordCircuit.Operation.div.inj
+Stochastic.WordCircuit.Operation.div.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.div a✝ a✝¹ = Stochastic.WordCircuit.Operation.div a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.div.injEq
+Stochastic.WordCircuit.Operation.div.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.div a✝ a✝¹ = Stochastic.WordCircuit.Operation.div a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.div.sizeOf_spec
+Stochastic.WordCircuit.Operation.div.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.div a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.equal.inj
+Stochastic.WordCircuit.Operation.equal.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.equal a✝ a✝¹ = Stochastic.WordCircuit.Operation.equal a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.equal.injEq
+Stochastic.WordCircuit.Operation.equal.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.equal a✝ a✝¹ = Stochastic.WordCircuit.Operation.equal a✝² a✝³) =
+    (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.equal.sizeOf_spec
+Stochastic.WordCircuit.Operation.equal.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.equal a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.eval._proof_4
+Stochastic.WordCircuit.Operation.eval._proof_4 {R : ℕ} (i : Fin R) : ↑i < R
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_1
+Stochastic.WordCircuit.Operation.eval.eq_1 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (value : UInt64) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.constant value) = value
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_10
+Stochastic.WordCircuit.Operation.eval.eq_10 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.or a b) =
+    registers[a] ||| registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_11
+Stochastic.WordCircuit.Operation.eval.eq_11 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.xor a b) =
+    registers[a] ^^^ registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_12
+Stochastic.WordCircuit.Operation.eval.eq_12 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.shiftLeft a b) =
+    registers[a] <<< registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_13
+Stochastic.WordCircuit.Operation.eval.eq_13 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.shiftRight a b) =
+    registers[a] >>> registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_14
+Stochastic.WordCircuit.Operation.eval.eq_14 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.equal a b) =
+    if registers[a] = registers[b] then 1 else 0
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_15
+Stochastic.WordCircuit.Operation.eval.eq_15 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.less a b) =
+    if registers[a] < registers[b] then 1 else 0
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_16
+Stochastic.WordCircuit.Operation.eval.eq_16 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (condition yes no : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.select condition yes no) =
+    if registers[condition] = 0 then registers[no] else registers[yes]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_2
+Stochastic.WordCircuit.Operation.eval.eq_2 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (i : Fin W) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.input i) = input i
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_3
+Stochastic.WordCircuit.Operation.eval.eq_3 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (i : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.copy i) = registers[i]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_4
+Stochastic.WordCircuit.Operation.eval.eq_4 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.add a b) =
+    registers[a] + registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_5
+Stochastic.WordCircuit.Operation.eval.eq_5 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.sub a b) =
+    registers[a] - registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_6
+Stochastic.WordCircuit.Operation.eval.eq_6 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.mul a b) =
+    registers[a] * registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_7
+Stochastic.WordCircuit.Operation.eval.eq_7 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.div a b) =
+    registers[a] / registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_8
+Stochastic.WordCircuit.Operation.eval.eq_8 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.mod a b) =
+    registers[a] % registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval.eq_9
+Stochastic.WordCircuit.Operation.eval.eq_9 {W R : ℕ} (input : Fin W → UInt64) (registers : Vector UInt64 R)
+  (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.eval input registers (Stochastic.WordCircuit.Operation.and a b) =
+    registers[a] &&& registers[b]
+checked declaration: Stochastic.WordCircuit.Operation.eval_reindex
+Stochastic.WordCircuit.Operation.eval_reindex {W V R : ℕ} (f : Fin W → Fin V) (source : Fin V → UInt64)
+  (registers : Vector UInt64 R) (operation : Stochastic.WordCircuit.Operation W R) :
+  Stochastic.WordCircuit.Operation.eval source registers (Stochastic.WordCircuit.Operation.reindex f operation) =
+    Stochastic.WordCircuit.Operation.eval (source ∘ f) registers operation
+checked declaration: Stochastic.WordCircuit.Operation.input.inj
+Stochastic.WordCircuit.Operation.input.inj {words registers : ℕ} {a✝ a✝¹ : Fin words} :
+  Stochastic.WordCircuit.Operation.input a✝ = Stochastic.WordCircuit.Operation.input a✝¹ → a✝ = a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.input.injEq
+Stochastic.WordCircuit.Operation.input.injEq {words registers : ℕ} (a✝ a✝¹ : Fin words) :
+  (Stochastic.WordCircuit.Operation.input a✝ = Stochastic.WordCircuit.Operation.input a✝¹) = (a✝ = a✝¹)
+checked declaration: Stochastic.WordCircuit.Operation.input.sizeOf_spec
+Stochastic.WordCircuit.Operation.input.sizeOf_spec {words registers : ℕ} (a✝ : Fin words) :
+  sizeOf (Stochastic.WordCircuit.Operation.input a✝) = 1 + sizeOf a✝
+checked declaration: Stochastic.WordCircuit.Operation.less.inj
+Stochastic.WordCircuit.Operation.less.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.less a✝ a✝¹ = Stochastic.WordCircuit.Operation.less a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.less.injEq
+Stochastic.WordCircuit.Operation.less.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.less a✝ a✝¹ = Stochastic.WordCircuit.Operation.less a✝² a✝³) =
+    (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.less.sizeOf_spec
+Stochastic.WordCircuit.Operation.less.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.less a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.mod.inj
+Stochastic.WordCircuit.Operation.mod.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.mod a✝ a✝¹ = Stochastic.WordCircuit.Operation.mod a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.mod.injEq
+Stochastic.WordCircuit.Operation.mod.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.mod a✝ a✝¹ = Stochastic.WordCircuit.Operation.mod a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.mod.sizeOf_spec
+Stochastic.WordCircuit.Operation.mod.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.mod a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.mul.inj
+Stochastic.WordCircuit.Operation.mul.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.mul a✝ a✝¹ = Stochastic.WordCircuit.Operation.mul a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.mul.injEq
+Stochastic.WordCircuit.Operation.mul.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.mul a✝ a✝¹ = Stochastic.WordCircuit.Operation.mul a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.mul.sizeOf_spec
+Stochastic.WordCircuit.Operation.mul.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.mul a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.or.inj
+Stochastic.WordCircuit.Operation.or.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.or a✝ a✝¹ = Stochastic.WordCircuit.Operation.or a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.or.injEq
+Stochastic.WordCircuit.Operation.or.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.or a✝ a✝¹ = Stochastic.WordCircuit.Operation.or a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.or.sizeOf_spec
+Stochastic.WordCircuit.Operation.or.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.or a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_1
+Stochastic.WordCircuit.Operation.reindex.eq_1 {W V R : ℕ} (f : Fin W → Fin V) (x_1 : UInt64) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.constant x_1) =
+    Stochastic.WordCircuit.Operation.constant x_1
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_10
+Stochastic.WordCircuit.Operation.reindex.eq_10 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.or a b) =
+    Stochastic.WordCircuit.Operation.or a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_11
+Stochastic.WordCircuit.Operation.reindex.eq_11 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.xor a b) =
+    Stochastic.WordCircuit.Operation.xor a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_12
+Stochastic.WordCircuit.Operation.reindex.eq_12 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.shiftLeft a b) =
+    Stochastic.WordCircuit.Operation.shiftLeft a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_13
+Stochastic.WordCircuit.Operation.reindex.eq_13 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.shiftRight a b) =
+    Stochastic.WordCircuit.Operation.shiftRight a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_14
+Stochastic.WordCircuit.Operation.reindex.eq_14 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.equal a b) =
+    Stochastic.WordCircuit.Operation.equal a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_15
+Stochastic.WordCircuit.Operation.reindex.eq_15 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.less a b) =
+    Stochastic.WordCircuit.Operation.less a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_16
+Stochastic.WordCircuit.Operation.reindex.eq_16 {W V R : ℕ} (f : Fin W → Fin V) (a b c : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.select a b c) =
+    Stochastic.WordCircuit.Operation.select a b c
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_2
+Stochastic.WordCircuit.Operation.reindex.eq_2 {W V R : ℕ} (f : Fin W → Fin V) (i : Fin W) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.input i) =
+    Stochastic.WordCircuit.Operation.input (f i)
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_3
+Stochastic.WordCircuit.Operation.reindex.eq_3 {W V R : ℕ} (f : Fin W → Fin V) (i : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.copy i) =
+    Stochastic.WordCircuit.Operation.copy i
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_4
+Stochastic.WordCircuit.Operation.reindex.eq_4 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.add a b) =
+    Stochastic.WordCircuit.Operation.add a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_5
+Stochastic.WordCircuit.Operation.reindex.eq_5 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.sub a b) =
+    Stochastic.WordCircuit.Operation.sub a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_6
+Stochastic.WordCircuit.Operation.reindex.eq_6 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.mul a b) =
+    Stochastic.WordCircuit.Operation.mul a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_7
+Stochastic.WordCircuit.Operation.reindex.eq_7 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.div a b) =
+    Stochastic.WordCircuit.Operation.div a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_8
+Stochastic.WordCircuit.Operation.reindex.eq_8 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.mod a b) =
+    Stochastic.WordCircuit.Operation.mod a b
+checked declaration: Stochastic.WordCircuit.Operation.reindex.eq_9
+Stochastic.WordCircuit.Operation.reindex.eq_9 {W V R : ℕ} (f : Fin W → Fin V) (a b : Fin R) :
+  Stochastic.WordCircuit.Operation.reindex f (Stochastic.WordCircuit.Operation.and a b) =
+    Stochastic.WordCircuit.Operation.and a b
+checked declaration: Stochastic.WordCircuit.Operation.select.inj
+Stochastic.WordCircuit.Operation.select.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ a✝⁴ a✝⁵ : Fin registers} :
+  Stochastic.WordCircuit.Operation.select a✝ a✝¹ a✝² = Stochastic.WordCircuit.Operation.select a✝³ a✝⁴ a✝⁵ →
+    a✝ = a✝³ ∧ a✝¹ = a✝⁴ ∧ a✝² = a✝⁵
+checked declaration: Stochastic.WordCircuit.Operation.select.injEq
+Stochastic.WordCircuit.Operation.select.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ a✝⁴ a✝⁵ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.select a✝ a✝¹ a✝² = Stochastic.WordCircuit.Operation.select a✝³ a✝⁴ a✝⁵) =
+    (a✝ = a✝³ ∧ a✝¹ = a✝⁴ ∧ a✝² = a✝⁵)
+checked declaration: Stochastic.WordCircuit.Operation.select.sizeOf_spec
+Stochastic.WordCircuit.Operation.select.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ a✝² : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.select a✝ a✝¹ a✝²) = 1 + sizeOf a✝ + sizeOf a✝¹ + sizeOf a✝²
+checked declaration: Stochastic.WordCircuit.Operation.shiftLeft.inj
+Stochastic.WordCircuit.Operation.shiftLeft.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.shiftLeft a✝ a✝¹ = Stochastic.WordCircuit.Operation.shiftLeft a✝² a✝³ →
+    a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.shiftLeft.injEq
+Stochastic.WordCircuit.Operation.shiftLeft.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.shiftLeft a✝ a✝¹ = Stochastic.WordCircuit.Operation.shiftLeft a✝² a✝³) =
+    (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.shiftLeft.sizeOf_spec
+Stochastic.WordCircuit.Operation.shiftLeft.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.shiftLeft a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.shiftRight.inj
+Stochastic.WordCircuit.Operation.shiftRight.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.shiftRight a✝ a✝¹ = Stochastic.WordCircuit.Operation.shiftRight a✝² a✝³ →
+    a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.shiftRight.injEq
+Stochastic.WordCircuit.Operation.shiftRight.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.shiftRight a✝ a✝¹ = Stochastic.WordCircuit.Operation.shiftRight a✝² a✝³) =
+    (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.shiftRight.sizeOf_spec
+Stochastic.WordCircuit.Operation.shiftRight.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.shiftRight a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.sub.inj
+Stochastic.WordCircuit.Operation.sub.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.sub a✝ a✝¹ = Stochastic.WordCircuit.Operation.sub a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.sub.injEq
+Stochastic.WordCircuit.Operation.sub.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.sub a✝ a✝¹ = Stochastic.WordCircuit.Operation.sub a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.sub.sizeOf_spec
+Stochastic.WordCircuit.Operation.sub.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.sub a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Operation.work._sparseCasesOn_1.else_eq
+Stochastic.WordCircuit.Operation.work._sparseCasesOn_1.else_eq.{u} {words registers : ℕ}
+  {motive : Stochastic.WordCircuit.Operation words registers → Sort u}
+  (t : Stochastic.WordCircuit.Operation words registers)
+  (constant : (a : UInt64) → motive (Stochastic.WordCircuit.Operation.constant a))
+  (input : (a : Fin words) → motive (Stochastic.WordCircuit.Operation.input a))
+  (copy : (a : Fin registers) → motive (Stochastic.WordCircuit.Operation.copy a))
+  (select : (a a_1 a_2 : Fin registers) → motive (Stochastic.WordCircuit.Operation.select a a_1 a_2))
+  (else✝ : Nat.hasNotBit 32775 t.ctorIdx → motive t) (h : Nat.hasNotBit 32775 t.ctorIdx) :
+  Stochastic.WordCircuit.Operation.work._sparseCasesOn_1 t constant input copy select else✝ = else✝ h
+checked declaration: Stochastic.WordCircuit.Operation.work.eq_1
+Stochastic.WordCircuit.Operation.work.eq_1 {W R : ℕ} (a : UInt64) :
+  (Stochastic.WordCircuit.Operation.constant a).work = 1
+checked declaration: Stochastic.WordCircuit.Operation.work.eq_2
+Stochastic.WordCircuit.Operation.work.eq_2 {W R : ℕ} (a : Fin W) : (Stochastic.WordCircuit.Operation.input a).work = 2
+checked declaration: Stochastic.WordCircuit.Operation.work.eq_3
+Stochastic.WordCircuit.Operation.work.eq_3 {W R : ℕ} (a : Fin R) : (Stochastic.WordCircuit.Operation.copy a).work = 2
+checked declaration: Stochastic.WordCircuit.Operation.work.eq_4
+Stochastic.WordCircuit.Operation.work.eq_4 {W R : ℕ} (a a_1 a_2 : Fin R) :
+  (Stochastic.WordCircuit.Operation.select a a_1 a_2).work = 5
+checked declaration: Stochastic.WordCircuit.Operation.work.eq_5
+Stochastic.WordCircuit.Operation.work.eq_5 {W R : ℕ} (x✝ : Stochastic.WordCircuit.Operation W R)
+  (x_2 : ∀ (a : UInt64), x✝ = Stochastic.WordCircuit.Operation.constant a → False)
+  (x_3 : ∀ (a : Fin W), x✝ = Stochastic.WordCircuit.Operation.input a → False)
+  (x_4 : ∀ (a : Fin R), x✝ = Stochastic.WordCircuit.Operation.copy a → False)
+  (x_5 : ∀ (a a_1 a_2 : Fin R), x✝ = Stochastic.WordCircuit.Operation.select a a_1 a_2 → False) : x✝.work = 3
+checked declaration: Stochastic.WordCircuit.Operation.work_positive
+Stochastic.WordCircuit.Operation.work_positive {W R : ℕ} (operation : Stochastic.WordCircuit.Operation W R) :
+  0 < operation.work
+checked declaration: Stochastic.WordCircuit.Operation.work_reindex
+Stochastic.WordCircuit.Operation.work_reindex {W V R : ℕ} (f : Fin W → Fin V)
+  (operation : Stochastic.WordCircuit.Operation W R) :
+  (Stochastic.WordCircuit.Operation.reindex f operation).work = operation.work
+checked declaration: Stochastic.WordCircuit.Operation.xor.inj
+Stochastic.WordCircuit.Operation.xor.inj {words registers : ℕ} {a✝ a✝¹ a✝² a✝³ : Fin registers} :
+  Stochastic.WordCircuit.Operation.xor a✝ a✝¹ = Stochastic.WordCircuit.Operation.xor a✝² a✝³ → a✝ = a✝² ∧ a✝¹ = a✝³
+checked declaration: Stochastic.WordCircuit.Operation.xor.injEq
+Stochastic.WordCircuit.Operation.xor.injEq {words registers : ℕ} (a✝ a✝¹ a✝² a✝³ : Fin registers) :
+  (Stochastic.WordCircuit.Operation.xor a✝ a✝¹ = Stochastic.WordCircuit.Operation.xor a✝² a✝³) = (a✝ = a✝² ∧ a✝¹ = a✝³)
+checked declaration: Stochastic.WordCircuit.Operation.xor.sizeOf_spec
+Stochastic.WordCircuit.Operation.xor.sizeOf_spec {words registers : ℕ} (a✝ a✝¹ : Fin registers) :
+  sizeOf (Stochastic.WordCircuit.Operation.xor a✝ a✝¹) = 1 + sizeOf a✝ + sizeOf a✝¹
+checked declaration: Stochastic.WordCircuit.Sequence.compile.eq_1
+Stochastic.WordCircuit.Sequence.compile.eq_1 {W R : ℕ} (x✝ : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordCircuit.Sequence.compile [] x✝ = x✝
+checked declaration: Stochastic.WordCircuit.Sequence.compile.eq_2
+Stochastic.WordCircuit.Sequence.compile.eq_2 {W R : ℕ} (x✝ : Stochastic.WordCircuit.Code W R) (destination : Fin R)
+  (operation : Stochastic.WordCircuit.Operation W R) (tail : List (Stochastic.WordCircuit.Instruction W R)) :
+  Stochastic.WordCircuit.Sequence.compile ((destination, operation) :: tail) x✝ =
+    Stochastic.WordCircuit.Code.step destination operation (Stochastic.WordCircuit.Sequence.compile tail x✝)
+checked declaration: Stochastic.WordCircuit.Sequence.compile_execute
+Stochastic.WordCircuit.Sequence.compile_execute {W R : ℕ} (sequence : Stochastic.WordCircuit.Sequence W R)
+  (next : Stochastic.WordCircuit.Code W R) (source : Fin W → UInt64) (registers : Vector UInt64 R) :
+  Stochastic.WordCircuit.Code.execute source (sequence.compile next) registers =
+    Stochastic.WordCircuit.Code.execute source next (Stochastic.WordCircuit.Sequence.execute source sequence registers)
+checked declaration: Stochastic.WordCircuit.Sequence.compile_queries
+Stochastic.WordCircuit.Sequence.compile_queries {W R : ℕ} (sequence : Stochastic.WordCircuit.Sequence W R)
+  (next : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordOracle.queries (sequence.compile next) = sequence.queries + Stochastic.WordOracle.queries next
+checked declaration: Stochastic.WordCircuit.Sequence.compile_work
+Stochastic.WordCircuit.Sequence.compile_work {W R : ℕ} (sequence : Stochastic.WordCircuit.Sequence W R)
+  (next : Stochastic.WordCircuit.Code W R) : (sequence.compile next).work = sequence.work + next.work
+checked declaration: Stochastic.WordCircuit.Sequence.execute._proof_4
+Stochastic.WordCircuit.Sequence.execute._proof_4 {R : ℕ} (destination : Fin R) : ↑destination < R
+checked declaration: Stochastic.WordCircuit.Sequence.execute.eq_1
+Stochastic.WordCircuit.Sequence.execute.eq_1 {W R : ℕ} (source : Fin W → UInt64) (x✝ : Vector UInt64 R) :
+  Stochastic.WordCircuit.Sequence.execute source [] x✝ = x✝
+checked declaration: Stochastic.WordCircuit.Sequence.execute.eq_2
+Stochastic.WordCircuit.Sequence.execute.eq_2 {W R : ℕ} (source : Fin W → UInt64) (x✝ : Vector UInt64 R)
+  (destination : Fin R) (operation : Stochastic.WordCircuit.Operation W R)
+  (next : List (Stochastic.WordCircuit.Instruction W R)) :
+  Stochastic.WordCircuit.Sequence.execute source ((destination, operation) :: next) x✝ =
+    Stochastic.WordCircuit.Sequence.execute source next
+      (x✝.set (↑destination) (Stochastic.WordCircuit.Operation.eval source x✝ operation) ⋯)
+checked declaration: Stochastic.WordCircuit.Sequence.execute_append
+Stochastic.WordCircuit.Sequence.execute_append {W R : ℕ} (first second : Stochastic.WordCircuit.Sequence W R)
+  (source : Fin W → UInt64) (registers : Vector UInt64 R) :
+  Stochastic.WordCircuit.Sequence.execute source (first ++ second) registers =
+    Stochastic.WordCircuit.Sequence.execute source second
+      (Stochastic.WordCircuit.Sequence.execute source first registers)
+checked declaration: Stochastic.WordCircuit.Sequence.queries._sparseCasesOn_1.else_eq
+Stochastic.WordCircuit.Sequence.queries._sparseCasesOn_1.else_eq.{u} {words registers : ℕ}
+  {motive : Stochastic.WordCircuit.Operation words registers → Sort u}
+  (t : Stochastic.WordCircuit.Operation words registers)
+  (input : (a : Fin words) → motive (Stochastic.WordCircuit.Operation.input a))
+  (else✝ : Nat.hasNotBit 2 t.ctorIdx → motive t) (h : Nat.hasNotBit 2 t.ctorIdx) :
+  Stochastic.WordCircuit.Sequence.queries._sparseCasesOn_1 t input else✝ = else✝ h
+checked declaration: Stochastic.WordCircuit.Sequence.queries.eq_1
+Stochastic.WordCircuit.Sequence.queries.eq_1 {W R : ℕ} : Stochastic.WordCircuit.Sequence.queries [] = 0
+checked declaration: Stochastic.WordCircuit.Sequence.queries.eq_2
+Stochastic.WordCircuit.Sequence.queries.eq_2 {W R : ℕ} (fst : Fin R)
+  (next : List (Stochastic.WordCircuit.Instruction W R)) (a : Fin W) :
+  Stochastic.WordCircuit.Sequence.queries ((fst, Stochastic.WordCircuit.Operation.input a) :: next) =
+    1 + Stochastic.WordCircuit.Sequence.queries next
+checked declaration: Stochastic.WordCircuit.Sequence.queries.eq_3
+Stochastic.WordCircuit.Sequence.queries.eq_3 {W R : ℕ} (fst : Fin R) (operation : Stochastic.WordCircuit.Operation W R)
+  (next : List (Stochastic.WordCircuit.Instruction W R))
+  (x_2 : ∀ (a : Fin W), operation = Stochastic.WordCircuit.Operation.input a → False) :
+  Stochastic.WordCircuit.Sequence.queries ((fst, operation) :: next) = 0 + Stochastic.WordCircuit.Sequence.queries next
+checked declaration: Stochastic.WordCircuit.Sequence.queries.eq_def
+Stochastic.WordCircuit.Sequence.queries.eq_def {W R : ℕ} (x✝ : Stochastic.WordCircuit.Sequence W R) :
+  x✝.queries =
+    match x✝ with
+    | [] => 0
+    | (fst, operation) :: next =>
+      (match operation with
+        | Stochastic.WordCircuit.Operation.input a => 1
+        | x => 0) +
+        Stochastic.WordCircuit.Sequence.queries next
+checked declaration: Stochastic.WordCircuit.Sequence.queries_append
+Stochastic.WordCircuit.Sequence.queries_append {W R : ℕ} (first second : Stochastic.WordCircuit.Sequence W R) :
+  (first ++ second).queries = first.queries + second.queries
+checked declaration: Stochastic.WordCircuit.Sequence.work.eq_1
+Stochastic.WordCircuit.Sequence.work.eq_1 {W R : ℕ} : Stochastic.WordCircuit.Sequence.work [] = 0
+checked declaration: Stochastic.WordCircuit.Sequence.work.eq_2
+Stochastic.WordCircuit.Sequence.work.eq_2 {W R : ℕ} (fst : Fin R) (operation : Stochastic.WordCircuit.Operation W R)
+  (next : List (Stochastic.WordCircuit.Instruction W R)) :
+  Stochastic.WordCircuit.Sequence.work ((fst, operation) :: next) =
+    operation.work + R + 1 + Stochastic.WordCircuit.Sequence.work next
+checked declaration: Stochastic.WordCircuit.Sequence.work_append
+Stochastic.WordCircuit.Sequence.work_append {W R : ℕ} (first second : Stochastic.WordCircuit.Sequence W R) :
+  (first ++ second).work = first.work + second.work
+checked declaration: Stochastic.WordOracle.compile.congr_simp
+Stochastic.WordOracle.compile.congr_simp {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (code code✝ : Stochastic.WordCircuit.Code W R) (e_code : code = code✝) :
+  Stochastic.WordOracle.compile horizon code = Stochastic.WordOracle.compile horizon code✝
+checked declaration: Stochastic.WordOracle.compile.eq_1
+Stochastic.WordOracle.compile.eq_1 {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (code : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordOracle.compile horizon code = Stochastic.WordCircuit.Code.reindex (Fin.castLE horizon) code
+checked declaration: Stochastic.WordOracle.compile_budget
+Stochastic.WordOracle.compile_budget {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (code : Stochastic.WordCircuit.Code W R) (time : ℕ) (bounded : code.cost ≤ time) :
+  Stochastic.WordOracle.cost (Stochastic.WordOracle.compile horizon code) ≤ 8 * time ∧
+    Stochastic.WordOracle.queries (Stochastic.WordOracle.compile horizon code) ≤ time
+checked declaration: Stochastic.WordOracle.compile_cost
+Stochastic.WordOracle.compile_cost {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (code : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordOracle.cost (Stochastic.WordOracle.compile horizon code) + W =
+    code.cost + 7 * Stochastic.WordOracle.queries code
+checked declaration: Stochastic.WordOracle.compile_run
+Stochastic.WordOracle.compile_run {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (code : Stochastic.WordCircuit.Code W R) (oracle : Stochastic.WordOracle.Oracle) :
+  (Stochastic.WordOracle.compile horizon code).run oracle = code.run (oracle ∘ Fin.castLE horizon)
+checked declaration: Stochastic.WordOracle.cost.eq_1
+Stochastic.WordOracle.cost.eq_1 {R : ℕ} (code : Stochastic.WordCircuit.Code Stochastic.WordOracle.domain R) :
+  Stochastic.WordOracle.cost code = R + code.work + 7 * Stochastic.WordOracle.queries code
+checked declaration: Stochastic.WordOracle.description_bounded
+Stochastic.WordOracle.description_bounded {R : ℕ} (code : Stochastic.WordCircuit.Code Stochastic.WordOracle.domain R) :
+  code.instructions ≤ Stochastic.WordOracle.cost code
+checked declaration: Stochastic.WordOracle.ideal_acceptance
+Stochastic.WordOracle.ideal_acceptance {W R : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain)
+  (code : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordOracle.ideal.real {oracle | (Stochastic.WordOracle.compile horizon code).run oracle = true} =
+    Stochastic.ComputationalSource.acceptance (Stochastic.EntropyVector.seedProgram W).law code
+checked declaration: Stochastic.WordOracle.ideal_probability
+Stochastic.WordOracle.ideal_probability : MeasureTheory.IsProbabilityMeasure Stochastic.WordOracle.ideal
+checked declaration: Stochastic.WordOracle.instFiniteUInt64_stochastic
+Stochastic.WordOracle.instFiniteUInt64_stochastic : Finite UInt64
+checked declaration: Stochastic.WordOracle.measurable_run
+Stochastic.WordOracle.measurable_run {W R : ℕ} (code : Stochastic.WordCircuit.Code W R) : Measurable code.run
+checked declaration: Stochastic.WordOracle.pmf_acceptance
+Stochastic.WordOracle.pmf_acceptance.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] (law : PMF Ω) (test : Ω → Bool)
+  (measurable : Measurable test) : ((PMF.map test law) true).toReal = law.toMeasure.real {sample | test sample = true}
+checked declaration: Stochastic.WordOracle.prefix_law
+Stochastic.WordOracle.prefix_law {W : ℕ} (horizon : W ≤ Stochastic.WordOracle.domain) :
+  MeasureTheory.Measure.map (fun oracle => oracle ∘ Fin.castLE horizon) Stochastic.WordOracle.ideal =
+    (Stochastic.EntropyVector.seedProgram W).law.toMeasure
+checked declaration: Stochastic.WordOracle.queries._sparseCasesOn_1.else_eq
+Stochastic.WordOracle.queries._sparseCasesOn_1.else_eq.{u} {words registers : ℕ}
+  {motive : Stochastic.WordCircuit.Operation words registers → Sort u}
+  (t : Stochastic.WordCircuit.Operation words registers)
+  (input : (a : Fin words) → motive (Stochastic.WordCircuit.Operation.input a))
+  (else✝ : Nat.hasNotBit 2 t.ctorIdx → motive t) (h : Nat.hasNotBit 2 t.ctorIdx) :
+  Stochastic.WordOracle.queries._sparseCasesOn_1 t input else✝ = else✝ h
+checked declaration: Stochastic.WordOracle.queries.eq_1
+Stochastic.WordOracle.queries.eq_1 {W R : ℕ} (a : Fin R) :
+  Stochastic.WordOracle.queries (Stochastic.WordCircuit.Code.halt a) = 0
+checked declaration: Stochastic.WordOracle.queries.eq_2
+Stochastic.WordOracle.queries.eq_2 {W R : ℕ} (a : Fin R) (next : Stochastic.WordCircuit.Code W R) (a_1 : Fin W) :
+  Stochastic.WordOracle.queries (Stochastic.WordCircuit.Code.step a (Stochastic.WordCircuit.Operation.input a_1) next) =
+    1 + Stochastic.WordOracle.queries next
+checked declaration: Stochastic.WordOracle.queries.eq_3
+Stochastic.WordOracle.queries.eq_3 {W R : ℕ} (a : Fin R) (operation : Stochastic.WordCircuit.Operation W R)
+  (next : Stochastic.WordCircuit.Code W R)
+  (x_2 : ∀ (a : Fin W), operation = Stochastic.WordCircuit.Operation.input a → False) :
+  Stochastic.WordOracle.queries (Stochastic.WordCircuit.Code.step a operation next) =
+    0 + Stochastic.WordOracle.queries next
+checked declaration: Stochastic.WordOracle.queries.eq_def
+Stochastic.WordOracle.queries.eq_def {W R : ℕ} (x✝ : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordOracle.queries x✝ =
+    match x✝ with
+    | Stochastic.WordCircuit.Code.halt a => 0
+    | Stochastic.WordCircuit.Code.step a operation next =>
+      (match operation with
+        | Stochastic.WordCircuit.Operation.input a => 1
+        | x => 0) +
+        Stochastic.WordOracle.queries next
+checked declaration: Stochastic.WordOracle.queries_le_work
+Stochastic.WordOracle.queries_le_work {W R : ℕ} (code : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordOracle.queries code ≤ code.work
+checked declaration: Stochastic.WordOracle.queries_reindex
+Stochastic.WordOracle.queries_reindex {W V R : ℕ} (f : Fin W → Fin V) (code : Stochastic.WordCircuit.Code W R) :
+  Stochastic.WordOracle.queries (Stochastic.WordCircuit.Code.reindex f code) = Stochastic.WordOracle.queries code
 ```

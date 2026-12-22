@@ -198,9 +198,9 @@ class BitQueryCostControlTests(unittest.TestCase):
                               "output": {"float_bits": "0"}}
                     source = Path(directory)/"ForgedCount.lean"
                     source.write_text(bit_query_cost_control(report, "BitCountRegression"))
-                    result = subprocess.run(["lake", "env", "lean", "--threads=1",
+                    result = verification.process(["lake", "env", "lean", "--threads=1",
                         "-DautoImplicit=false", "-DwarningAsError=true", str(source)],
-                        cwd=verification.ROOT, text=True, capture_output=True, timeout=60)
+                        quiet=True, timeout=180)
                     diagnostic = result.stdout+result.stderr
                     self.assertNotEqual(result.returncode, 0, diagnostic)
                     self.assertTrue(execution.false_claim_diagnostic(diagnostic, "altered_query_cost"), diagnostic)

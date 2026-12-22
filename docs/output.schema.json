@@ -52,7 +52,7 @@
       "const": 3
     },
     "program_version": {
-      "const": "0.4.0-rc.2"
+      "const": "0.4.0-rc.3"
     },
     "observations": {
       "type": "integer",

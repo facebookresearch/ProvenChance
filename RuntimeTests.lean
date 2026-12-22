@@ -3,6 +3,11 @@ module
 
 import Stochastic
 import StochasticTests.Research
+import StochasticTests.ResearchUpdates
+import StochasticTests.ResearchFrontier
+import StochasticTests.FreivaldsCircuit
+import StochasticTests.FreshPrecision
+import StochasticTests.WalshThree
 import StochasticTests.Compilation
 import StochasticTests.SeedLaws
 import StochasticTests.BinaryResearch
@@ -1187,6 +1192,12 @@ private def polynomialMedianMeans : IO Unit := do
   ensure (degenerate == 0) "zero polynomial key did not preserve the fixed-source failure fixture"
 
 public def main (args : List String) : IO UInt32 := do
+  if args == ["--benchmark", "research-frontier"] then
+    StochasticTests.ResearchFrontier.run
+    return 0
+  if args == ["--benchmark", "research-updates"] then
+    StochasticTests.ResearchUpdates.run
+    return 0
   if args == ["--benchmark", "median"] then
     medianAmplification
     return 0
@@ -1231,9 +1242,13 @@ public def main (args : List String) : IO UInt32 := do
     UnbiasedMCMCNativeReference.run
     return 0
   unless args.isEmpty do
-    IO.eprintln "Usage: stochastic_tests [--benchmark median|gaussian|gaussian-sampler|exponential-laplace-samplers|moment-invariants|categorical-block|watermark|watermark-polynomial|speculative|watermark-refined|mcmc]"
+    IO.eprintln "Usage: stochastic_tests [--benchmark median|gaussian|gaussian-sampler|exponential-laplace-samplers|moment-invariants|categorical-block|watermark|watermark-polynomial|speculative|watermark-refined|mcmc|research-updates|research-frontier]"
     return 2
   let tests : List (String × IO Unit) := [
+    ("exact anytime watermarks, edit power, Gibbs laws and charged PRF reductions",
+      StochasticTests.ResearchFrontier.run),
+    ("research source protocols, bfloat16 format references, watermark erasures and monotone cycles",
+      StochasticTests.ResearchUpdates.run),
     ("SplitMix64 reference vectors", splitMixVectors),
     ("bounded sampling and rejection", samplingBoundaries),
     ("state threading and replay", sequencing),
@@ -1322,7 +1337,13 @@ public def main (args : List String) : IO UInt32 := do
     ("Gumbel IEEE scores, exact references and bounded large argmax", GumbelNativeReference.run),
     ("pixel smoothing quantization, certificates and source rejection", PixelNativeReference.run),
     ("weighted Gumbel speculative correction and complete-buffer references", SpeculativeGumbelNativeReference.run),
-    ("automatic Gumbel or DDG speculative execution and fallback references", SpeculativeHybridNativeReference.run)]
+    ("automatic Gumbel or DDG speculative execution and fallback references", SpeculativeHybridNativeReference.run),
+    ("Freivalds integer reference, source admission and exact oracle cost",
+      StochasticTests.FreivaldsCircuit.run),
+    ("fresh-bit rounding, signed IEEE endpoints and adaptive state references",
+      StochasticTests.FreshPrecision.run),
+    ("three-wise Walsh samplers, finite laws and all-time timeline references",
+      StochasticTests.WalshThree.run)]
   let mut failures := 0
   for (name, test) in tests do
     try

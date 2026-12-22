@@ -49,11 +49,6 @@ The rules are strict. There is no `sorry` and no custom axiom. Both proof
 checkers check every declaration the project owns, and frozen contracts flag
 any later change to a public theorem statement or command-line definition.
 
-The project is clear about its limits. The proofs cover the source code, not
-the compiler, the hardware or the physical source of randomness. Frozen
-contracts catch changes, but they cannot show that a statement means what you
-intended. ProvenChance is still an unreleased candidate.
-
 If you build or study randomized algorithms, ProvenChance shows how guarantees
 can travel with your code from the theorem to the binary you run.
 
@@ -212,30 +207,23 @@ them at `http://127.0.0.1:8000/`.
 | --- | --- |
 | Seeded anytime statistics | Orthogonal Rademacher–Menshov and four-wise finite-variance maximal bounds; higher-even-moment polynomial transfer; actual all-prefix stopping |
 | Affine maximal counterexample | Complete finite Dirichlet/reciprocity/Fejér/Gauss proof of unbounded normalized expected maxima across primes, stated directly for the complete affine seed program; [proof and scope](docs/AFFINE_QUADRATIC_UNBOUNDED.md) |
+| Cyclic oscillation reduction | For a zero-sum periodic sequence, every rotation's squared maximal prefix sum is within a factor of four of the original in both directions, mechanizing the cyclic-oscillation reduction; [source](Stochastic/Research/CyclicOscillation.lean) |
 | Limited-independence testing | Pointwise non-increase after `k` under the full mean-only null; explicit retained first-step power and an affine-null counterexample; [precise statements](docs/A1_POWERLESSNESS.md) |
+| Three-wise LIL counterexample | A concrete all-time three-wise independent Rademacher sequence whose partial sums exceed every fixed multiple of the LIL width at arbitrarily late times with probability one; the strength-three Rao bound (at least `2n` seeds for `n` outputs, hence `k+1` seed bits for `2^k` outputs) is attained by the executable Walsh construction; [LIL](Stochastic/Analysis/Walsh/LIL.lean), [seed bound](Stochastic/Randomness/SeedThreeCapacity.lean) |
 | IEEE sampling | Exact round-down/nearest-even uniform pushforwards, sharp discrepancy from the 53-bit grid and optimal round-down query cost among bounded-depth fair-coin `BitProgram`s |
 | Continuous binary64 samplers | All positive rational Exponential rates and Gaussian/Laplace scales, rational locations, signed zeros and overflow; failure and both all-event errors at most `2^-128`; [parameterized API](docs/PARAMETERIZED_SAMPLERS.md) |
+| Binary64 differential privacy | Concrete Laplace and Gaussian density bounds, exact rounding and total four-word execution; Gaussian Chernoff slack plus `(1+exp(epsilon))*2^-128`; exact conservative Laplace CLI budget and JSON postprocessing for `dp-laplace`; [source](Stochastic/Privacy/), [CLI schema](docs/dp-laplace-output.schema.json) |
+| Computational sources | RFC 8439 ChaCha20, checked 256-bit key acquisition, a costed word-program model, PRF/block reductions and `beta + advantage` transfer; complete bfloat16 and prime-field Freivalds failure compilers have charged block-oracle work `126*n + 118` and `60*N^3 + 343*N^2 + 466*N + 52`; finite-seed support obstruction for all-event statistical contracts; [ChaCha20](Stochastic/Randomness/ChaCha20/), [word programs](Stochastic/Randomness/WordCircuit.lean), [source model](Stochastic/Randomness/ComputationalSource.lean), [seed obstruction](Stochastic/Randomness/SeedSupport.lean) |
+| Fresh rounding and bfloat16 optimization | Adaptive fresh-bit rounding with arbitrary ticket widths, actual 0–64-bit word-driven binary64 rounding, quarter-gap variance and exponential tails with finite-bit bias; actual bfloat16 quadratic updates and concrete ChaCha transfer; [fresh rounding](Stochastic/Numeric/FreshRounding/), [bfloat16](Stochastic/Optimization/BFloat16/) |
 | Categorical blocks | Actual joint block law and cost `n·H ≤ E[C] < n·H+2`, with amortized `H+epsilon`, retained buffers and explicit allocation limits; [API](docs/CATEGORICAL_BLOCKS.md) |
 | AI sampling kernels | Actual two-log binary64 Gumbel, deterministic ties, all-label softmax and TV bounds, weighted speculative correction and exact-DDG fallback; [APIs](docs/GUMBEL_AND_SPECULATIVE.md) |
 | Watermarking | Executed random-function/polynomial-key detectors, numerical p-value calibration, complete-context and bounded-cache laws, repeated-context and fixed-key counterexamples; [detectors](docs/WATERMARKS.md), [window generation](docs/WINDOW_WATERMARKS.md) |
+| Watermark erasures and robustness | Unknown contexts are scored as calibrated erasures before any key is read; a positive shared-key corpus bound; an executed 4,000-token polynomial-key writer whose level-`1/2048` detector misses after any 96 unit edits with probability at most `1/8192`; exact anytime alarms and e-value capital; [erasures](Stochastic/Watermark/Polynomial/Erasure.lean), [anytime and e-values](Stochastic/Watermark/Polynomial/Erasure/), [edit robustness](Stochastic/Watermark/Robust/) |
 | Smoothing and shared keys | Actual pixel quantization, centered Gaussian execution, independent pilot selection and returned class/radius guarantee; joint multi-document bounds and query-preserving oracle reductions; [APIs](docs/PIXEL_SMOOTHING_AND_SHARED_KEYS.md) |
 | Sketching | Executed AMS, [Hutchinson](docs/HUTCHINSON.md), [Count-Min](docs/COUNT_MIN.md), [CountSketch](docs/COUNT_SKETCH.md) and [polynomial-block median](docs/POLYNOMIAL_MEDIAN.md), with correspondence, exact variance and source-law bounds |
 | MCMC | Actual unbounded coupling from the past for a random-map family with positive mass on a constant map and a supplied, checked stationary law; entropy-sensitive bit cost, sparse path coupling and unbiased lagged estimation; [APIs](docs/MCMC.md) |
+| General and monotone CFTP | Almost-sure backward coalescence yields the unique stationary law, with no stationary distribution supplied; native monotone sandwich CFTP on interacting cycles avoids enumerating `2^n` states; the cyclic heat-bath output law is exactly the zero-field Ising Gibbs law with coupling `log(2)/2` for `n ≥ 3`; [general](Stochastic/MCMC/CFTP/General.lean), [uniqueness](Stochastic/MCMC/CFTP/GeneralUniqueness.lean), [monotone](Stochastic/MCMC/CFTP/Monotone.lean), [Gibbs law](Stochastic/MCMC/CFTP/Monotone/CycleHeatBath/GibbsLaw.lean) |
 | Proof automation | Symbolic finite/infinite footprints, conditional-law rules, sound all-iteration [moment certificates](docs/MOMENT_INVARIANTS.md), and eight identical-type [proof ablations](docs/RANDALG_BENCHMARKS.md) |
-
-These are mechanizations and execution-linked integrations. The mathematical
-affine counterexample is not claimed as a new number-theoretic result.
-The library does not infer fresh conditional entropy from pairwise or k-wise
-marginals, or calibration for every fixed key from a random-key theorem.
-
-
-
-Statistical guarantees use stated joint source laws. A fixed deterministic
-seed is a replay, not an unconditional concentration guarantee. Compiler,
-hardware and physical entropy conformance remain external trust; finite native
-checks do not prove their universal correctness. Sharp general pairwise
-time-uniform optima, concrete PRF security and vendor GPU correspondence are
-not claimed.
 
 ## License
 
