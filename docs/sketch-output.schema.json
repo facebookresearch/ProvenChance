@@ -10,7 +10,7 @@
       "const": 1
     },
     "version": {
-      "const": "0.4.0-rc.2"
+      "const": "0.4.0-rc.3"
     },
     "algorithm": {
       "const": "ams_frequency_v1"

@@ -1,0 +1,28 @@
+{
+  "$comment": "# (c) Meta Platforms, Inc. and affiliates.",
+  "baselines": {
+    "contracts-release-review.json": {
+      "predecessor_file_sha256": "2e92d40aa99332d8c384dd95356ba0ffb6c5bc3e9100327540f467aff7fd80e3",
+      "predecessor_snapshot_sha256": "7c70fc5550c70f0f1c1ac348b1e1fb231a38b79f483c5756438dea2cc50984f3"
+    },
+    "contracts-research.json": {
+      "predecessor_file_sha256": "2ecb6358a681ba9310a7730c614d8e3412e2b6883a73de34ae66c08e3a53a768",
+      "predecessor_snapshot_sha256": "0aa664d06e403adedeb3101356dc20fdc6e20a18c43c1806236ffe0c1b4cecc9"
+    }
+  },
+  "current_version": "0.4.0-rc.3",
+  "declaration": [
+    {
+      "str": "Stochastic"
+    },
+    {
+      "str": "CLI"
+    },
+    {
+      "str": "version"
+    }
+  ],
+  "previous_version": "0.4.0-rc.2",
+  "review": "NA",
+  "schema_version": 1
+}

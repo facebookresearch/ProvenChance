@@ -201,7 +201,7 @@ def main() -> None:
     fingerprint = source_fingerprint()
     packages = prepare()
     result = process(["lake", "-d", str(PROJECT), "build", "ProvenChance:docs"],
-                     timeout=7200, env={**ENV, "DOCGEN_SRC": "file"})
+                     timeout=14400, env={**ENV, "DOCGEN_SRC": "file"})
     if result.stdout:
         print(result.stdout, end="", flush=True)
     require(result.returncode == 0, f"API documentation build failed:\n{result.stderr[-5000:]}")

@@ -19,6 +19,8 @@ from pathlib import Path
 
 from verification import ROOT, require, source_fingerprint
 from contract_amendments import verify_amendment
+from contracts_version import amend_snapshot, validate_metadata
+from verification import package_version
 
 CLI_REPORT_FUNCTIONS = {"Stochastic.CLI.Frontier.medianReport", "Stochastic.CLI.Frontier.gridReport",
                         "Stochastic.CLI.Anytime.report", "Stochastic.CLI.Even.report"}
@@ -324,16 +326,22 @@ def verify_export(path: Path, inventory: dict, baseline: Path | None = None) -> 
         ROOT / "scripts/contracts-categorical-block.json",
         ROOT / "scripts/contracts-watermarks.json",
         ROOT / "scripts/contracts-library-api.json",
-        ROOT / "scripts/contracts-release-review.json"]
+        ROOT / "scripts/contracts-release-review.json",
+        ROOT / "scripts/contracts-research.json"]
     amendments = {}
+    version_metadata = None
     if baseline is None:
+        version_metadata = json.loads((ROOT / "scripts/contracts-version.json").read_text())
+        validate_metadata(version_metadata, package_version())
         repair = json.loads((ROOT / "scripts/contracts-release-review-amendments.json").read_text())
         require(set(repair) == {"schema_version", "predecessor_candidate", "review", "amendments"}
                 and repair["schema_version"] == 1
                 and isinstance(repair["review"], str) and bool(repair["review"].strip())
                 and isinstance(repair["amendments"], dict), "unknown release-review amendment format")
         amendments = repair["amendments"]
-        require(set(amendments) <= {path.name for path in baselines[:-1]},
+        require(set(amendments) <= {path.name for path in baselines
+                                   if path.name not in {"contracts-release-review.json",
+                                                        "contracts-research.json"}},
                 "release-review amendment names an unknown predecessor baseline")
     records = []
     protected_headlines = set()
@@ -344,6 +352,13 @@ def verify_export(path: Path, inventory: dict, baseline: Path | None = None) -> 
                 "source-contract provenance is missing")
         amendment = amendments.get(current.name)
         snapshot = amendment["snapshot"] if amendment is not None else expected["snapshot"]
+        version_evidence = None
+        if version_metadata is not None:
+            snapshot, version_evidence = amend_snapshot(
+                snapshot, version_metadata, current.name,
+                hashlib.sha256(current.read_bytes()).hexdigest(), package_version())
+            require(version_evidence is None or amendment is None,
+                    "release-version and model amendments overlap")
         headlines = snapshot["headlines"]
         require(len(headlines) == len(set(headlines))
                 and protected_headlines.isdisjoint(headlines),
@@ -358,13 +373,14 @@ def verify_export(path: Path, inventory: dict, baseline: Path | None = None) -> 
                                               hashlib.sha256(current.read_bytes()).hexdigest())
             metadata_equivalence = []
         else:
-            metadata_equivalence = compare_frozen_snapshot(actual, expected["snapshot"], current.name)
+            metadata_equivalence = compare_frozen_snapshot(actual, snapshot, current.name)
         records.append({"baseline": current.name, "headlines": len(actual["headlines"]),
                         "protected_declarations": len(actual["declarations"]),
                         "provenance": expected["review"],
                         "compiler_binder_metadata_equivalence": metadata_equivalence,
                         "predecessor_headlines": len(expected["snapshot"]["headlines"]),
-                        "release_review_amendment": repair_evidence})
+                        "release_review_amendment": repair_evidence,
+                        "release_version_metadata_amendment": version_evidence})
     helper_names = {entry["name"] for entry in inventory["compiler_helpers"]}
     public_theorems = {entry["name"] for entry in inventory["declarations"]
                        if entry["kind"] == "theorem"

@@ -76,7 +76,7 @@ def maxSamples : Nat := 1000000
 
 theorem maxSamples_le_prime : maxSamples ≤ Seed64.prime := by decide
 
-def version : String := "0.4.0-rc.2"
+def version : String := "0.4.0-rc.3"
 
 def parseNatural (text label : String) : Except String Nat :=
   if text.length > 20 then .error s!"{label} exceeds the maximum of 20 digits"

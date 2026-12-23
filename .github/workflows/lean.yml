@@ -40,7 +40,7 @@ jobs:
   macos:
     if: github.event_name == 'push' && github.ref_type == 'branch'
     runs-on: macos-15
-    timeout-minutes: 240
+    timeout-minutes: 360
     env:
       LEAN_NUM_THREADS: "4"
       MATHLIB_CACHE_GET_URL: ""
@@ -124,7 +124,7 @@ jobs:
           sudo docker image prune --all --force
           df -h /
       - name: Build clean Ubuntu and run the complete offline gate in Docker
-        run: python3 scripts/docker.py --platform linux/amd64 --cpus 2 --memory 6g
+        run: python3 scripts/docker.py --platform linux/amd64 --cpus 2 --memory 10g
       - name: Report disk use after a failed gate
         if: failure()
         run: |

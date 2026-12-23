@@ -20,7 +20,7 @@
       "const": 1
     },
     "version": {
-      "const": "0.4.0-rc.2"
+      "const": "0.4.0-rc.3"
     },
     "algorithm": {
       "const": "native_anytime_even_v1"

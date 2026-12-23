@@ -13,6 +13,7 @@ from nanoda import verify_binary
 from checkers import verify_current_toolchain
 from certify import toolchain_prefix
 from execution import false_claim_diagnostic
+from memory_evidence import collect as collect_memory_evidence
 
 CERTIFICATION_DIRECTORY='.lake/certification/'
 PARTS={'public':'','private':'.private','server':'.server'}
@@ -189,6 +190,11 @@ class EvidenceCollector:
         require(validation.get('certification_sha256')==self.builder.files['docs/CERTIFICATION.json']
                 and validation.get('execution_witnesses_sha256')==self.builder.files['docs/EXECUTION_WITNESSES.json'],
                 'validation does not bind the current certificates')
+        memory = validation.get('memory_guard_controls')
+        require(isinstance(memory, dict) and validation.get('memory_guard_control_cases') == 8,
+                'validation omitted the actual memory controls')
+        collected = collect_memory_evidence(self.builder, memory['path'], self.current)
+        require(collected == memory, 'memory control evidence differs from validation')
         self.collect_logical(certification)
         binaries=validation['native_executable_sha256']
         require(set(binaries)=={'provenchance','stochastic_tests','stochastic_export'},'native executable coverage differs')

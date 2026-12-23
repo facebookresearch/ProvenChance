@@ -18,7 +18,7 @@ EXPECTED = {"jsonschema": "4.25.1", "attrs": "25.4.0", "referencing": "0.37.0",
 SCHEMAS = ("output.schema.json", "frontier-output.schema.json", "anytime-output.schema.json",
            "certify-output.schema.json", "sketch-output.schema.json", "bit-trace.schema.json",
            "sr-output.schema.json", "sr-kwise-output.schema.json", "even-output.schema.json",
-           "sr-vector-output.schema.json", "categorical-output.schema.json")
+           "sr-vector-output.schema.json", "categorical-output.schema.json", "dp-laplace-output.schema.json")
 
 
 @lru_cache(maxsize=1)

@@ -68,8 +68,10 @@ def main() -> None:
             baseline_by_name[name] = filename
     require(len(names) == library["reviewed_contracts"]["reviewed_headlines"],
             "complete frozen statement coverage is required")
+    # Frozen CLI definitions need their owning modules even when those modules
+    # are not re-exported by ProvenChance's library entry point.
     extra_imports = sorted({owned[name]["module"] for name in names
-                            if not owned[name]["module"].startswith("Stochastic.")})
+                            if owned[name]["module"] != "ProvenChance"})
     header = ("-- Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved. This source code is licensed under the license found in the LICENSE file in the root directory of this source tree.\nimport ProvenChance\n"
               + "".join("import " + owner + "\n" for owner in extra_imports) + "\n" + INSPECTOR)
     directory = Path(tempfile.mkdtemp(prefix="statement-packet-", dir=ROOT / ".lake"))
@@ -107,8 +109,8 @@ def main() -> None:
              f"The export separately contains **{environment_count:,} named public library theorem declarations**,",
              "including compiler-generated equations, helper proofs and constructor facts. These are different counting units.", "",
              f"All **{len(names):,} distinct frozen heads** are printed below with their actual source owners.",
-             "The twelve predecessor contract files remain unchanged; exact release-review amendments are recorded separately.",
-             "Public CLI definitions and every new named public theorem are protected by the additional baseline.", "",
+             "The thirteen predecessor contract files remain unchanged; exact release-review amendments are recorded separately.",
+             "The research baseline also protects every added named public theorem and public CLI definition.", "",
              "The transcript comes from strict Lean environment lookup. Missing names are rejected in a separate control.",
              "Canonical theorem types and reachable model bodies are protected by the JSON contracts.",
              "Freezing a statement guards against later regressions; it does not show that the statement expresses the intended algorithm.",

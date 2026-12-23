@@ -7,6 +7,7 @@ from __future__ import annotations
 from datetime import datetime, timezone
 import argparse
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -70,9 +71,20 @@ def runtime_tests() -> int:
     summary = re.search(r"(?m)^(\d+)/(\d+) runtime test groups passed$", result.stdout)
     require(summary is not None, "native executable did not run the runtime test entry point")
     passed, total = map(int, summary.groups())
-    require(passed == total and total >= 70, "native runtime coverage is incomplete")
+    require(passed == total and total >= 75, "native runtime coverage is incomplete")
     require(len(re.findall(r"(?m)^PASS ", result.stdout)) == total,
             "native runtime summary does not match executed test groups")
+    for marker in (
+        "walsh-three: 10922 character, 6698 level, 60 sampler and 513 timeline references",
+        "walsh-three laws: 35 pair, 60 triple, 2052 timed and 36 prefix references",
+        "freivalds-circuit: 84 integer-reference fixtures, exact costs and queries",
+        "fresh-precision: 320 endpoint and 144 adaptive references",
+        "research-frontier anytime: exact rational/subnormal boundaries, invalid inspections, shared key and capital",
+        "research-frontier robust watermark: 4000 integer-reference tokens, five edit variants, strict readers",
+        "research-frontier PRF: 63 complete failure compilers, exact block queries and charged work",
+        "research-frontier Gibbs: full transition rows, detailed balance and partition at 3–6 sites",
+    ):
+        require(result.stdout.count(marker) == 1, "new research-frontier runtime coverage is incomplete")
     require(result.stdout.count("  PASS Gaussian case ") == 35
             and "35/35 Gaussian native cases passed;" in result.stdout,
             "Gaussian native reference coverage is incomplete")
@@ -194,7 +206,24 @@ def main() -> None:
     source_guard_controls()
     run([sys.executable, "scripts/source_theorems_tests.py"], timeout=120)
     run([sys.executable, "scripts/contract_amendments_tests.py"], timeout=120)
+    run([sys.executable, "scripts/contracts_version_tests.py"], timeout=120)
     run([sys.executable, "scripts/evidence_tests.py"], timeout=120)
+    run([sys.executable, "scripts/memory_evidence_tests.py"], timeout=120)
+    memory_label = "verify-" + datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S-%f")
+    memory_controls = run([sys.executable, "scripts/memory_guard_tests.py", "--label",
+                           memory_label],
+                          timeout=240)
+    memory_count = re.search(r"Memory guard controls PASS: (\d+)", memory_controls)
+    require(memory_count is not None and int(memory_count.group(1)) == 8,
+            "memory guard controls did not complete")
+    from evidence import EvidenceBuilder
+    from memory_evidence import collect as collect_memory_evidence
+    memory_directory = Path(os.environ.get('PROVENCHANCE_MEMORY_EVIDENCE_DIR',
+                                          ROOT / '.lake/memory-records')).resolve()
+    require(memory_directory.is_relative_to(ROOT),
+            'full verification requires memory receipts within the project evidence tree')
+    memory_path = (memory_directory / (memory_label + '.controls.json')).relative_to(ROOT).as_posix()
+    memory_evidence = collect_memory_evidence(EvidenceBuilder(ROOT), memory_path, before)
     # A from-scratch build on a 3-core CI runner can take well over an hour.
     run(["lake", "build"], timeout=10800)
     # tooling_tests.py elaborates generated Lean files that import the built library.
@@ -209,6 +238,8 @@ def main() -> None:
     from native_references import verify as verify_native_references
     verify_native_references()
     native_groups = runtime_tests()
+    run([sys.executable, "scripts/research_chacha_native.py"], timeout=1800)
+    run([sys.executable, "scripts/research_privacy_cli.py"], timeout=1200)
     cli_cases = cli_tests()
     require(cli_cases >= 126, "CLI integration coverage is incomplete")
     frontier_cases = frontier_tests()
@@ -255,6 +286,8 @@ def main() -> None:
               "source_fingerprint": before, "module_count": len(sources),
               "axiom_audit_declarations": int(count.group(1)),
               "runtime_test_groups": native_groups, "cli_integration_cases": cli_cases,
+              "memory_guard_control_cases": int(memory_count.group(1)),
+              "memory_guard_controls": memory_evidence,
               "frontier_integration_cases": frontier_cases, "anytime_integration_cases": anytime_cases,
               "even_anytime_integration_cases": even_cases,
               "statistical_certification_cases": certification_cases,
